@@ -433,3 +433,9 @@ Note: v2 files are H.264 10-bit HLG in archie-bot larp-media/ (same raw URL patt
 | hourly | r320-lobby-casino.mp4 | lobby #vegas #mclaren #nightdrive #nightlife #latenight | queued (steady clips) |
 | hourly | r321-tunnel.mp4 | tunnel run #bmwm4 #ferrari #nightdrive #nightlife #latenight | queued (steady clips) |
 | hourly | r322-engine-warm.mp4 | still warm #amg #mercedes #nightdrive #nightlife #latenight | queued (steady clips) |
+| hourly | r323-saturday-buying.mp4 | saturday night #amg #bmwm4 #ferrari #nightlife #latenight | queued (steady clips) |
+| hourly | r324-dessert.mp4 | dessert #dinner #vegas #mclaren #nightlife #latenight | queued (steady clips) |
+| hourly | r325-vette-bills.mp4 | fun car #corvette #c8 #nightdrive #nightlife #latenight | queued (steady clips) |
+| hourly | r326-parked-m4.mp4 | parked #bmwm4 #garage #carsofinstagram #nightlife #latenight | queued (steady clips) |
+| hourly | r327-rivalry.mp4 | rivalry weekend #lakers #nba #nightdrive #nightlife #latenight | queued (steady clips) |
+| hourly | r328-neighbors.mp4 | neighbors #ferrari #bmwm4 #parkinglot #nightlife #latenight | queued (steady clips) |
