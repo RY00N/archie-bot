@@ -431,7 +431,7 @@ Note: v2 files are H.264 10-bit HLG in archie-bot larp-media/ (same raw URL patt
 | hourly | r318-parked-here.mp4 | parked here #ferrari #bmwm4 #corvette #nightlife #latenight | POSTED 11/28 1:39pm PST trial https://www.instagram.com/reel/DgTPWdSscIm/ |
 | hourly | r319-headlights.mp4 | headlights #bmwm4 #ferrari #carsofinstagram #nightlife #latenight | POSTED 11/28 2:38pm PST trial https://www.instagram.com/reel/DgTWJI5yESd/ |
 | hourly | r320-lobby-casino.mp4 | lobby #vegas #mclaren #nightdrive #nightlife #latenight | POSTED 11/28 3:39pm PST trial https://www.instagram.com/reel/DgTdCcXCVjN/ |
-| hourly | r321-tunnel.mp4 | tunnel run #bmwm4 #ferrari #nightdrive #nightlife #latenight | queued (steady clips) |
+| hourly | r321-tunnel.mp4 | tunnel run #bmwm4 #ferrari #nightdrive #nightlife #latenight | POSTED 11/28 4:38pm PST trial https://www.instagram.com/reel/DgTj0eLPZ61/ |
 | hourly | r322-engine-warm.mp4 | still warm #amg #mercedes #nightdrive #nightlife #latenight | queued (steady clips) |
 | hourly | r323-saturday-buying.mp4 | saturday night #amg #bmwm4 #ferrari #nightlife #latenight | queued (steady clips) |
 | hourly | r324-dessert.mp4 | dessert #dinner #vegas #mclaren #nightlife #latenight | queued (steady clips) |
