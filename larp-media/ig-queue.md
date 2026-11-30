@@ -457,3 +457,9 @@ Note: v2 files are H.264 10-bit HLG in archie-bot larp-media/ (same raw URL patt
 | hourly | r344-chefs-choice.mp4 | chef's choice #dinner #sushi #corvette #nightlife #latenight | queued (steady clips) |
 | hourly | r345-crowd-loud.mp4 | louder #lakers #nba #nightdrive #nightlife #latenight | queued (steady clips) |
 | hourly | r346-green.mp4 | green #ferrari #bmwm4 #carsofinstagram #nightlife #latenight | queued (steady clips) |
+| hourly | r347-pulled-up.mp4 | pulled up #bmwm4 #hotel #garage #nightlife #latenight | queued (steady clips) |
+| hourly | r348-heater.mp4 | on a heater #ferrari #bmwm4 #sundaynight #nightlife #latenight | queued (steady clips) |
+| hourly | r349-dinner-slow.mp4 | quick #dinner #sushi #corvette #nightlife #latenight | queued (steady clips) |
+| hourly | r350-game-tied.mp4 | tied #lakers #nba #mclaren #nightlife #latenight | queued (steady clips) |
+| hourly | r351-extra-night.mp4 | extra night #vegas #hotel #amg #nightlife #latenight | queued (steady clips) |
+| hourly | r352-drive-home.mp4 | drive home #bmwm4 #nightdrive #midnight #nightlife #latenight | queued (steady clips) |
