@@ -6659,13 +6659,10 @@
    "secs": 0.0
   },
   "props_at": "2026-11-29 19:00 PT",
-  "props_today": 112,
-  "kalshi_props_today": 65,
+  "props_today": 0,
+  "kalshi_props_today": 0,
   "kalshi_priced_today": 0,
-  "books_on_kalshi_props": {
-   "Sleeper": 63,
-   "Underdog": 65
-  },
+  "books_on_kalshi_props": {},
   "data_files": [
    "mlb.sqlite",
    "nba.sqlite",
@@ -173260,8 +173257,8 @@
    "line": 0.5,
    "start": "2026-12-01T01:15:00Z",
    "p": 0.465,
-   "price": 0.54,
-   "edge": -0.092,
+   "price": 0.53,
+   "edge": -0.082,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -173455,8 +173452,8 @@
    "line": 1.5,
    "start": "2026-12-01T01:15:00Z",
    "p": 0.366,
-   "price": 0.4,
-   "edge": -0.051,
+   "price": 0.41,
+   "edge": -0.061,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -173470,8 +173467,8 @@
    "line": 1.5,
    "start": "2026-12-01T01:15:00Z",
    "p": 0.634,
-   "price": 0.62,
-   "edge": -0.002,
+   "price": 0.61,
+   "edge": 0.007,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -173725,8 +173722,8 @@
    "line": 2.5,
    "start": "2026-12-01T01:15:00Z",
    "p": 0.397,
-   "price": 0.38,
-   "edge": 0.001,
+   "price": 0.39,
+   "edge": -0.01,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
