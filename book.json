@@ -173721,9 +173721,9 @@
    "side": "over",
    "line": 2.5,
    "start": "2026-12-01T01:15:00Z",
-   "p": 0.395,
+   "p": 0.397,
    "price": 0.38,
-   "edge": -0.001,
+   "edge": 0.001,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -173736,9 +173736,9 @@
    "side": "under",
    "line": 2.5,
    "start": "2026-12-01T01:15:00Z",
-   "p": 0.605,
+   "p": 0.603,
    "price": 0.63,
-   "edge": -0.041,
+   "edge": -0.043,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
