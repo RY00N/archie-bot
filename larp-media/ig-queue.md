@@ -470,7 +470,7 @@ Note: v2 files are H.264 10-bit HLG in archie-bot larp-media/ (same raw URL patt
 | hourly | r357-vegas-lobby.mp4 | whole time #vegas #hotel #corvette #nightlife #latenight | POSTED 11/30 10:39pm PST trial https://www.instagram.com/reel/DgZWuTDqWuk/ |
 | hourly | r358-sushi-run.mp4 | midnight sushi #sushi #ferrari #nightdrive #nightlife #latenight | POSTED 12/01 8:39am PST trial https://www.instagram.com/reel/DgabZzPpCJ6/ |
 | hourly | r359-clocked-in.mp4 | clocked in #bmwm4 #ferrari #amg #nightlife #latenight | POSTED 12/01 9:38am PST trial https://www.instagram.com/reel/DgaiLACSnDO/ |
-| hourly | r360-quiet-garage.mp4 | busy #bmwm4 #mclaren #garage #nightlife #latenight | queued (steady clips) |
+| hourly | r360-quiet-garage.mp4 | busy #bmwm4 #mclaren #garage #nightlife #latenight | POSTED 12/01 10:38am PST trial https://www.instagram.com/reel/DgapEAXOfFi/ |
 | hourly | r361-no-off-days.mp4 | no off days #dinner #sushi #corvette #nightlife #latenight | queued (steady clips) |
 | hourly | r362-fans-stressing.mp4 | stress free #lakers #nba #nightdrive #nightlife #latenight | queued (steady clips) |
 | hourly | r363-hotel-night.mp4 | hotel night #hotel #vegas #ferrari #nightlife #latenight | queued (steady clips) |
