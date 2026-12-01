@@ -6923,24 +6923,24 @@
    "secs": 0.0
   },
   "props_at": "2026-12-01 16:00 PT",
-  "props_today": 882,
-  "kalshi_props_today": 554,
+  "props_today": 824,
+  "kalshi_props_today": 517,
   "kalshi_priced_today": 12,
   "books_on_kalshi_props": {
-   "AN Consensus": 553,
-   "AN Open": 553,
-   "BetMGM": 316,
-   "BetRivers": 427,
-   "Caesars": 427,
-   "DraftKings": 479,
-   "FanDuel": 449,
-   "Fanatics": 430,
-   "Parx": 427,
-   "Pinnacle": 265,
-   "Sleeper": 510,
-   "Underdog": 554,
-   "Unibet": 72,
-   "bet365": 553
+   "AN Consensus": 516,
+   "AN Open": 516,
+   "BetMGM": 297,
+   "BetRivers": 397,
+   "Caesars": 397,
+   "DraftKings": 447,
+   "FanDuel": 419,
+   "Fanatics": 404,
+   "Parx": 397,
+   "Pinnacle": 247,
+   "Sleeper": 437,
+   "Underdog": 517,
+   "Unibet": 61,
+   "bet365": 516
   },
   "data_files": [
    "mlb.sqlite",
@@ -6948,7 +6948,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 17
+  "kalshi_legs_today": 16
  },
  "shadow": [
   {
@@ -149776,8 +149776,8 @@
    "line": 1.5,
    "start": "2026-12-02T00:30:00Z",
    "p": 0.607,
-   "price": 0.63,
-   "edge": -0.039,
+   "price": 0.62,
+   "edge": -0.029,
    "news": "Asa Newell is out: Jalen Johnson hit the under in 19/37 games without him vs 2/3 with him; Mouhamed Gueye is out: Jalen Johnson hit the under in 14/25 games without him vs 7/15 with him; MIA has allowed starting forwards 0% fewer threes than average (likely on him: Giannis Antetokounmpo, Andrew Wiggins); Myron Gardner can switch onto him (MIA allowed forwards 36% fewer threes with him playing; he plays tonight); Ryan Conwell can switch onto him (MIA allowed forwards 36% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -149791,8 +149791,8 @@
    "line": 0.5,
    "start": "2026-12-02T00:30:00Z",
    "p": 0.593,
-   "price": 0.57,
-   "edge": 0.006,
+   "price": 0.56,
+   "edge": 0.016,
    "news": "MIA has allowed starting guards 11% more threes than average (likely on him: Davion Mitchell, Pelle Larsson); Ryan Conwell can switch onto him (MIA allowed guards 11% fewer threes with him playing; he plays tonight); Pelle Larsson can switch onto him (MIA allowed guards 8% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -149806,8 +149806,8 @@
    "line": 0.5,
    "start": "2026-12-02T00:30:00Z",
    "p": 0.407,
-   "price": 0.45,
-   "edge": -0.06,
+   "price": 0.46,
+   "edge": -0.07,
    "news": "MIA has allowed starting guards 11% more threes than average (likely on him: Davion Mitchell, Pelle Larsson); Ryan Conwell can switch onto him (MIA allowed guards 11% fewer threes with him playing; he plays tonight); Pelle Larsson can switch onto him (MIA allowed guards 8% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -149896,8 +149896,8 @@
    "line": 1.5,
    "start": "2026-12-02T00:30:00Z",
    "p": 0.586,
-   "price": 0.66,
-   "edge": -0.09,
+   "price": 0.65,
+   "edge": -0.08,
    "news": "ATL's F Asa Newell is out, an easier matchup; ATL has allowed bench forwards 13% more threes than average (likely on him: Zuby Ejiofor, Corey Kispert); Mouhamed Gueye can switch onto him (ATL allowed forwards 26% fewer threes with him playing; he is out tonight); Corey Kispert can switch onto him (ATL allowed forwards 10% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -150361,8 +150361,8 @@
    "line": 1.5,
    "start": "2026-12-02T00:00:00Z",
    "p": 0.602,
-   "price": 0.58,
-   "edge": 0.005,
+   "price": 0.59,
+   "edge": -0.005,
    "news": "CLE has allowed bench forwards 10% more threes than average (likely on him: Mario Hezonja, Riley Minix); Meleek Thomas can switch onto him (CLE allowed forwards 29% fewer threes with him playing; he plays tonight); Mario Hezonja can switch onto him (CLE allowed forwards 22% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -150391,8 +150391,8 @@
    "line": 1.5,
    "start": "2026-12-02T00:00:00Z",
    "p": 0.458,
-   "price": 0.49,
-   "edge": -0.049,
+   "price": 0.5,
+   "edge": -0.059,
    "news": "CLE has allowed starting forwards 19% more threes than average (likely on him: Mario Hezonja); Meleek Thomas can switch onto him (CLE allowed forwards 29% fewer threes with him playing; he plays tonight); Mario Hezonja can switch onto him (CLE allowed forwards 22% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -150406,8 +150406,8 @@
    "line": 1.5,
    "start": "2026-12-02T00:00:00Z",
    "p": 0.542,
-   "price": 0.52,
-   "edge": 0.005,
+   "price": 0.51,
+   "edge": 0.015,
    "news": "CLE has allowed starting forwards 19% more threes than average (likely on him: Mario Hezonja); Meleek Thomas can switch onto him (CLE allowed forwards 29% fewer threes with him playing; he plays tonight); Mario Hezonja can switch onto him (CLE allowed forwards 22% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -150453,7 +150453,7 @@
    "p": 0.383,
    "price": 0.44,
    "edge": -0.074,
-   "news": "News: Brandon Ingram struggles from field Sunday - FantasyPros PHX has allowed starting forwards 16% fewer threes than average (likely on him: Miles Bridges, Dillon Brooks); Ryan Dunn can switch onto him (PHX allowed forwards 23% fewer threes with him playing; he plays tonight); Rasheer Fleming can switch onto him (PHX allowed forwards 14% fewer threes with him playing; he plays tonight).",
+   "news": "News: Derrick White, Brandon Ingram & More Struggling Buy Low Trade Targets | Fantasy Basketball - WKYC PHX has allowed starting forwards 16% fewer threes than average (likely on him: Miles Bridges, Dillon Brooks); Ryan Dunn can switch onto him (PHX allowed forwards 23% fewer threes with him playing; he plays tonight); Rasheer Fleming can switch onto him (PHX allowed forwards 14% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -150468,7 +150468,7 @@
    "p": 0.567,
    "price": 0.57,
    "edge": -0.02,
-   "news": "News: Brandon Ingram struggles from field Sunday - FantasyPros PHX has allowed starting forwards 16% fewer threes than average (likely on him: Miles Bridges, Dillon Brooks); Ryan Dunn can switch onto him (PHX allowed forwards 23% fewer threes with him playing; he plays tonight); Rasheer Fleming can switch onto him (PHX allowed forwards 14% fewer threes with him playing; he plays tonight).",
+   "news": "News: Derrick White, Brandon Ingram & More Struggling Buy Low Trade Targets | Fantasy Basketball - WKYC PHX has allowed starting forwards 16% fewer threes than average (likely on him: Miles Bridges, Dillon Brooks); Ryan Dunn can switch onto him (PHX allowed forwards 23% fewer threes with him playing; he plays tonight); Rasheer Fleming can switch onto him (PHX allowed forwards 14% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -150871,8 +150871,8 @@
    "line": 1.5,
    "start": "2026-12-02T02:00:00Z",
    "p": 0.544,
-   "price": 0.53,
-   "edge": -0.003,
+   "price": 0.54,
+   "edge": -0.013,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -151351,8 +151351,8 @@
    "line": 1.5,
    "start": "2026-12-02T04:00:00Z",
    "p": 0.342,
-   "price": 0.35,
-   "edge": -0.024,
+   "price": 0.34,
+   "edge": -0.014,
    "news": "POR has allowed bench forwards 3% fewer threes than average (likely on him: John Tonje); Jayson Kent can switch onto him (POR allowed forwards 18% fewer threes with him playing; he plays tonight); Robert Williams III can switch onto him (POR allowed forwards 17% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -151503,7 +151503,7 @@
    "p": 0.491,
    "price": 0.42,
    "edge": 0.054,
-   "news": "News: Blazers\u2019 Ja Morant injury update vs. Pelicans puts him on precipice of return - Yahoo Sports Damian Lillard is out: Ja Morant hit the over in 2/2 games without him vs 2/4 with him; Vit Krejci is out: Ja Morant hit the over in 2/4 games without him vs 2/3 with him; MIN's G LaMelo Ball is out, an easier matchup; MIN's G Jaylen Clark is out, an easier matchup; MIN has allowed starting guards 9% fewer threes than average (likely on him: Ayo Dosunmu, Terrence Shannon Jr.); Jaylen Clark can switch onto him (MIN allowed guards 19% fewer threes with him playing; he is out tonight); Donte DiVincenzo can switch onto him (MIN allowed guards 10% fewer threes with him playing; he is out tonight).",
+   "news": "News: Ja Morant Injury Update Gives Blazers a Big Decision - Sports Illustrated Damian Lillard is out: Ja Morant hit the over in 2/2 games without him vs 2/4 with him; Vit Krejci is out: Ja Morant hit the over in 2/4 games without him vs 2/3 with him; MIN's G LaMelo Ball is out, an easier matchup; MIN's G Jaylen Clark is out, an easier matchup; MIN has allowed starting guards 9% fewer threes than average (likely on him: Ayo Dosunmu, Terrence Shannon Jr.); Jaylen Clark can switch onto him (MIN allowed guards 19% fewer threes with him playing; he is out tonight); Donte DiVincenzo can switch onto him (MIN allowed guards 10% fewer threes with him playing; he is out tonight).",
    "result": null
   },
   {
@@ -151518,7 +151518,7 @@
    "p": 0.441,
    "price": 0.6,
    "edge": -0.176,
-   "news": "News: Blazers\u2019 Ja Morant injury update vs. Pelicans puts him on precipice of return - Yahoo Sports Damian Lillard is out: Ja Morant hit the under in 0/2 games without him vs 2/4 with him; Vit Krejci is out: Ja Morant hit the under in 2/4 games without him vs 1/3 with him; MIN's G LaMelo Ball is out, an easier matchup; MIN's G Jaylen Clark is out, an easier matchup; MIN has allowed starting guards 9% fewer threes than average (likely on him: Ayo Dosunmu, Terrence Shannon Jr.); Jaylen Clark can switch onto him (MIN allowed guards 19% fewer threes with him playing; he is out tonight); Donte DiVincenzo can switch onto him (MIN allowed guards 10% fewer threes with him playing; he is out tonight).",
+   "news": "News: Ja Morant Injury Update Gives Blazers a Big Decision - Sports Illustrated Damian Lillard is out: Ja Morant hit the under in 0/2 games without him vs 2/4 with him; Vit Krejci is out: Ja Morant hit the under in 2/4 games without him vs 1/3 with him; MIN's G LaMelo Ball is out, an easier matchup; MIN's G Jaylen Clark is out, an easier matchup; MIN has allowed starting guards 9% fewer threes than average (likely on him: Ayo Dosunmu, Terrence Shannon Jr.); Jaylen Clark can switch onto him (MIN allowed guards 19% fewer threes with him playing; he is out tonight); Donte DiVincenzo can switch onto him (MIN allowed guards 10% fewer threes with him playing; he is out tonight).",
    "result": null
   },
   {
@@ -151621,8 +151621,8 @@
    "line": 2.5,
    "start": "2026-12-02T01:00:00Z",
    "p": 0.61,
-   "price": 0.59,
-   "edge": 0.003,
+   "price": 0.6,
+   "edge": -0.007,
    "news": "Norman Powell (G) is out, so Buddy Hield's role likely grows; NYK's G Josh Hart is out, an easier matchup; NYK's G Jordan Clarkson is out, an easier matchup; NYK has allowed bench guards 27% more threes than average (likely on him: Landry Shamet, Miles McBride); Jose Alvarado can switch onto him (NYK allowed guards 24% fewer threes with him playing; he plays tonight); Landry Shamet can switch onto him (NYK allowed guards 10% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -151636,8 +151636,8 @@
    "line": 2.5,
    "start": "2026-12-02T01:00:00Z",
    "p": 0.35,
-   "price": 0.42,
-   "edge": -0.087,
+   "price": 0.41,
+   "edge": -0.077,
    "news": "Norman Powell (G) is out, so Buddy Hield's role likely grows; NYK's G Josh Hart is out, an easier matchup; NYK's G Jordan Clarkson is out, an easier matchup; NYK has allowed bench guards 27% more threes than average (likely on him: Landry Shamet, Miles McBride); Jose Alvarado can switch onto him (NYK allowed guards 24% fewer threes with him playing; he plays tonight); Landry Shamet can switch onto him (NYK allowed guards 10% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -151921,8 +151921,8 @@
    "line": 1.5,
    "start": "2026-12-02T01:00:00Z",
    "p": 0.525,
-   "price": 0.6,
-   "edge": -0.092,
+   "price": 0.59,
+   "edge": -0.082,
    "news": "News: Knicks Announce Major OG Anunoby Injury Update Ahead of Hawks Game - Yahoo Sports CHI's F Caleb Wilson is out, an easier matchup; CHI has allowed starting forwards 1% more threes than average (likely on him: Isaac Okoro, Matas Buzelis); Nic Claxton can switch onto him (CHI allowed forwards 25% fewer threes with him playing; he plays tonight); Zach Collins can switch onto him (CHI allowed forwards 25% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -152190,10 +152190,10 @@
    "side": "over",
    "line": 2.5,
    "start": "2026-12-02T01:30:00Z",
-   "p": 0.448,
+   "p": 0.398,
    "price": 0.44,
-   "edge": -0.009,
-   "news": "HOU's G Fred VanVleet is out, an easier matchup; HOU has allowed starting guards 3% more threes than average (likely on him: Marcus Smart, Amen Thompson); Marcus Smart can switch onto him (HOU allowed guards 11% fewer threes with him playing; he plays tonight); Fred VanVleet can switch onto him (HOU allowed guards 10% fewer threes with him playing; he is out tonight).",
+   "edge": -0.059,
+   "news": "News: Ja'Kobe Walter Injury: Questionable for Sunday - RotoWire HOU's G Fred VanVleet is out, an easier matchup; HOU has allowed starting guards 3% more threes than average (likely on him: Marcus Smart, Amen Thompson); Marcus Smart can switch onto him (HOU allowed guards 11% fewer threes with him playing; he plays tonight); Fred VanVleet can switch onto him (HOU allowed guards 10% fewer threes with him playing; he is out tonight).",
    "result": null
   },
   {
@@ -152208,7 +152208,7 @@
    "p": 0.542,
    "price": 0.57,
    "edge": -0.045,
-   "news": "HOU's G Fred VanVleet is out, an easier matchup; HOU has allowed starting guards 3% more threes than average (likely on him: Marcus Smart, Amen Thompson); Marcus Smart can switch onto him (HOU allowed guards 11% fewer threes with him playing; he plays tonight); Fred VanVleet can switch onto him (HOU allowed guards 10% fewer threes with him playing; he is out tonight).",
+   "news": "News: Ja'Kobe Walter Injury: Questionable for Sunday - RotoWire HOU's G Fred VanVleet is out, an easier matchup; HOU has allowed starting guards 3% more threes than average (likely on him: Marcus Smart, Amen Thompson); Marcus Smart can switch onto him (HOU allowed guards 11% fewer threes with him playing; he plays tonight); Fred VanVleet can switch onto him (HOU allowed guards 10% fewer threes with him playing; he is out tonight).",
    "result": null
   },
   {
@@ -152611,8 +152611,8 @@
    "line": 3.5,
    "start": "2026-12-02T00:30:00Z",
    "p": 0.543,
-   "price": 0.51,
-   "edge": 0.016,
+   "price": 0.5,
+   "edge": 0.026,
    "news": "ATL's C Jock Landale is out, an easier matchup; ATL has allowed starting centers 6% more assists than average; Mouhamed Gueye can switch onto him (ATL allowed centers 29% fewer assists with him playing; he is out tonight); Corey Kispert can switch onto him (ATL allowed centers 13% fewer assists with him playing; he plays tonight).",
    "result": null
   },
@@ -152626,8 +152626,8 @@
    "line": 3.5,
    "start": "2026-12-02T00:30:00Z",
    "p": 0.447,
-   "price": 0.5,
-   "edge": -0.07,
+   "price": 0.51,
+   "edge": -0.08,
    "news": "ATL's C Jock Landale is out, an easier matchup; ATL has allowed starting centers 6% more assists than average; Mouhamed Gueye can switch onto him (ATL allowed centers 29% fewer assists with him playing; he is out tonight); Corey Kispert can switch onto him (ATL allowed centers 13% fewer assists with him playing; he plays tonight).",
    "result": null
   },
@@ -152843,6 +152843,36 @@
   },
   {
    "date": "2026-12-01",
+   "ticker": "KXNBAAST-26DEC01INDCLE-CLESMERRILL5-2",
+   "league": "nba",
+   "player": "Sam Merrill",
+   "stat": "assists",
+   "side": "over",
+   "line": 1.5,
+   "start": "2026-12-02T00:00:00Z",
+   "p": 0.574,
+   "price": 0.59,
+   "edge": -0.033,
+   "news": "James Harden (G) is out, so Sam Merrill's role likely grows; IND has allowed bench guards 10% fewer assists than average (likely on him: Quenton Jackson, Kelly Oubre Jr.).",
+   "result": null
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "KXNBAAST-26DEC01INDCLE-CLESMERRILL5-2",
+   "league": "nba",
+   "player": "Sam Merrill",
+   "stat": "assists",
+   "side": "under",
+   "line": 1.5,
+   "start": "2026-12-02T00:00:00Z",
+   "p": 0.396,
+   "price": 0.44,
+   "edge": -0.061,
+   "news": "James Harden (G) is out, so Sam Merrill's role likely grows; IND has allowed bench guards 10% fewer assists than average (likely on him: Quenton Jackson, Kelly Oubre Jr.).",
+   "result": null
+  },
+  {
+   "date": "2026-12-01",
    "ticker": "KXNBAAST-26DEC01INDCLE-INDANEMBHARD2-6",
    "league": "nba",
    "player": "Andrew Nembhard",
@@ -152913,7 +152943,7 @@
    "p": 0.384,
    "price": 0.44,
    "edge": -0.073,
-   "news": "News: Brandon Ingram struggles from field Sunday - FantasyPros PHX has allowed starting forwards 6% more assists than average (likely on him: Miles Bridges, Dillon Brooks); Jordan Goodwin can switch onto him (PHX allowed forwards 11% fewer assists with him playing; he plays tonight).",
+   "news": "News: Derrick White, Brandon Ingram & More Struggling Buy Low Trade Targets | Fantasy Basketball - WKYC PHX has allowed starting forwards 6% more assists than average (likely on him: Miles Bridges, Dillon Brooks); Jordan Goodwin can switch onto him (PHX allowed forwards 11% fewer assists with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -152928,7 +152958,7 @@
    "p": 0.566,
    "price": 0.57,
    "edge": -0.021,
-   "news": "News: Brandon Ingram struggles from field Sunday - FantasyPros PHX has allowed starting forwards 6% more assists than average (likely on him: Miles Bridges, Dillon Brooks); Jordan Goodwin can switch onto him (PHX allowed forwards 11% fewer assists with him playing; he plays tonight).",
+   "news": "News: Derrick White, Brandon Ingram & More Struggling Buy Low Trade Targets | Fantasy Basketball - WKYC PHX has allowed starting forwards 6% more assists than average (likely on him: Miles Bridges, Dillon Brooks); Jordan Goodwin can switch onto him (PHX allowed forwards 11% fewer assists with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -153571,8 +153601,8 @@
    "line": 3.5,
    "start": "2026-12-02T01:30:00Z",
    "p": 0.391,
-   "price": 0.38,
-   "edge": -0.005,
+   "price": 0.37,
+   "edge": 0.005,
    "news": "Fred VanVleet is out: Reed Sheppard hit the over in 10/27 games without him vs 4/13 with him; TOR has allowed bench guards 2% fewer assists than average (likely on him: Ja'Kobe Walter, Jamal Shead); Scottie Barnes can switch onto him (TOR allowed guards 8% fewer assists with him playing; he plays tonight).",
    "result": null
   },
@@ -153586,8 +153616,8 @@
    "line": 3.5,
    "start": "2026-12-02T01:30:00Z",
    "p": 0.609,
-   "price": 0.63,
-   "edge": -0.037,
+   "price": 0.64,
+   "edge": -0.047,
    "news": "Fred VanVleet is out: Reed Sheppard hit the under in 17/27 games without him vs 9/13 with him; TOR has allowed bench guards 2% fewer assists than average (likely on him: Ja'Kobe Walter, Jamal Shead); Scottie Barnes can switch onto him (TOR allowed guards 8% fewer assists with him playing; he plays tonight).",
    "result": null
   },
@@ -153976,8 +154006,8 @@
    "line": 19.5,
    "start": "2026-12-02T00:30:00Z",
    "p": 0.47,
-   "price": 0.64,
-   "edge": -0.186,
+   "price": 0.63,
+   "edge": -0.176,
    "news": "CJ McCollum is out: Aaron Wiggins hit the under in 4/9 games without him vs 5/9 with him; MIA has allowed bench guards 16% more pra than average (likely on him: Pelle Larsson, Ryan Conwell); Ryan Conwell can switch onto him (MIA allowed guards 10% fewer pra with him playing; he plays tonight).",
    "result": null
   },
@@ -154336,8 +154366,8 @@
    "line": 34.5,
    "start": "2026-12-02T02:00:00Z",
    "p": 0.489,
-   "price": 0.52,
-   "edge": -0.048,
+   "price": 0.51,
+   "edge": -0.038,
    "news": "minutes trending up (we project 36, his last 5 avg 38 vs 35 over 15).",
    "result": null
   },
@@ -154531,8 +154561,8 @@
    "line": 34.5,
    "start": "2026-12-02T04:00:00Z",
    "p": 0.469,
-   "price": 0.53,
-   "edge": -0.078,
+   "price": 0.52,
+   "edge": -0.068,
    "news": "Injury report: Questionable:  (official NBA report) MIN has allowed starting forwards 7% fewer pra than average (likely on him: Joan Beringer, Jaden McDaniels); Ayo Dosunmu can switch onto him (MIN allowed forwards 9% fewer pra with him playing; he plays tonight); Jonathan Kuminga can switch onto him (MIN allowed forwards 8% fewer pra with him playing; he plays tonight).",
    "result": null
   },
@@ -154546,8 +154576,8 @@
    "line": 34.5,
    "start": "2026-12-02T04:00:00Z",
    "p": 0.451,
-   "price": 0.5,
-   "edge": -0.066,
+   "price": 0.49,
+   "edge": -0.056,
    "news": "Injury report: Questionable:  (official NBA report) MIN has allowed starting forwards 7% fewer pra than average (likely on him: Joan Beringer, Jaden McDaniels); Ayo Dosunmu can switch onto him (MIN allowed forwards 9% fewer pra with him playing; he plays tonight); Jonathan Kuminga can switch onto him (MIN allowed forwards 8% fewer pra with him playing; he plays tonight).",
    "result": null
   },
@@ -154593,7 +154623,7 @@
    "p": 0.487,
    "price": 0.49,
    "edge": -0.02,
-   "news": "News: Blazers\u2019 Ja Morant injury update vs. Pelicans puts him on precipice of return - Yahoo Sports Damian Lillard is out: Ja Morant hit the over in 1/2 games without him vs 0/4 with him; Vit Krejci is out: Ja Morant hit the over in 1/4 games without him vs 0/3 with him; MIN's G LaMelo Ball is out, an easier matchup; MIN's G Jaylen Clark is out, an easier matchup; MIN has allowed starting guards 3% fewer pra than average (likely on him: Ayo Dosunmu, Terrence Shannon Jr.); LaMelo Ball can switch onto him (MIN allowed guards 10% fewer pra with him playing; he is out tonight); Jonathan Kuminga can switch onto him (MIN allowed guards 9% fewer pra with him playing; he plays tonight).",
+   "news": "News: Ja Morant Injury Update Gives Blazers a Big Decision - Sports Illustrated Damian Lillard is out: Ja Morant hit the over in 1/2 games without him vs 0/4 with him; Vit Krejci is out: Ja Morant hit the over in 1/4 games without him vs 0/3 with him; MIN's G LaMelo Ball is out, an easier matchup; MIN's G Jaylen Clark is out, an easier matchup; MIN has allowed starting guards 3% fewer pra than average (likely on him: Ayo Dosunmu, Terrence Shannon Jr.); LaMelo Ball can switch onto him (MIN allowed guards 10% fewer pra with him playing; he is out tonight); Jonathan Kuminga can switch onto him (MIN allowed guards 9% fewer pra with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -154608,7 +154638,7 @@
    "p": 0.463,
    "price": 0.53,
    "edge": -0.084,
-   "news": "News: Blazers\u2019 Ja Morant injury update vs. Pelicans puts him on precipice of return - Yahoo Sports Damian Lillard is out: Ja Morant hit the under in 1/2 games without him vs 4/4 with him; Vit Krejci is out: Ja Morant hit the under in 3/4 games without him vs 3/3 with him; MIN's G LaMelo Ball is out, an easier matchup; MIN's G Jaylen Clark is out, an easier matchup; MIN has allowed starting guards 3% fewer pra than average (likely on him: Ayo Dosunmu, Terrence Shannon Jr.); LaMelo Ball can switch onto him (MIN allowed guards 10% fewer pra with him playing; he is out tonight); Jonathan Kuminga can switch onto him (MIN allowed guards 9% fewer pra with him playing; he plays tonight).",
+   "news": "News: Ja Morant Injury Update Gives Blazers a Big Decision - Sports Illustrated Damian Lillard is out: Ja Morant hit the under in 1/2 games without him vs 4/4 with him; Vit Krejci is out: Ja Morant hit the under in 3/4 games without him vs 3/3 with him; MIN's G LaMelo Ball is out, an easier matchup; MIN's G Jaylen Clark is out, an easier matchup; MIN has allowed starting guards 3% fewer pra than average (likely on him: Ayo Dosunmu, Terrence Shannon Jr.); LaMelo Ball can switch onto him (MIN allowed guards 10% fewer pra with him playing; he is out tonight); Jonathan Kuminga can switch onto him (MIN allowed guards 9% fewer pra with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -154651,8 +154681,8 @@
    "line": 19.5,
    "start": "2026-12-02T04:00:00Z",
    "p": 0.533,
-   "price": 0.52,
-   "edge": -0.004,
+   "price": 0.51,
+   "edge": 0.006,
    "news": "Damian Lillard is out: Scoot Henderson hit the over in 2/5 games without him vs 3/11 with him; Vit Krejci is out: Scoot Henderson hit the over in 7/21 games without him vs 9/16 with him; Shaedon Sharpe is out: Scoot Henderson hit the over in 16/37 games without him vs 1/3 with him; MIN's G LaMelo Ball is out, an easier matchup; MIN's G Jaylen Clark is out, an easier matchup; MIN has allowed bench guards 0% fewer pra than average (likely on him: Ayo Dosunmu, Terrence Shannon Jr.); LaMelo Ball can switch onto him (MIN allowed guards 10% fewer pra with him playing; he is out tonight); Jonathan Kuminga can switch onto him (MIN allowed guards 9% fewer pra with him playing; he plays tonight); minutes trending up (we project 26, his last 5 avg 27 vs 25 over 15).",
    "result": null
   },
@@ -154666,8 +154696,8 @@
    "line": 19.5,
    "start": "2026-12-02T04:00:00Z",
    "p": 0.447,
-   "price": 0.49,
-   "edge": -0.06,
+   "price": 0.5,
+   "edge": -0.07,
    "news": "Damian Lillard is out: Scoot Henderson hit the under in 3/5 games without him vs 8/11 with him; Vit Krejci is out: Scoot Henderson hit the under in 14/21 games without him vs 7/16 with him; Shaedon Sharpe is out: Scoot Henderson hit the under in 21/37 games without him vs 2/3 with him; MIN's G LaMelo Ball is out, an easier matchup; MIN's G Jaylen Clark is out, an easier matchup; MIN has allowed bench guards 0% fewer pra than average (likely on him: Ayo Dosunmu, Terrence Shannon Jr.); LaMelo Ball can switch onto him (MIN allowed guards 10% fewer pra with him playing; he is out tonight); Jonathan Kuminga can switch onto him (MIN allowed guards 9% fewer pra with him playing; he plays tonight); minutes trending up (we project 26, his last 5 avg 27 vs 25 over 15).",
    "result": null
   },
@@ -154786,8 +154816,8 @@
    "line": 39.5,
    "start": "2026-12-02T01:00:00Z",
    "p": 0.512,
-   "price": 0.5,
-   "edge": -0.005,
+   "price": 0.51,
+   "edge": -0.015,
    "news": "CHI has allowed starting centers 6% more pra than average (likely on him: Nic Claxton); Caleb Wilson can switch onto him (CHI allowed centers 24% fewer pra with him playing; he is out tonight); Isaac Okoro can switch onto him (CHI allowed centers 17% fewer pra with him playing; he plays tonight); those defenders hold shooters 2.2% below their normal FG%, among the league's stingiest.",
    "result": null
   },
@@ -154816,8 +154846,8 @@
    "line": 24.5,
    "start": "2026-12-02T01:00:00Z",
    "p": 0.454,
-   "price": 0.56,
-   "edge": -0.123,
+   "price": 0.55,
+   "edge": -0.113,
    "news": "News: Knicks Announce Major OG Anunoby Injury Update Ahead of Hawks Game - Yahoo Sports CHI's F Caleb Wilson is out, an easier matchup; CHI has allowed starting forwards 16% more pra than average (likely on him: Isaac Okoro, Matas Buzelis); Patrick Williams can switch onto him (CHI allowed forwards 11% fewer pra with him playing; he plays tonight); Nic Claxton can switch onto him (CHI allowed forwards 11% fewer pra with him playing; he plays tonight); minutes trending up (we project 35, his last 5 avg 36 vs 34 over 15).",
    "result": null
   },
@@ -154951,8 +154981,8 @@
    "line": 9.5,
    "start": "2026-12-02T00:30:00Z",
    "p": 0.529,
-   "price": 0.47,
-   "edge": 0.042,
+   "price": 0.46,
+   "edge": 0.052,
    "news": "MIA has allowed starting guards 3% more points than average (likely on him: Davion Mitchell, Pelle Larsson).",
    "result": null
   },
@@ -156136,8 +156166,8 @@
    "line": 3.5,
    "start": "2026-12-02T00:30:00Z",
    "p": 0.37,
-   "price": 0.43,
-   "edge": -0.077,
+   "price": 0.44,
+   "edge": -0.087,
    "news": "News: Pelle Larsson DTD For Dec. 1 Against Hawks Due To Hip Injury - FanDuel ATL's G CJ McCollum is out, an easier matchup; ATL has allowed starting guards 1% fewer rebounds than average (likely on him: Dyson Daniels, Nickeil Alexander-Walker).",
    "result": null
   },
@@ -156151,8 +156181,8 @@
    "line": 3.5,
    "start": "2026-12-02T00:30:00Z",
    "p": 0.57,
-   "price": 0.58,
-   "edge": -0.027,
+   "price": 0.57,
+   "edge": -0.017,
    "news": "News: Pelle Larsson DTD For Dec. 1 Against Hawks Due To Hip Injury - FanDuel ATL's G CJ McCollum is out, an easier matchup; ATL has allowed starting guards 1% fewer rebounds than average (likely on him: Dyson Daniels, Nickeil Alexander-Walker).",
    "result": null
   },
@@ -156361,8 +156391,8 @@
    "line": 5.5,
    "start": "2026-12-02T00:00:00Z",
    "p": 0.486,
-   "price": 0.45,
-   "edge": 0.019,
+   "price": 0.46,
+   "edge": 0.009,
    "news": "CLE has allowed starting forwards 2% more rebounds than average (likely on him: Mario Hezonja); Thomas Bryant can switch onto him (CLE allowed forwards 17% fewer rebounds with him playing; he plays tonight); Meleek Thomas can switch onto him (CLE allowed forwards 13% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -156378,7 +156408,7 @@
    "p": 0.386,
    "price": 0.45,
    "edge": -0.081,
-   "news": "News: Brandon Ingram struggles from field Sunday - FantasyPros PHX has allowed starting forwards 3% fewer rebounds than average (likely on him: Miles Bridges, Dillon Brooks).",
+   "news": "News: Derrick White, Brandon Ingram & More Struggling Buy Low Trade Targets | Fantasy Basketball - WKYC PHX has allowed starting forwards 3% fewer rebounds than average (likely on him: Miles Bridges, Dillon Brooks).",
    "result": null
   },
   {
@@ -156393,7 +156423,7 @@
    "p": 0.564,
    "price": 0.56,
    "edge": -0.013,
-   "news": "News: Brandon Ingram struggles from field Sunday - FantasyPros PHX has allowed starting forwards 3% fewer rebounds than average (likely on him: Miles Bridges, Dillon Brooks).",
+   "news": "News: Derrick White, Brandon Ingram & More Struggling Buy Low Trade Targets | Fantasy Basketball - WKYC PHX has allowed starting forwards 3% fewer rebounds than average (likely on him: Miles Bridges, Dillon Brooks).",
    "result": null
   },
   {
@@ -157218,7 +157248,7 @@
    "p": 0.366,
    "price": 0.42,
    "edge": -0.071,
-   "news": "News: Blazers\u2019 Ja Morant injury update vs. Pelicans puts him on precipice of return - Yahoo Sports Damian Lillard is out: Ja Morant hit the over in 1/2 games without him vs 0/4 with him; Vit Krejci is out: Ja Morant hit the over in 0/4 games without him vs 1/3 with him; MIN's G LaMelo Ball is out, an easier matchup; MIN's G Jaylen Clark is out, an easier matchup; MIN has allowed starting guards 2% more rebounds than average (likely on him: Ayo Dosunmu, Terrence Shannon Jr.); Trey Lyles can switch onto him (MIN allowed guards 12% fewer rebounds with him playing; he plays tonight); Jonathan Kuminga can switch onto him (MIN allowed guards 11% fewer rebounds with him playing; he plays tonight).",
+   "news": "News: Ja Morant Injury Update Gives Blazers a Big Decision - Sports Illustrated Damian Lillard is out: Ja Morant hit the over in 1/2 games without him vs 0/4 with him; Vit Krejci is out: Ja Morant hit the over in 0/4 games without him vs 1/3 with him; MIN's G LaMelo Ball is out, an easier matchup; MIN's G Jaylen Clark is out, an easier matchup; MIN has allowed starting guards 2% more rebounds than average (likely on him: Ayo Dosunmu, Terrence Shannon Jr.); Trey Lyles can switch onto him (MIN allowed guards 12% fewer rebounds with him playing; he plays tonight); Jonathan Kuminga can switch onto him (MIN allowed guards 11% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -157233,7 +157263,7 @@
    "p": 0.564,
    "price": 0.59,
    "edge": -0.043,
-   "news": "News: Blazers\u2019 Ja Morant injury update vs. Pelicans puts him on precipice of return - Yahoo Sports Damian Lillard is out: Ja Morant hit the under in 1/2 games without him vs 4/4 with him; Vit Krejci is out: Ja Morant hit the under in 4/4 games without him vs 2/3 with him; MIN's G LaMelo Ball is out, an easier matchup; MIN's G Jaylen Clark is out, an easier matchup; MIN has allowed starting guards 2% more rebounds than average (likely on him: Ayo Dosunmu, Terrence Shannon Jr.); Trey Lyles can switch onto him (MIN allowed guards 12% fewer rebounds with him playing; he plays tonight); Jonathan Kuminga can switch onto him (MIN allowed guards 11% fewer rebounds with him playing; he plays tonight).",
+   "news": "News: Ja Morant Injury Update Gives Blazers a Big Decision - Sports Illustrated Damian Lillard is out: Ja Morant hit the under in 1/2 games without him vs 4/4 with him; Vit Krejci is out: Ja Morant hit the under in 4/4 games without him vs 2/3 with him; MIN's G LaMelo Ball is out, an easier matchup; MIN's G Jaylen Clark is out, an easier matchup; MIN has allowed starting guards 2% more rebounds than average (likely on him: Ayo Dosunmu, Terrence Shannon Jr.); Trey Lyles can switch onto him (MIN allowed guards 12% fewer rebounds with him playing; he plays tonight); Jonathan Kuminga can switch onto him (MIN allowed guards 11% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -157845,10 +157875,10 @@
    "side": "over",
    "line": 3.5,
    "start": "2026-12-02T01:30:00Z",
-   "p": 0.511,
+   "p": 0.461,
    "price": 0.53,
-   "edge": -0.036,
-   "news": "HOU's G Fred VanVleet is out, an easier matchup; HOU has allowed starting guards 21% fewer rebounds than average (likely on him: Marcus Smart, Amen Thompson); Fred VanVleet can switch onto him (HOU allowed guards 14% fewer rebounds with him playing; he is out tonight).",
+   "edge": -0.086,
+   "news": "News: Ja'Kobe Walter Injury: Questionable for Sunday - RotoWire HOU's G Fred VanVleet is out, an easier matchup; HOU has allowed starting guards 21% fewer rebounds than average (likely on him: Marcus Smart, Amen Thompson); Fred VanVleet can switch onto him (HOU allowed guards 14% fewer rebounds with him playing; he is out tonight).",
    "result": null
   },
   {
@@ -157863,7 +157893,7 @@
    "p": 0.479,
    "price": 0.48,
    "edge": -0.018,
-   "news": "HOU's G Fred VanVleet is out, an easier matchup; HOU has allowed starting guards 21% fewer rebounds than average (likely on him: Marcus Smart, Amen Thompson); Fred VanVleet can switch onto him (HOU allowed guards 14% fewer rebounds with him playing; he is out tonight).",
+   "news": "News: Ja'Kobe Walter Injury: Questionable for Sunday - RotoWire HOU's G Fred VanVleet is out, an easier matchup; HOU has allowed starting guards 21% fewer rebounds than average (likely on him: Marcus Smart, Amen Thompson); Fred VanVleet can switch onto him (HOU allowed guards 14% fewer rebounds with him playing; he is out tonight).",
    "result": null
   },
   {
