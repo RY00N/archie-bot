@@ -475,3 +475,9 @@ Note: v2 files are H.264 10-bit HLG in archie-bot larp-media/ (same raw URL patt
 | hourly | r362-fans-stressing.mp4 | stress free #lakers #nba #nightdrive #nightlife #latenight | queued (steady clips) |
 | hourly | r363-hotel-night.mp4 | hotel night #hotel #vegas #ferrari #nightlife #latenight | queued (steady clips) |
 | hourly | r364-ferrari-keys.mp4 | working on it #ferrari #nightdrive #carsofinstagram #nightlife #latenight | queued (steady clips) |
+| hourly | r365-tuesday-plans.mp4 | repeat #nightdrive #bmwm4 #tuesday #nightlife #latenight | queued (steady clips) |
+| hourly | r366-two-ferraris.mp4 | kept score #ferrari #bmwm4 #carsofinstagram #nightlife #latenight | queued (steady clips) |
+| hourly | r367-date-night.mp4 | date night #dinner #sushi #corvette #nightlife #latenight | queued (steady clips) |
+| hourly | r368-home-game.mp4 | home game #lakers #nba #mclaren #nightlife #latenight | queued (steady clips) |
+| hourly | r369-valet.mp4 | valet #hotel #amg #vegas #nightlife #latenight | queued (steady clips) |
+| hourly | r370-past-midnight.mp4 | past midnight #nightdrive #bmwm4 #midnight #nightlife #latenight | queued (steady clips) |
