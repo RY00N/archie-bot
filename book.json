@@ -6795,20 +6795,8 @@
   "kalshi_props_today": 50,
   "kalshi_priced_today": 0,
   "books_on_kalshi_props": {
-   "AN Consensus": 50,
-   "AN Open": 50,
-   "BetMGM": 34,
-   "BetRivers": 40,
-   "Caesars": 43,
-   "DraftKings": 44,
-   "FanDuel": 42,
-   "Fanatics": 37,
-   "Parx": 40,
-   "Pinnacle": 23,
    "Sleeper": 44,
-   "Underdog": 50,
-   "Unibet": 14,
-   "bet365": 48
+   "Underdog": 50
   },
   "data_files": [
    "mlb.sqlite",
