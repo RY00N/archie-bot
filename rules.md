@@ -147,3 +147,4 @@ Moves to an Interactive Brokers paper account once Ryan opens one.
 - 2026-11-21: early-close days. rules.json half_days {"2026-11-27": 775, "2026-12-24": 775} (12:55pm ET) for f5book, tsbook and the live options mirror: every position is sold by 12:55pm on the 1:00pm-close days instead of 2:30/3:55, which would be after the close. The options book already sells at 10:35.
 - 2026-11-23: optlive retry now bids up to the per-trade cap (limit clipped to cap/100 per contract) instead of skipping when the chase price is a few cents over. Caps unchanged.
 - 2026-11-25: optbot now reloads optlive.py every 5 minutes like the other books. Before this, optlive code changes (11/23 bid-to-cap, 11/24 decision note) only ran after a full bot restart. Caps unchanged.
+- 2026-12-02: Real-money options (optlive) turned OFF (options.live.enabled=false) at Reza's request ("Fade archie, let him still paper trade"). Paper books unchanged. Re-enable only with Reza's OK.
