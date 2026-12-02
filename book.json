@@ -7055,22 +7055,22 @@
    "secs": 0.0
   },
   "props_at": "2026-12-02 16:00 PT",
-  "props_today": 1147,
-  "kalshi_props_today": 652,
-  "kalshi_priced_today": 17,
+  "props_today": 1163,
+  "kalshi_props_today": 656,
+  "kalshi_priced_today": 16,
   "books_on_kalshi_props": {
-   "AN Consensus": 651,
-   "AN Open": 652,
-   "BetMGM": 371,
-   "BetRivers": 509,
-   "Caesars": 552,
-   "DraftKings": 579,
-   "FanDuel": 546,
-   "Fanatics": 529,
-   "Parx": 508,
+   "AN Consensus": 655,
+   "AN Open": 656,
+   "BetMGM": 373,
+   "BetRivers": 512,
+   "Caesars": 556,
+   "DraftKings": 583,
+   "FanDuel": 549,
+   "Fanatics": 531,
+   "Parx": 511,
    "Pinnacle": 357,
-   "Sleeper": 639,
-   "Underdog": 652,
+   "Sleeper": 643,
+   "Underdog": 656,
    "Unibet": 107,
    "bet365": 636
   },
@@ -153508,8 +153508,8 @@
    "line": 0.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.294,
-   "price": 0.27,
-   "edge": 0.01,
+   "price": 0.29,
+   "edge": -0.01,
    "news": "Moritz Wagner is out: Day'Ron Sharpe hit the over in 2/5 games without him vs 4/15 with him; OKC has allowed starting centers 24% fewer threes than average (likely on him: Aday Mara, Isaiah Hartenstein); Jaylin Williams can switch onto him (OKC allowed centers 30% fewer threes with him playing; he is out tonight); Isaiah Hartenstein can switch onto him (OKC allowed centers 21% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -153613,8 +153613,8 @@
    "line": 0.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.312,
-   "price": 0.41,
-   "edge": -0.115,
+   "price": 0.42,
+   "edge": -0.125,
    "news": "Nolan Traore is out: Keon Ellis hit the under in 1/6 games without him vs 2/6 with him; OKC has allowed bench guards 24% more threes than average (likely on him: Ajay Mitchell, Jared McCain); Josh Dix can switch onto him (OKC allowed guards 17% fewer threes with him playing; he plays tonight); Ajay Mitchell can switch onto him (OKC allowed guards 16% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -153733,8 +153733,8 @@
    "line": 1.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.532,
-   "price": 0.57,
-   "edge": -0.055,
+   "price": 0.56,
+   "edge": -0.045,
    "news": "OKC has allowed bench forwards 18% more threes than average (likely on him: Brooks Barnhizer); Chet Holmgren can switch onto him (OKC allowed forwards 21% fewer threes with him playing; he is out tonight); Cason Wallace can switch onto him (OKC allowed forwards 16% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -153927,10 +153927,10 @@
    "side": "over",
    "line": 1.5,
    "start": "2026-12-03T00:30:00Z",
-   "p": 0.357,
+   "p": 0.407,
    "price": 0.37,
-   "edge": -0.029,
-   "news": "News: Baylor Scheierman just helped the Boston Celtics snap their second-half offensive slumps - Celtics Wire CHA's G Dennis Schroder is out, an easier matchup; CHA has allowed bench guards 1% more threes than average (likely on him: Grayson Allen, Sion James); Dennis Schroder can switch onto him (CHA allowed guards 16% fewer threes with him playing; he is out tonight); Grayson Allen can switch onto him (CHA allowed guards 9% fewer threes with him playing; he plays tonight).",
+   "edge": 0.021,
+   "news": "CHA's G Dennis Schroder is out, an easier matchup; CHA has allowed bench guards 1% more threes than average (likely on him: Grayson Allen, Sion James); Dennis Schroder can switch onto him (CHA allowed guards 16% fewer threes with him playing; he is out tonight); Grayson Allen can switch onto him (CHA allowed guards 9% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -153945,7 +153945,7 @@
    "p": 0.583,
    "price": 0.64,
    "edge": -0.073,
-   "news": "News: Baylor Scheierman just helped the Boston Celtics snap their second-half offensive slumps - Celtics Wire CHA's G Dennis Schroder is out, an easier matchup; CHA has allowed bench guards 1% more threes than average (likely on him: Grayson Allen, Sion James); Dennis Schroder can switch onto him (CHA allowed guards 16% fewer threes with him playing; he is out tonight); Grayson Allen can switch onto him (CHA allowed guards 9% fewer threes with him playing; he plays tonight).",
+   "news": "CHA's G Dennis Schroder is out, an easier matchup; CHA has allowed bench guards 1% more threes than average (likely on him: Grayson Allen, Sion James); Dennis Schroder can switch onto him (CHA allowed guards 16% fewer threes with him playing; he is out tonight); Grayson Allen can switch onto him (CHA allowed guards 9% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -154320,7 +154320,7 @@
    "p": 0.417,
    "price": 0.36,
    "edge": 0.041,
-   "news": "News: Nuggets reveal unfortunate Jamal Murray, Aaron Gordon final injury status vs Pistons - BasketNews.com Spencer Jones is out: Aaron Gordon hit the over in 8/18 games without him vs 4/22 with him; PHI's F Dean Wade is out, an easier matchup; PHI has allowed starting forwards 18% more threes than average (likely on him: Jabari Walker); LeBron James can switch onto him (PHI allowed forwards 17% fewer threes with him playing; he is out tonight); Joel Embiid can switch onto him (PHI allowed forwards 14% fewer threes with him playing; he is out tonight).",
+   "news": "News: Aaron Gordon (knee) removed from injury report - NBC Sports Spencer Jones is out: Aaron Gordon hit the over in 8/18 games without him vs 4/22 with him; PHI's F Dean Wade is out, an easier matchup; PHI has allowed starting forwards 18% more threes than average (likely on him: Jabari Walker); LeBron James can switch onto him (PHI allowed forwards 17% fewer threes with him playing; he is out tonight); Joel Embiid can switch onto him (PHI allowed forwards 14% fewer threes with him playing; he is out tonight).",
    "result": null
   },
   {
@@ -154335,7 +154335,7 @@
    "p": 0.533,
    "price": 0.65,
    "edge": -0.133,
-   "news": "News: Nuggets reveal unfortunate Jamal Murray, Aaron Gordon final injury status vs Pistons - BasketNews.com Spencer Jones is out: Aaron Gordon hit the under in 10/18 games without him vs 18/22 with him; PHI's F Dean Wade is out, an easier matchup; PHI has allowed starting forwards 18% more threes than average (likely on him: Jabari Walker); LeBron James can switch onto him (PHI allowed forwards 17% fewer threes with him playing; he is out tonight); Joel Embiid can switch onto him (PHI allowed forwards 14% fewer threes with him playing; he is out tonight).",
+   "news": "News: Aaron Gordon (knee) removed from injury report - NBC Sports Spencer Jones is out: Aaron Gordon hit the under in 10/18 games without him vs 18/22 with him; PHI's F Dean Wade is out, an easier matchup; PHI has allowed starting forwards 18% more threes than average (likely on him: Jabari Walker); LeBron James can switch onto him (PHI allowed forwards 17% fewer threes with him playing; he is out tonight); Joel Embiid can switch onto him (PHI allowed forwards 14% fewer threes with him playing; he is out tonight).",
    "result": null
   },
   {
@@ -154797,10 +154797,10 @@
    "side": "over",
    "line": 1.5,
    "start": "2026-12-03T01:00:00Z",
-   "p": 0.713,
+   "p": 0.663,
    "price": 0.65,
-   "edge": 0.047,
-   "news": "NOP's G Bennedict Mathurin is out, an easier matchup; NOP's G Dejounte Murray is out, an easier matchup; NOP has allowed starting guards 12% more threes than average.",
+   "edge": -0.003,
+   "news": "News: Austin Reaves Explains Why Lakers Can Bounce Back From Recent Struggles - Sports Illustrated NOP's G Bennedict Mathurin is out, an easier matchup; NOP's G Dejounte Murray is out, an easier matchup; NOP has allowed starting guards 12% more threes than average.",
    "result": null
   },
   {
@@ -154815,7 +154815,7 @@
    "p": 0.267,
    "price": 0.36,
    "edge": -0.109,
-   "news": "NOP's G Bennedict Mathurin is out, an easier matchup; NOP's G Dejounte Murray is out, an easier matchup; NOP has allowed starting guards 12% more threes than average.",
+   "news": "News: Austin Reaves Explains Why Lakers Can Bounce Back From Recent Struggles - Sports Illustrated NOP's G Bennedict Mathurin is out, an easier matchup; NOP's G Dejounte Murray is out, an easier matchup; NOP has allowed starting guards 12% more threes than average.",
    "result": null
   },
   {
@@ -154827,10 +154827,10 @@
    "side": "over",
    "line": 2.5,
    "start": "2026-12-03T01:00:00Z",
-   "p": 0.507,
+   "p": 0.457,
    "price": 0.39,
-   "edge": 0.1,
-   "news": "NOP's G Bennedict Mathurin is out, an easier matchup; NOP's G Dejounte Murray is out, an easier matchup; NOP has allowed starting guards 12% more threes than average.",
+   "edge": 0.05,
+   "news": "News: Austin Reaves Explains Why Lakers Can Bounce Back From Recent Struggles - Sports Illustrated NOP's G Bennedict Mathurin is out, an easier matchup; NOP's G Dejounte Murray is out, an easier matchup; NOP has allowed starting guards 12% more threes than average.",
    "result": null
   },
   {
@@ -154845,7 +154845,7 @@
    "p": 0.473,
    "price": 0.62,
    "edge": -0.163,
-   "news": "NOP's G Bennedict Mathurin is out, an easier matchup; NOP's G Dejounte Murray is out, an easier matchup; NOP has allowed starting guards 12% more threes than average.",
+   "news": "News: Austin Reaves Explains Why Lakers Can Bounce Back From Recent Struggles - Sports Illustrated NOP's G Bennedict Mathurin is out, an easier matchup; NOP's G Dejounte Murray is out, an easier matchup; NOP has allowed starting guards 12% more threes than average.",
    "result": null
   },
   {
@@ -154933,8 +154933,8 @@
    "line": 1.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.535,
-   "price": 0.6,
-   "edge": -0.082,
+   "price": 0.59,
+   "edge": -0.072,
    "news": "NOP's G Bennedict Mathurin is out, an easier matchup; NOP's G Dejounte Murray is out, an easier matchup; NOP has allowed starting guards 12% more threes than average.",
    "result": null
   },
@@ -154963,8 +154963,8 @@
    "line": 1.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.585,
-   "price": 0.64,
-   "edge": -0.071,
+   "price": 0.63,
+   "edge": -0.061,
    "news": "News: Sandro Mamukelashvili must snap out of his slump before Lakers regret talk grows - Lake Show Life NOP's F Herbert Jones is out, an easier matchup.",
    "result": null
   },
@@ -155338,8 +155338,8 @@
    "line": 0.5,
    "start": "2026-12-03T00:00:00Z",
    "p": 0.458,
-   "price": 0.48,
-   "edge": -0.039,
+   "price": 0.47,
+   "edge": -0.029,
    "news": "News: Isaiah Stewart is not on the injury report for the \u2026 - Yahoo DET has allowed bench centers 16% fewer threes than average (likely on him: Isaac Jones); Jalen Duren can switch onto him (DET allowed centers 43% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -155353,8 +155353,8 @@
    "line": 0.5,
    "start": "2026-12-03T00:00:00Z",
    "p": 0.492,
-   "price": 0.6,
-   "edge": -0.125,
+   "price": 0.59,
+   "edge": -0.115,
    "news": "News: Isaiah Stewart is not on the injury report for the \u2026 - Yahoo DET has allowed bench centers 16% fewer threes than average (likely on him: Isaac Jones); Jalen Duren can switch onto him (DET allowed centers 43% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -155413,8 +155413,8 @@
    "line": 0.5,
    "start": "2026-12-03T00:00:00Z",
    "p": 0.361,
-   "price": 0.47,
-   "edge": -0.126,
+   "price": 0.5,
+   "edge": -0.157,
    "news": "Cameron Boozer is out: Kris Murray hit the under in 0/2 games without him vs 4/7 with him; Jerami Grant is out: Kris Murray hit the under in 0/3 games without him vs 4/6 with him; GG Jackson is out: Kris Murray hit the under in 2/5 games without him vs 3/5 with him; DET has allowed starting forwards 14% fewer threes than average (likely on him: Duncan Robinson, Paul Reed); Ronald Holland II can switch onto him (DET allowed forwards 11% fewer threes with him playing; he plays tonight); Chaz Lanier can switch onto him (DET allowed forwards 11% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -155428,8 +155428,8 @@
    "line": 0.5,
    "start": "2026-12-03T00:00:00Z",
    "p": 0.502,
-   "price": 0.63,
-   "edge": -0.144,
+   "price": 0.62,
+   "edge": -0.134,
    "news": "Cameron Boozer is out: Taylor Hendricks hit the over in 4/6 games without him vs 4/5 with him; Jerami Grant is out: Taylor Hendricks hit the over in 4/7 games without him vs 4/4 with him; DET has allowed bench forwards 16% more threes than average (likely on him: Paul Reed, Ronald Holland II); Ronald Holland II can switch onto him (DET allowed forwards 11% fewer threes with him playing; he plays tonight); Chaz Lanier can switch onto him (DET allowed forwards 11% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -156147,10 +156147,10 @@
    "side": "over",
    "line": 2.5,
    "start": "2026-12-03T01:00:00Z",
-   "p": 0.527,
+   "p": 0.577,
    "price": 0.6,
-   "edge": -0.09,
-   "news": "News: Kyrie Irving (knee) removed from injury report - NBC Sports ORL has allowed starting guards 15% more threes than average (likely on him: Desmond Bane, Anthony Black); Jase Richardson can switch onto him (ORL allowed guards 8% fewer threes with him playing; he plays tonight).",
+   "edge": -0.04,
+   "news": "ORL has allowed starting guards 15% more threes than average (likely on him: Desmond Bane, Anthony Black); Jase Richardson can switch onto him (ORL allowed guards 8% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -156165,7 +156165,7 @@
    "p": 0.423,
    "price": 0.41,
    "edge": -0.004,
-   "news": "News: Kyrie Irving (knee) removed from injury report - NBC Sports ORL has allowed starting guards 15% more threes than average (likely on him: Desmond Bane, Anthony Black); Jase Richardson can switch onto him (ORL allowed guards 8% fewer threes with him playing; he plays tonight).",
+   "news": "ORL has allowed starting guards 15% more threes than average (likely on him: Desmond Bane, Anthony Black); Jase Richardson can switch onto him (ORL allowed guards 8% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -156177,10 +156177,10 @@
    "side": "over",
    "line": 3.5,
    "start": "2026-12-03T01:00:00Z",
-   "p": 0.354,
+   "p": 0.404,
    "price": 0.39,
-   "edge": -0.053,
-   "news": "News: Kyrie Irving (knee) removed from injury report - NBC Sports ORL has allowed starting guards 15% more threes than average (likely on him: Desmond Bane, Anthony Black); Jase Richardson can switch onto him (ORL allowed guards 8% fewer threes with him playing; he plays tonight).",
+   "edge": -0.003,
+   "news": "ORL has allowed starting guards 15% more threes than average (likely on him: Desmond Bane, Anthony Black); Jase Richardson can switch onto him (ORL allowed guards 8% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -156195,7 +156195,7 @@
    "p": 0.596,
    "price": 0.62,
    "edge": -0.04,
-   "news": "News: Kyrie Irving (knee) removed from injury report - NBC Sports ORL has allowed starting guards 15% more threes than average (likely on him: Desmond Bane, Anthony Black); Jase Richardson can switch onto him (ORL allowed guards 8% fewer threes with him playing; he plays tonight).",
+   "news": "ORL has allowed starting guards 15% more threes than average (likely on him: Desmond Bane, Anthony Black); Jase Richardson can switch onto him (ORL allowed guards 8% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -156343,8 +156343,8 @@
    "line": 1.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.567,
-   "price": 0.63,
-   "edge": -0.079,
+   "price": 0.64,
+   "edge": -0.089,
    "news": "DAL's G Marcus Sasser is out, an easier matchup; DAL has allowed starting guards 10% fewer threes than average (likely on him: Kyrie Irving, Max Christie); Kyrie Irving can switch onto him (DAL allowed guards 18% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -156958,8 +156958,8 @@
    "line": 2.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.439,
-   "price": 0.48,
-   "edge": -0.058,
+   "price": 0.49,
+   "edge": -0.068,
    "news": "SAS's G Stephon Castle is out, an easier matchup; SAS has allowed starting guards 4% fewer threes than average (likely on him: Dylan Harper, Devin Vassell); Carter Bryant can switch onto him (SAS allowed guards 12% fewer threes with him playing; he plays tonight); Dylan Harper can switch onto him (SAS allowed guards 12% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -157318,8 +157318,8 @@
    "line": 5.5,
    "start": "2026-12-03T00:00:00Z",
    "p": 0.41,
-   "price": 0.46,
-   "edge": -0.067,
+   "price": 0.44,
+   "edge": -0.047,
    "news": "News: Jamal Murray (knee) removed from injury report - NBC Sports PHI's G Jaylen Brown is out, an easier matchup; PHI has allowed starting guards 11% fewer assists than average (likely on him: Anfernee Simons, Tyrese Maxey).",
    "result": null
   },
@@ -157333,8 +157333,8 @@
    "line": 5.5,
    "start": "2026-12-03T00:00:00Z",
    "p": 0.53,
-   "price": 0.55,
-   "edge": -0.037,
+   "price": 0.57,
+   "edge": -0.057,
    "news": "News: Jamal Murray (knee) removed from injury report - NBC Sports PHI's G Jaylen Brown is out, an easier matchup; PHI has allowed starting guards 11% fewer assists than average (likely on him: Anfernee Simons, Tyrese Maxey).",
    "result": null
   },
@@ -157468,8 +157468,8 @@
    "line": 1.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.667,
-   "price": 0.65,
-   "edge": 0.001,
+   "price": 0.64,
+   "edge": 0.011,
    "news": "NOP's G Bennedict Mathurin is out, an easier matchup; NOP's G Dejounte Murray is out, an easier matchup; NOP has allowed starting guards 13% more assists than average.",
    "result": null
   },
@@ -157483,8 +157483,8 @@
    "line": 1.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.313,
-   "price": 0.36,
-   "edge": -0.063,
+   "price": 0.37,
+   "edge": -0.073,
    "news": "NOP's G Bennedict Mathurin is out, an easier matchup; NOP's G Dejounte Murray is out, an easier matchup; NOP has allowed starting guards 13% more assists than average.",
    "result": null
   },
@@ -157498,8 +157498,8 @@
    "line": 5.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.452,
-   "price": 0.47,
-   "edge": -0.035,
+   "price": 0.48,
+   "edge": -0.045,
    "news": "LAL has allowed starting guards 7% fewer assists than average (likely on him: Luka Doncic, Austin Reaves).",
    "result": null
   },
@@ -158150,6 +158150,36 @@
   },
   {
    "date": "2026-12-02",
+   "ticker": "KXNBAAST-26DEC02TORSAS-TORJSHEAD1-10",
+   "league": "nba",
+   "player": "Jamal Shead",
+   "stat": "assists",
+   "side": "over",
+   "line": 9.5,
+   "start": "2026-12-03T01:00:00Z",
+   "p": 0.371,
+   "price": 0.44,
+   "edge": -0.086,
+   "news": "SAS's G Stephon Castle is out, an easier matchup; SAS has allowed bench guards 9% fewer assists than average (likely on him: Dylan Harper, Jordan McLaughlin); Carter Bryant can switch onto him (SAS allowed guards 9% fewer assists with him playing; he plays tonight).",
+   "result": null
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "KXNBAAST-26DEC02TORSAS-TORJSHEAD1-10",
+   "league": "nba",
+   "player": "Jamal Shead",
+   "stat": "assists",
+   "side": "under",
+   "line": 9.5,
+   "start": "2026-12-03T01:00:00Z",
+   "p": 0.619,
+   "price": 0.57,
+   "edge": 0.032,
+   "news": "SAS's G Stephon Castle is out, an easier matchup; SAS has allowed bench guards 9% fewer assists than average (likely on him: Dylan Harper, Jordan McLaughlin); Carter Bryant can switch onto him (SAS allowed guards 9% fewer assists with him playing; he plays tonight).",
+   "result": null
+  },
+  {
+   "date": "2026-12-02",
    "ticker": "KXNBAAST-26DEC02TORSAS-TORJWALTER14-2",
    "league": "nba",
    "player": "Ja'Kobe Walter",
@@ -158250,7 +158280,7 @@
    "p": 0.49,
    "price": 0.42,
    "edge": 0.053,
-   "news": "News: Daniel Gafford Injury: Upgraded to probable - RotoWire Tobi Lawal (F) is out, so Daniel Gafford's role likely grows; Sergio de Larrea (F) is out, so Daniel Gafford's role likely grows; ORL has allowed starting forwards 17% more blocks than average (likely on him: Franz Wagner, Tristan da Silva); Noah Penda can switch onto him (ORL allowed forwards 38% fewer blocks with him playing; he is out tonight); Jalen Suggs can switch onto him (ORL allowed forwards 22% fewer blocks with him playing; he plays tonight).",
+   "news": "News: Daniel Gafford injury update ahead of Celtics - TalkBasket.net Tobi Lawal (F) is out, so Daniel Gafford's role likely grows; Sergio de Larrea (F) is out, so Daniel Gafford's role likely grows; ORL has allowed starting forwards 17% more blocks than average (likely on him: Franz Wagner, Tristan da Silva); Noah Penda can switch onto him (ORL allowed forwards 38% fewer blocks with him playing; he is out tonight); Jalen Suggs can switch onto him (ORL allowed forwards 22% fewer blocks with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -158265,7 +158295,7 @@
    "p": 0.4,
    "price": 0.59,
    "edge": -0.207,
-   "news": "News: Daniel Gafford Injury: Upgraded to probable - RotoWire Tobi Lawal (F) is out, so Daniel Gafford's role likely grows; Sergio de Larrea (F) is out, so Daniel Gafford's role likely grows; ORL has allowed starting forwards 17% more blocks than average (likely on him: Franz Wagner, Tristan da Silva); Noah Penda can switch onto him (ORL allowed forwards 38% fewer blocks with him playing; he is out tonight); Jalen Suggs can switch onto him (ORL allowed forwards 22% fewer blocks with him playing; he plays tonight).",
+   "news": "News: Daniel Gafford injury update ahead of Celtics - TalkBasket.net Tobi Lawal (F) is out, so Daniel Gafford's role likely grows; Sergio de Larrea (F) is out, so Daniel Gafford's role likely grows; ORL has allowed starting forwards 17% more blocks than average (likely on him: Franz Wagner, Tristan da Silva); Noah Penda can switch onto him (ORL allowed forwards 38% fewer blocks with him playing; he is out tonight); Jalen Suggs can switch onto him (ORL allowed forwards 22% fewer blocks with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -158520,7 +158550,7 @@
    "p": 0.54,
    "price": 0.5,
    "edge": 0.023,
-   "news": "News: Nuggets reveal unfortunate Jamal Murray, Aaron Gordon final injury status vs Pistons - BasketNews.com Spencer Jones is out: Aaron Gordon hit the over in 12/18 games without him vs 9/22 with him; PHI's F Dean Wade is out, an easier matchup; PHI has allowed starting forwards 5% more pra than average (likely on him: Jabari Walker); LeBron James can switch onto him (PHI allowed forwards 9% fewer pra with him playing; he is out tonight).",
+   "news": "News: Aaron Gordon (knee) removed from injury report - NBC Sports Spencer Jones is out: Aaron Gordon hit the over in 12/18 games without him vs 9/22 with him; PHI's F Dean Wade is out, an easier matchup; PHI has allowed starting forwards 5% more pra than average (likely on him: Jabari Walker); LeBron James can switch onto him (PHI allowed forwards 9% fewer pra with him playing; he is out tonight).",
    "result": null
   },
   {
@@ -158535,7 +158565,7 @@
    "p": 0.41,
    "price": 0.51,
    "edge": -0.117,
-   "news": "News: Nuggets reveal unfortunate Jamal Murray, Aaron Gordon final injury status vs Pistons - BasketNews.com Spencer Jones is out: Aaron Gordon hit the under in 6/18 games without him vs 13/22 with him; PHI's F Dean Wade is out, an easier matchup; PHI has allowed starting forwards 5% more pra than average (likely on him: Jabari Walker); LeBron James can switch onto him (PHI allowed forwards 9% fewer pra with him playing; he is out tonight).",
+   "news": "News: Aaron Gordon (knee) removed from injury report - NBC Sports Spencer Jones is out: Aaron Gordon hit the under in 6/18 games without him vs 13/22 with him; PHI's F Dean Wade is out, an easier matchup; PHI has allowed starting forwards 5% more pra than average (likely on him: Jabari Walker); LeBron James can switch onto him (PHI allowed forwards 9% fewer pra with him playing; he is out tonight).",
    "result": null
   },
   {
@@ -158608,8 +158638,8 @@
    "line": 14.5,
    "start": "2026-12-03T00:00:00Z",
    "p": 0.325,
-   "price": 0.49,
-   "edge": -0.182,
+   "price": 0.5,
+   "edge": -0.193,
    "news": "Jaylen Brown is out: Kentavious Caldwell-Pope hit the over in 0/4 games without him vs 4/13 with him; DEN has allowed bench guards 4% fewer pra than average (likely on him: DeMar DeRozan, Julian Strawther); Trevon Brazile can switch onto him (DEN allowed guards 10% fewer pra with him playing; he plays tonight); Marvin Bagley III can switch onto him (DEN allowed guards 10% fewer pra with him playing; he plays tonight).",
    "result": null
   },
@@ -158773,8 +158803,8 @@
    "line": 14.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.502,
-   "price": 0.54,
-   "edge": -0.055,
+   "price": 0.53,
+   "edge": -0.045,
    "news": "News: Sandro Mamukelashvili must snap out of his slump before Lakers regret talk grows - Lake Show Life NOP's F Herbert Jones is out, an easier matchup; minutes trending down (we project 20, his last 5 avg 18 vs 21 over 15).",
    "result": null
   },
@@ -158938,8 +158968,8 @@
    "line": 24.5,
    "start": "2026-12-03T00:00:00Z",
    "p": 0.662,
-   "price": 0.53,
-   "edge": 0.115,
+   "price": 0.52,
+   "edge": 0.125,
    "news": "Cade Cunningham is out: Daniss Jenkins hit the over in 12/18 games without him vs 5/12 with him; Ebuka Okorie (G) is out, so Daniss Jenkins's role likely grows; MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed starting guards 5% more pra than average (likely on him: Cam Spencer, Ty Jerome); Cameron Boozer can switch onto him (MEM allowed guards 16% fewer pra with him playing; he is out tonight); Jerami Grant can switch onto him (MEM allowed guards 11% fewer pra with him playing; he is out tonight).",
    "result": null
   },
@@ -158968,8 +158998,8 @@
    "line": 24.5,
    "start": "2026-12-03T00:00:00Z",
    "p": 0.558,
-   "price": 0.51,
-   "edge": 0.031,
+   "price": 0.5,
+   "edge": 0.041,
    "news": "Cade Cunningham is out: Isaiah Joe hit the over in 2/3 games without him vs 0/4 with him; Ebuka Okorie is out: Isaiah Joe hit the over in 2/7 games without him vs 0/3 with him; MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed bench guards 4% fewer pra than average (likely on him: Cam Spencer, Javon Small); Cameron Boozer can switch onto him (MEM allowed guards 16% fewer pra with him playing; he is out tonight); Jerami Grant can switch onto him (MEM allowed guards 11% fewer pra with him playing; he is out tonight).",
    "result": null
   },
@@ -159133,8 +159163,8 @@
    "line": 24.5,
    "start": "2026-12-03T03:30:00Z",
    "p": 0.529,
-   "price": 0.54,
-   "edge": -0.028,
+   "price": 0.53,
+   "edge": -0.018,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -159178,8 +159208,8 @@
    "line": 19.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.519,
-   "price": 0.48,
-   "edge": 0.022,
+   "price": 0.47,
+   "edge": 0.032,
    "news": "NYK's G Jordan Clarkson is out, an easier matchup; NYK has allowed starting guards 10% fewer pra than average (likely on him: Jalen Brunson, Josh Hart); Jose Alvarado can switch onto him (NYK allowed guards 13% fewer pra with him playing; he plays tonight); Landry Shamet can switch onto him (NYK allowed guards 10% fewer pra with him playing; he plays tonight).",
    "result": null
   },
@@ -159357,10 +159387,10 @@
    "side": "over",
    "line": 29.5,
    "start": "2026-12-03T01:00:00Z",
-   "p": 0.544,
+   "p": 0.594,
    "price": 0.51,
-   "edge": 0.017,
-   "news": "News: Kyrie Irving (knee) removed from injury report - NBC Sports Marcus Sasser is out: Kyrie Irving hit the over in 5/10 games without him vs 0/3 with him; ORL has allowed starting guards 3% fewer pra than average (likely on him: Desmond Bane, Anthony Black).",
+   "edge": 0.067,
+   "news": "Marcus Sasser is out: Kyrie Irving hit the over in 5/10 games without him vs 0/3 with him; ORL has allowed starting guards 3% fewer pra than average (likely on him: Desmond Bane, Anthony Black).",
    "result": null
   },
   {
@@ -159373,9 +159403,9 @@
    "line": 29.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.406,
-   "price": 0.5,
-   "edge": -0.111,
-   "news": "News: Kyrie Irving (knee) removed from injury report - NBC Sports Marcus Sasser is out: Kyrie Irving hit the under in 5/10 games without him vs 3/3 with him; ORL has allowed starting guards 3% fewer pra than average (likely on him: Desmond Bane, Anthony Black).",
+   "price": 0.52,
+   "edge": -0.131,
+   "news": "Marcus Sasser is out: Kyrie Irving hit the under in 5/10 games without him vs 3/3 with him; ORL has allowed starting guards 3% fewer pra than average (likely on him: Desmond Bane, Anthony Black).",
    "result": null
   },
   {
@@ -159583,8 +159613,8 @@
    "line": 19.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.48,
-   "price": 0.54,
-   "edge": -0.077,
+   "price": 0.53,
+   "edge": -0.067,
    "news": "TOR has allowed starting guards 2% fewer pra than average (likely on him: Jamal Shead, Ja'Kobe Walter); minutes trending up (we project 32, his last 5 avg 33 vs 31 over 15).",
    "result": null
   },
@@ -159868,8 +159898,8 @@
    "line": 9.5,
    "start": "2026-12-03T00:00:00Z",
    "p": 0.461,
-   "price": 0.48,
-   "edge": -0.036,
+   "price": 0.49,
+   "edge": -0.046,
    "news": "News: DeMar DeRozan (back) off injury report vs. 76ers - NBC Sports PHI's G Jaylen Brown is out, an easier matchup; PHI has allowed bench guards 8% fewer points than average (likely on him: Kentavious Caldwell-Pope, Anfernee Simons).",
    "result": null
   },
@@ -159988,8 +160018,8 @@
    "line": 9.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.485,
-   "price": 0.42,
-   "edge": 0.048,
+   "price": 0.4,
+   "edge": 0.068,
    "news": "IND has allowed starting guards 6% more points than average (likely on him: Andrew Nembhard, Quenton Jackson).",
    "result": null
   },
@@ -160003,8 +160033,8 @@
    "line": 9.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.515,
-   "price": 0.59,
-   "edge": -0.092,
+   "price": 0.61,
+   "edge": -0.112,
    "news": "IND has allowed starting guards 6% more points than average (likely on him: Andrew Nembhard, Quenton Jackson).",
    "result": null
   },
@@ -160363,8 +160393,8 @@
    "line": 14.5,
    "start": "2026-12-03T03:30:00Z",
    "p": 0.489,
-   "price": 0.47,
-   "edge": 0.002,
+   "price": 0.48,
+   "edge": -0.008,
    "news": "Injury report: Questionable:  (official NBA report) MIN has allowed starting forwards 7% fewer points than average (likely on him: Joan Beringer, Jaden McDaniels); Ayo Dosunmu can switch onto him (MIN allowed forwards 12% fewer points with him playing; he plays tonight); Trey Lyles can switch onto him (MIN allowed forwards 10% fewer points with him playing; he plays tonight); minutes trending up (we project 32, his last 5 avg 33 vs 30 over 15).",
    "result": null
   },
@@ -160438,8 +160468,8 @@
    "line": 14.5,
    "start": "2026-12-03T03:30:00Z",
    "p": 0.513,
-   "price": 0.57,
-   "edge": -0.074,
+   "price": 0.56,
+   "edge": -0.064,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -161187,10 +161217,10 @@
    "side": "over",
    "line": 3.5,
    "start": "2026-12-03T00:30:00Z",
-   "p": 0.369,
+   "p": 0.419,
    "price": 0.38,
-   "edge": -0.027,
-   "news": "News: Baylor Scheierman just helped the Boston Celtics snap their second-half offensive slumps - Celtics Wire CHA's G Dennis Schroder is out, an easier matchup; CHA has allowed bench guards 4% more rebounds than average (likely on him: Grayson Allen, Sion James); Tidjane Salaun can switch onto him (CHA allowed guards 15% fewer rebounds with him playing; he plays tonight); Grayson Allen can switch onto him (CHA allowed guards 14% fewer rebounds with him playing; he plays tonight).",
+   "edge": 0.023,
+   "news": "CHA's G Dennis Schroder is out, an easier matchup; CHA has allowed bench guards 4% more rebounds than average (likely on him: Grayson Allen, Sion James); Tidjane Salaun can switch onto him (CHA allowed guards 15% fewer rebounds with him playing; he plays tonight); Grayson Allen can switch onto him (CHA allowed guards 14% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -161205,7 +161235,7 @@
    "p": 0.571,
    "price": 0.63,
    "edge": -0.075,
-   "news": "News: Baylor Scheierman just helped the Boston Celtics snap their second-half offensive slumps - Celtics Wire CHA's G Dennis Schroder is out, an easier matchup; CHA has allowed bench guards 4% more rebounds than average (likely on him: Grayson Allen, Sion James); Tidjane Salaun can switch onto him (CHA allowed guards 15% fewer rebounds with him playing; he plays tonight); Grayson Allen can switch onto him (CHA allowed guards 14% fewer rebounds with him playing; he plays tonight).",
+   "news": "CHA's G Dennis Schroder is out, an easier matchup; CHA has allowed bench guards 4% more rebounds than average (likely on him: Grayson Allen, Sion James); Tidjane Salaun can switch onto him (CHA allowed guards 15% fewer rebounds with him playing; he plays tonight); Grayson Allen can switch onto him (CHA allowed guards 14% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -161430,7 +161460,7 @@
    "p": 0.463,
    "price": 0.42,
    "edge": 0.026,
-   "news": "News: Nuggets reveal unfortunate Jamal Murray, Aaron Gordon final injury status vs Pistons - BasketNews.com Spencer Jones is out: Aaron Gordon hit the over in 11/18 games without him vs 7/22 with him; PHI's F Dean Wade is out, an easier matchup; PHI has allowed starting forwards 3% fewer rebounds than average (likely on him: Jabari Walker); LeBron James can switch onto him (PHI allowed forwards 9% fewer rebounds with him playing; he is out tonight).",
+   "news": "News: Aaron Gordon (knee) removed from injury report - NBC Sports Spencer Jones is out: Aaron Gordon hit the over in 11/18 games without him vs 7/22 with him; PHI's F Dean Wade is out, an easier matchup; PHI has allowed starting forwards 3% fewer rebounds than average (likely on him: Jabari Walker); LeBron James can switch onto him (PHI allowed forwards 9% fewer rebounds with him playing; he is out tonight).",
    "result": null
   },
   {
@@ -161445,7 +161475,7 @@
    "p": 0.487,
    "price": 0.59,
    "edge": -0.12,
-   "news": "News: Nuggets reveal unfortunate Jamal Murray, Aaron Gordon final injury status vs Pistons - BasketNews.com Spencer Jones is out: Aaron Gordon hit the under in 7/18 games without him vs 15/22 with him; PHI's F Dean Wade is out, an easier matchup; PHI has allowed starting forwards 3% fewer rebounds than average (likely on him: Jabari Walker); LeBron James can switch onto him (PHI allowed forwards 9% fewer rebounds with him playing; he is out tonight).",
+   "news": "News: Aaron Gordon (knee) removed from injury report - NBC Sports Spencer Jones is out: Aaron Gordon hit the under in 7/18 games without him vs 15/22 with him; PHI's F Dean Wade is out, an easier matchup; PHI has allowed starting forwards 3% fewer rebounds than average (likely on him: Jabari Walker); LeBron James can switch onto him (PHI allowed forwards 9% fewer rebounds with him playing; he is out tonight).",
    "result": null
   },
   {
@@ -161833,8 +161863,8 @@
    "line": 3.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.482,
-   "price": 0.44,
-   "edge": 0.025,
+   "price": 0.45,
+   "edge": 0.015,
    "news": "ATL's F Asa Newell is out, an easier matchup; ATL has allowed bench forwards 8% fewer rebounds than average (likely on him: Zuby Ejiofor, Corey Kispert); Corey Kispert can switch onto him (ATL allowed forwards 15% fewer rebounds with him playing; he plays tonight); Mouhamed Gueye can switch onto him (ATL allowed forwards 8% fewer rebounds with him playing; he is out tonight).",
    "result": null
   },
@@ -161877,10 +161907,10 @@
    "side": "over",
    "line": 3.5,
    "start": "2026-12-03T01:00:00Z",
-   "p": 0.59,
+   "p": 0.54,
    "price": 0.58,
-   "edge": -0.007,
-   "news": "NOP's G Bennedict Mathurin is out, an easier matchup; NOP's G Dejounte Murray is out, an easier matchup; NOP has allowed starting guards 17% fewer rebounds than average.",
+   "edge": -0.057,
+   "news": "News: Austin Reaves Explains Why Lakers Can Bounce Back From Recent Struggles - Sports Illustrated NOP's G Bennedict Mathurin is out, an easier matchup; NOP's G Dejounte Murray is out, an easier matchup; NOP has allowed starting guards 17% fewer rebounds than average.",
    "result": null
   },
   {
@@ -161895,7 +161925,7 @@
    "p": 0.39,
    "price": 0.43,
    "edge": -0.057,
-   "news": "NOP's G Bennedict Mathurin is out, an easier matchup; NOP's G Dejounte Murray is out, an easier matchup; NOP has allowed starting guards 17% fewer rebounds than average.",
+   "news": "News: Austin Reaves Explains Why Lakers Can Bounce Back From Recent Struggles - Sports Illustrated NOP's G Bennedict Mathurin is out, an easier matchup; NOP's G Dejounte Murray is out, an easier matchup; NOP has allowed starting guards 17% fewer rebounds than average.",
    "result": null
   },
   {
@@ -162133,8 +162163,8 @@
    "line": 3.5,
    "start": "2026-12-03T00:00:00Z",
    "p": 0.583,
-   "price": 0.53,
-   "edge": 0.036,
+   "price": 0.54,
+   "edge": 0.026,
    "news": "MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed bench guards 9% more rebounds than average (likely on him: Cam Spencer, Javon Small); Cameron Boozer can switch onto him (MEM allowed guards 31% fewer rebounds with him playing; he is out tonight); Kris Murray can switch onto him (MEM allowed guards 27% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -162268,8 +162298,8 @@
    "line": 3.5,
    "start": "2026-12-03T00:00:00Z",
    "p": 0.506,
-   "price": 0.4,
-   "edge": 0.089,
+   "price": 0.39,
+   "edge": 0.099,
    "news": "Jerami Grant is out: Jaylen Wells hit the over in 4/8 games without him vs 7/15 with him; GG Jackson is out: Jaylen Wells hit the over in 11/29 games without him vs 3/11 with him; DET has allowed starting forwards 8% more rebounds than average (likely on him: Duncan Robinson, Paul Reed); Jalen Duren can switch onto him (DET allowed forwards 20% fewer rebounds with him playing; he is out tonight); Duncan Robinson can switch onto him (DET allowed forwards 11% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -162598,8 +162628,8 @@
    "line": 3.5,
    "start": "2026-12-03T03:30:00Z",
    "p": 0.63,
-   "price": 0.54,
-   "edge": 0.073,
+   "price": 0.55,
+   "edge": 0.063,
    "news": "LaMelo Ball is out: Terrence Shannon Jr. hit the over in 1/2 games without him vs 6/14 with him; Jaylen Clark is out: Terrence Shannon Jr. hit the over in 7/21 games without him vs 1/19 with him; Donte DiVincenzo is out: Terrence Shannon Jr. hit the over in 7/25 games without him vs 1/15 with him.",
    "result": null
   },
@@ -162613,8 +162643,8 @@
    "line": 3.5,
    "start": "2026-12-03T03:30:00Z",
    "p": 0.37,
-   "price": 0.47,
-   "edge": -0.117,
+   "price": 0.46,
+   "edge": -0.107,
    "news": "LaMelo Ball is out: Terrence Shannon Jr. hit the under in 1/2 games without him vs 8/14 with him; Jaylen Clark is out: Terrence Shannon Jr. hit the under in 14/21 games without him vs 18/19 with him; Donte DiVincenzo is out: Terrence Shannon Jr. hit the under in 18/25 games without him vs 14/15 with him.",
    "result": null
   },
@@ -162870,7 +162900,7 @@
    "p": 0.491,
    "price": 0.52,
    "edge": -0.046,
-   "news": "News: Daniel Gafford Injury: Upgraded to probable - RotoWire Tobi Lawal (F) is out, so Daniel Gafford's role likely grows; Caleb Martin is out: Daniel Gafford hit the over in 17/27 games without him vs 7/13 with him; Sergio de Larrea (F) is out, so Daniel Gafford's role likely grows; ORL has allowed starting forwards 1% fewer rebounds than average (likely on him: Franz Wagner, Tristan da Silva); Anthony Black can switch onto him (ORL allowed forwards 18% fewer rebounds with him playing; he plays tonight); Nikola Vucevic can switch onto him (ORL allowed forwards 13% fewer rebounds with him playing; he plays tonight).",
+   "news": "News: Daniel Gafford injury update ahead of Celtics - TalkBasket.net Tobi Lawal (F) is out, so Daniel Gafford's role likely grows; Caleb Martin is out: Daniel Gafford hit the over in 17/27 games without him vs 7/13 with him; Sergio de Larrea (F) is out, so Daniel Gafford's role likely grows; ORL has allowed starting forwards 1% fewer rebounds than average (likely on him: Franz Wagner, Tristan da Silva); Anthony Black can switch onto him (ORL allowed forwards 18% fewer rebounds with him playing; he plays tonight); Nikola Vucevic can switch onto him (ORL allowed forwards 13% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -162885,7 +162915,7 @@
    "p": 0.419,
    "price": 0.49,
    "edge": -0.088,
-   "news": "News: Daniel Gafford Injury: Upgraded to probable - RotoWire Tobi Lawal (F) is out, so Daniel Gafford's role likely grows; Caleb Martin is out: Daniel Gafford hit the under in 10/27 games without him vs 6/13 with him; Sergio de Larrea (F) is out, so Daniel Gafford's role likely grows; ORL has allowed starting forwards 1% fewer rebounds than average (likely on him: Franz Wagner, Tristan da Silva); Anthony Black can switch onto him (ORL allowed forwards 18% fewer rebounds with him playing; he plays tonight); Nikola Vucevic can switch onto him (ORL allowed forwards 13% fewer rebounds with him playing; he plays tonight).",
+   "news": "News: Daniel Gafford injury update ahead of Celtics - TalkBasket.net Tobi Lawal (F) is out, so Daniel Gafford's role likely grows; Caleb Martin is out: Daniel Gafford hit the under in 10/27 games without him vs 6/13 with him; Sergio de Larrea (F) is out, so Daniel Gafford's role likely grows; ORL has allowed starting forwards 1% fewer rebounds than average (likely on him: Franz Wagner, Tristan da Silva); Anthony Black can switch onto him (ORL allowed forwards 18% fewer rebounds with him playing; he plays tonight); Nikola Vucevic can switch onto him (ORL allowed forwards 13% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -162897,10 +162927,10 @@
    "side": "over",
    "line": 3.5,
    "start": "2026-12-03T01:00:00Z",
-   "p": 0.549,
+   "p": 0.599,
    "price": 0.49,
-   "edge": 0.042,
-   "news": "News: Kyrie Irving (knee) removed from injury report - NBC Sports Marcus Sasser is out: Kyrie Irving hit the over in 6/10 games without him vs 0/3 with him; ORL has allowed starting guards 1% fewer rebounds than average (likely on him: Desmond Bane, Anthony Black).",
+   "edge": 0.092,
+   "news": "Marcus Sasser is out: Kyrie Irving hit the over in 6/10 games without him vs 0/3 with him; ORL has allowed starting guards 1% fewer rebounds than average (likely on him: Desmond Bane, Anthony Black).",
    "result": null
   },
   {
@@ -162915,7 +162945,7 @@
    "p": 0.401,
    "price": 0.52,
    "edge": -0.136,
-   "news": "News: Kyrie Irving (knee) removed from injury report - NBC Sports Marcus Sasser is out: Kyrie Irving hit the under in 4/10 games without him vs 3/3 with him; ORL has allowed starting guards 1% fewer rebounds than average (likely on him: Desmond Bane, Anthony Black).",
+   "news": "Marcus Sasser is out: Kyrie Irving hit the under in 4/10 games without him vs 3/3 with him; ORL has allowed starting guards 1% fewer rebounds than average (likely on him: Desmond Bane, Anthony Black).",
    "result": null
   },
   {
@@ -163063,8 +163093,8 @@
    "line": 3.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.403,
-   "price": 0.49,
-   "edge": -0.104,
+   "price": 0.5,
+   "edge": -0.114,
    "news": "Paolo Banchero is out: Tristan da Silva hit the under in 8/14 games without him vs 17/26 with him; Jonathan Isaac is out: Tristan da Silva hit the under in 22/35 games without him vs 3/5 with him; Noah Penda is out: Tristan da Silva hit the under in 19/32 games without him vs 6/8 with him; DAL's F Caleb Martin is out, an easier matchup; DAL has allowed bench forwards 2% fewer rebounds than average (likely on him: Naji Marshall, P.J. Washington); Santi Aldama can switch onto him (DAL allowed forwards 12% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -163977,10 +164007,10 @@
    "side": "over",
    "line": 1.5,
    "start": "2026-12-03T01:00:00Z",
-   "p": 0.325,
+   "p": 0.375,
    "price": 0.35,
-   "edge": -0.041,
-   "news": "News: Kyrie Irving (knee) removed from injury report - NBC Sports ORL has allowed starting guards 20% more steals than average (likely on him: Desmond Bane, Anthony Black); Jevon Carter can switch onto him (ORL allowed guards 13% fewer steals with him playing; he plays tonight).",
+   "edge": 0.009,
+   "news": "ORL has allowed starting guards 20% more steals than average (likely on him: Desmond Bane, Anthony Black); Jevon Carter can switch onto him (ORL allowed guards 13% fewer steals with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -163995,7 +164025,7 @@
    "p": 0.625,
    "price": 0.66,
    "edge": -0.051,
-   "news": "News: Kyrie Irving (knee) removed from injury report - NBC Sports ORL has allowed starting guards 20% more steals than average (likely on him: Desmond Bane, Anthony Black); Jevon Carter can switch onto him (ORL allowed guards 13% fewer steals with him playing; he plays tonight).",
+   "news": "ORL has allowed starting guards 20% more steals than average (likely on him: Desmond Bane, Anthony Black); Jevon Carter can switch onto him (ORL allowed guards 13% fewer steals with him playing; he plays tonight).",
    "result": null
   },
   {
