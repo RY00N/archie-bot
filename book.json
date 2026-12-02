@@ -6979,6 +6979,39 @@
     }
    ],
    "lock": true
+  },
+  {
+   "date": "2026-12-02",
+   "app": "Kalshi",
+   "type": "1-leg lock: Keon Ellis over 0.5 threes",
+   "stake": 10.0,
+   "payout_x": 1.33,
+   "win_p": 0.697,
+   "ev_pct": -7.1,
+   "status": "open",
+   "pnl": 0,
+   "legs": [
+    {
+     "league": "nba",
+     "player": "Keon Ellis",
+     "team": "BKN",
+     "stat": "threes",
+     "side": "over",
+     "line": 0.5,
+     "price": 0.75,
+     "ticker": "KXNBA3PT-26DEC02BKNOKC-BKNKELLIS1-1",
+     "game": "BKN @ OKC",
+     "start": "2026-12-03T01:00:00Z",
+     "p": 0.697,
+     "edge": -0.066,
+     "news": "Nolan Traore is out: Keon Ellis hit the over in 5/6 games without him vs 4/6 with him; OKC has allowed bench guards 24% more threes than average (likely on him: Ajay Mitchell, Jared McCain); Josh Dix can switch onto him (OKC allowed guards 17% fewer threes with him playing; he plays tonight); Ajay Mitchell can switch onto him (OKC allowed guards 16% fewer threes with him playing; he plays tonight).",
+     "ctx_dp": 0.055,
+     "why": "Keon Ellis over 0.5 threes: 3 books price it 61%; hit 75% of last 12 (avg 1.1); 1/1 over vs OKC, avg 1.0. In games vs OKC: 2.2 avg over 12 games, 39% of that rotation is still there, so the matchup counts as 81% over 0.5. Fair 70%.",
+     "case": "Last 5 games: 1, 1, 0, 1, 2 (4 of 5 over 0.5). In games vs OKC: 2.2 avg over 12 games, 39% of that rotation is still there, so the matchup counts as 81% over 0.5.",
+     "result": null
+    }
+   ],
+   "lock": true
   }
  ],
  "no_games_left": "2026-10-14",
@@ -6990,21 +7023,21 @@
   },
   "props_at": "2026-12-02 00:00 PT",
   "props_today": 1174,
-  "kalshi_props_today": 78,
-  "kalshi_priced_today": 3,
+  "kalshi_props_today": 79,
+  "kalshi_priced_today": 4,
   "books_on_kalshi_props": {
-   "AN Consensus": 78,
-   "AN Open": 78,
+   "AN Consensus": 79,
+   "AN Open": 79,
    "BetRivers": 71,
-   "Caesars": 77,
-   "DraftKings": 71,
+   "Caesars": 78,
+   "DraftKings": 72,
    "FanDuel": 71,
-   "Fanatics": 63,
+   "Fanatics": 64,
    "Parx": 71,
    "Pinnacle": 48,
-   "Sleeper": 78,
-   "Underdog": 78,
-   "bet365": 78
+   "Sleeper": 79,
+   "Underdog": 79,
+   "bet365": 79
   },
   "data_files": [
    "mlb.sqlite",
@@ -7012,7 +7045,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 4
+  "kalshi_legs_today": 5
  },
  "shadow": [
   {
@@ -153455,8 +153488,8 @@
    "line": 0.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.686,
-   "price": 0.73,
-   "edge": -0.058,
+   "price": 0.74,
+   "edge": -0.067,
    "news": "Moritz Wagner is out: Day'Ron Sharpe hit the under in 3/5 games without him vs 11/15 with him; OKC has allowed starting centers 24% fewer threes than average (likely on him: Aday Mara, Isaiah Hartenstein); Jaylin Williams can switch onto him (OKC allowed centers 30% fewer threes with him playing; he is out tonight); Isaiah Hartenstein can switch onto him (OKC allowed centers 21% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -153518,6 +153551,36 @@
    "price": 0.48,
    "edge": -0.061,
    "news": "OKC has allowed starting forwards 16% more threes than average; Chet Holmgren can switch onto him (OKC allowed forwards 21% fewer threes with him playing; he is out tonight); Cason Wallace can switch onto him (OKC allowed forwards 16% fewer threes with him playing; he is out tonight).",
+   "result": null
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "KXNBA3PT-26DEC02BKNOKC-BKNKELLIS1-1",
+   "league": "nba",
+   "player": "Keon Ellis",
+   "stat": "threes",
+   "side": "over",
+   "line": 0.5,
+   "start": "2026-12-03T01:00:00Z",
+   "p": 0.697,
+   "price": 0.75,
+   "edge": -0.066,
+   "news": "Nolan Traore is out: Keon Ellis hit the over in 5/6 games without him vs 4/6 with him; OKC has allowed bench guards 24% more threes than average (likely on him: Ajay Mitchell, Jared McCain); Josh Dix can switch onto him (OKC allowed guards 17% fewer threes with him playing; he plays tonight); Ajay Mitchell can switch onto him (OKC allowed guards 16% fewer threes with him playing; he plays tonight).",
+   "result": null
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "KXNBA3PT-26DEC02BKNOKC-BKNKELLIS1-1",
+   "league": "nba",
+   "player": "Keon Ellis",
+   "stat": "threes",
+   "side": "under",
+   "line": 0.5,
+   "start": "2026-12-03T01:00:00Z",
+   "p": 0.303,
+   "price": 0.63,
+   "edge": -0.343,
+   "news": "Nolan Traore is out: Keon Ellis hit the under in 1/6 games without him vs 2/6 with him; OKC has allowed bench guards 24% more threes than average (likely on him: Ajay Mitchell, Jared McCain); Josh Dix can switch onto him (OKC allowed guards 17% fewer threes with him playing; he plays tonight); Ajay Mitchell can switch onto him (OKC allowed guards 16% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -153590,8 +153653,8 @@
    "line": 3.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.439,
-   "price": 0.42,
-   "edge": 0.002,
+   "price": 0.41,
+   "edge": 0.012,
    "news": "OKC has allowed starting forwards 16% more threes than average; Chet Holmgren can switch onto him (OKC allowed forwards 21% fewer threes with him playing; he is out tonight); Cason Wallace can switch onto him (OKC allowed forwards 16% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -153650,8 +153713,8 @@
    "line": 1.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.393,
-   "price": 0.43,
-   "edge": -0.054,
+   "price": 0.44,
+   "edge": -0.064,
    "news": "Jalen Williams is out: Alex Caruso hit the over in 13/31 games without him vs 5/9 with him; Cason Wallace is out: Alex Caruso hit the over in 13/28 games without him vs 5/12 with him; BKN's G Nolan Traore is out, an easier matchup; BKN has allowed bench guards 9% more threes than average (likely on him: Mikel Brown Jr., Egor Demin); Chaney Johnson can switch onto him (BKN allowed guards 19% fewer threes with him playing; he plays tonight); Terance Mann can switch onto him (BKN allowed guards 17% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -153665,8 +153728,8 @@
    "line": 1.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.597,
-   "price": 0.67,
-   "edge": -0.088,
+   "price": 0.68,
+   "edge": -0.098,
    "news": "Jalen Williams is out: Alex Caruso hit the under in 18/31 games without him vs 4/9 with him; Cason Wallace is out: Alex Caruso hit the under in 15/28 games without him vs 7/12 with him; BKN's G Nolan Traore is out, an easier matchup; BKN has allowed bench guards 9% more threes than average (likely on him: Mikel Brown Jr., Egor Demin); Chaney Johnson can switch onto him (BKN allowed guards 19% fewer threes with him playing; he plays tonight); Terance Mann can switch onto him (BKN allowed guards 17% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -154475,8 +154538,8 @@
    "line": 3.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.514,
-   "price": 0.51,
-   "edge": -0.013,
+   "price": 0.52,
+   "edge": -0.023,
    "news": "OKC has allowed bench forwards 14% more rebounds than average (likely on him: Brooks Barnhizer); Chet Holmgren can switch onto him (OKC allowed forwards 11% fewer rebounds with him playing; he is out tonight).",
    "result": null
   },
@@ -154490,8 +154553,8 @@
    "line": 3.5,
    "start": "2026-12-03T01:00:00Z",
    "p": 0.286,
-   "price": 0.45,
-   "edge": -0.181,
+   "price": 0.46,
+   "edge": -0.191,
    "news": "Jalen Williams is out: Alex Caruso hit the over in 11/31 games without him vs 5/9 with him; Cason Wallace is out: Alex Caruso hit the over in 10/28 games without him vs 6/12 with him; BKN's G Nolan Traore is out, an easier matchup; BKN has allowed bench guards 10% fewer rebounds than average (likely on him: Mikel Brown Jr., Egor Demin); Keon Ellis can switch onto him (BKN allowed guards 15% fewer rebounds with him playing; he plays tonight); Michael Porter Jr. can switch onto him (BKN allowed guards 12% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
