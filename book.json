@@ -6922,7 +6922,7 @@
    "at": "2026-10-28T03:37:43+00:00",
    "secs": 0.0
   },
-  "props_at": "2026-12-01 20:00 PT",
+  "props_at": "2026-12-01 21:00 PT",
   "props_today": 124,
   "kalshi_props_today": 83,
   "kalshi_priced_today": 2,
@@ -6934,7 +6934,7 @@
    "Caesars": 65,
    "DraftKings": 69,
    "FanDuel": 67,
-   "Fanatics": 61,
+   "Fanatics": 62,
    "Parx": 63,
    "Pinnacle": 38,
    "Sleeper": 81,
@@ -6948,7 +6948,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 4
+  "kalshi_legs_today": 0
  },
  "shadow": [
   {
