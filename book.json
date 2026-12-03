@@ -7187,12 +7187,12 @@
    "secs": 0.0
   },
   "props_at": "2026-12-03 09:00 PT",
-  "props_today": 660,
-  "kalshi_props_today": 276,
+  "props_today": 659,
+  "kalshi_props_today": 275,
   "kalshi_priced_today": 19,
   "books_on_kalshi_props": {
-   "AN Consensus": 273,
-   "AN Open": 276,
+   "AN Consensus": 272,
+   "AN Open": 275,
    "BetMGM": 181,
    "BetRivers": 194,
    "Caesars": 232,
@@ -7203,9 +7203,9 @@
    "Parx": 216,
    "Pinnacle": 164,
    "Sleeper": 272,
-   "Underdog": 276,
+   "Underdog": 275,
    "Unibet": 15,
-   "bet365": 265
+   "bet365": 264
   },
   "data_files": [
    "mlb.sqlite",
@@ -152276,8 +152276,8 @@
    "line": 0.5,
    "start": "2026-12-04T00:30:00Z",
    "p": 0.436,
-   "price": 0.49,
-   "edge": -0.071,
+   "price": 0.5,
+   "edge": -0.082,
    "news": "Felix Okpara (F) is out, so Anthony Davis's role likely grows; Justin Champagnie is out: Anthony Davis hit the under in 8/15 games without him vs 2/3 with him; MIA has allowed starting forwards 2% more threes than average (likely on him: Giannis Antetokounmpo, Andrew Wiggins); Myron Gardner can switch onto him (MIA allowed forwards 36% fewer threes with him playing; he plays tonight); Ryan Conwell can switch onto him (MIA allowed forwards 36% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -152321,8 +152321,8 @@
    "line": 0.5,
    "start": "2026-12-04T00:30:00Z",
    "p": 0.674,
-   "price": 0.65,
-   "edge": 0.008,
+   "price": 0.66,
+   "edge": -0.002,
    "news": "MIA has allowed starting centers 10% fewer threes than average (likely on him: Bam Adebayo); Myron Gardner can switch onto him (MIA allowed centers 15% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -152411,8 +152411,8 @@
    "line": 1.5,
    "start": "2026-12-04T00:30:00Z",
    "p": 0.604,
-   "price": 0.64,
-   "edge": -0.052,
+   "price": 0.65,
+   "edge": -0.062,
    "news": "MIA has allowed starting guards 9% more threes than average (likely on him: Davion Mitchell, Pelle Larsson); Ryan Conwell can switch onto him (MIA allowed guards 14% fewer threes with him playing; he plays tonight); Klay Thompson can switch onto him (MIA allowed guards 8% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -154166,8 +154166,8 @@
    "line": 5.5,
    "start": "2026-12-04T00:30:00Z",
    "p": 0.497,
-   "price": 0.52,
-   "edge": -0.04,
+   "price": 0.51,
+   "edge": -0.03,
    "news": "MIA has allowed starting centers 9% fewer rebounds than average (likely on him: Bam Adebayo).",
    "result": null
   },
@@ -154271,8 +154271,8 @@
    "line": 1.5,
    "start": "2026-12-04T03:00:00Z",
    "p": 0.33,
-   "price": 0.33,
-   "edge": -0.015,
+   "price": 0.34,
+   "edge": -0.026,
    "news": "News: Ja Morant limited to 12 points vs. Timberwolves - NBC Sports Damian Lillard is out: Ja Morant hit the over in 1/3 games without him vs 0/4 with him; Vit Krejci is out: Ja Morant hit the over in 0/5 games without him vs 2/3 with him; UTA's G Svi Mykhailiuk is out, an easier matchup; UTA's G Josh Green is out, an easier matchup; UTA has allowed starting guards 41% more steals than average.",
    "result": null
   },
