@@ -7186,13 +7186,13 @@
    "at": "2026-10-28T03:37:43+00:00",
    "secs": 0.0
   },
-  "props_at": "2026-12-03 08:00 PT",
-  "props_today": 656,
-  "kalshi_props_today": 274,
+  "props_at": "2026-12-03 09:00 PT",
+  "props_today": 655,
+  "kalshi_props_today": 273,
   "kalshi_priced_today": 19,
   "books_on_kalshi_props": {
-   "AN Consensus": 272,
-   "AN Open": 274,
+   "AN Consensus": 271,
+   "AN Open": 273,
    "BetMGM": 181,
    "BetRivers": 194,
    "Caesars": 230,
@@ -7202,10 +7202,10 @@
    "Hard Rock Bet": 33,
    "Parx": 216,
    "Pinnacle": 164,
-   "Sleeper": 271,
-   "Underdog": 274,
+   "Sleeper": 270,
+   "Underdog": 273,
    "Unibet": 14,
-   "bet365": 273
+   "bet365": 272
   },
   "data_files": [
    "mlb.sqlite",
@@ -151841,8 +151841,8 @@
    "line": 2.5,
    "start": "2026-12-04T03:00:00Z",
    "p": 0.477,
-   "price": 0.54,
-   "edge": -0.08,
+   "price": 0.53,
+   "edge": -0.07,
    "news": "UTA's F Lauri Markkanen is out, an easier matchup.",
    "result": null
   },
@@ -152471,8 +152471,8 @@
    "line": 9.5,
    "start": "2026-12-04T01:00:00Z",
    "p": 0.559,
-   "price": 0.55,
-   "edge": -0.008,
+   "price": 0.56,
+   "edge": -0.018,
    "news": "News: Josh Giddey (ankle) off injury report Tuesday - FantasyPros Norman Powell is out: Josh Giddey hit the over in 4/6 games without him vs 4/14 with him; CLE has allowed starting guards 11% more assists than average (likely on him: James Harden, Donovan Mitchell); Donovan Mitchell can switch onto him (CLE allowed guards 17% fewer assists with him playing; he plays tonight); Mario Hezonja can switch onto him (CLE allowed guards 13% fewer assists with him playing; he plays tonight).",
    "result": null
   },
@@ -153176,8 +153176,8 @@
    "line": 29.5,
    "start": "2026-12-04T03:00:00Z",
    "p": 0.501,
-   "price": 0.52,
-   "edge": -0.036,
+   "price": 0.51,
+   "edge": -0.026,
    "news": "POR has allowed starting guards 1% more pra than average (likely on him: Jrue Holiday, Sidy Cissoko).",
    "result": null
   },
@@ -153476,8 +153476,8 @@
    "line": 14.5,
    "start": "2026-12-04T03:00:00Z",
    "p": 0.495,
-   "price": 0.57,
-   "edge": -0.092,
+   "price": 0.56,
+   "edge": -0.082,
    "news": "Damian Lillard is out: Jrue Holiday hit the under in 4/5 games without him vs 7/14 with him; Vit Krejci is out: Jrue Holiday hit the under in 10/17 games without him vs 2/3 with him; UTA's G Svi Mykhailiuk is out, an easier matchup; UTA's G Josh Green is out, an easier matchup; UTA has allowed bench guards 7% fewer points than average; minutes trending up (we project 30, his last 5 avg 32 vs 29 over 15).",
    "result": null
   },
@@ -153971,8 +153971,8 @@
    "line": 3.5,
    "start": "2026-12-04T03:00:00Z",
    "p": 0.531,
-   "price": 0.48,
-   "edge": 0.034,
+   "price": 0.49,
+   "edge": 0.024,
    "news": "POR has allowed starting guards 0% more rebounds than average (likely on him: Jrue Holiday, Sidy Cissoko); Sidy Cissoko can switch onto him (POR allowed guards 11% fewer rebounds with him playing; he plays tonight); Damian Lillard can switch onto him (POR allowed guards 9% fewer rebounds with him playing; he is out tonight).",
    "result": null
   },
@@ -154286,8 +154286,8 @@
    "line": 1.5,
    "start": "2026-12-04T03:00:00Z",
    "p": 0.595,
-   "price": 0.68,
-   "edge": -0.1,
+   "price": 0.69,
+   "edge": -0.11,
    "news": "News: Ja Morant limited to 12 points vs. Timberwolves - NBC Sports Damian Lillard is out: Ja Morant hit the under in 2/3 games without him vs 4/4 with him; Vit Krejci is out: Ja Morant hit the under in 5/5 games without him vs 1/3 with him; UTA's G Svi Mykhailiuk is out, an easier matchup; UTA's G Josh Green is out, an easier matchup; UTA has allowed starting guards 41% more steals than average.",
    "result": null
   },
