@@ -7196,7 +7196,7 @@
    "BetMGM": 42,
    "BetRivers": 52,
    "Caesars": 54,
-   "DraftKings": 58,
+   "DraftKings": 61,
    "FanDuel": 57,
    "Fanatics": 55,
    "Parx": 52,
@@ -7212,7 +7212,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 4
+  "kalshi_legs_today": 3
  },
  "shadow": [
   {
@@ -152859,9 +152859,9 @@
    "side": "over",
    "line": 5.5,
    "start": "2026-12-04T03:00:00Z",
-   "p": 0.403,
+   "p": 0.404,
    "price": 0.45,
-   "edge": -0.064,
+   "edge": -0.063,
    "news": "News: George scores 33 points to help struggling Jazz beat the Suns - heraldextra.com POR has allowed starting guards 18% fewer assists than average (likely on him: Jrue Holiday, Sidy Cissoko).",
    "result": null
   },
@@ -152874,9 +152874,9 @@
    "side": "under",
    "line": 5.5,
    "start": "2026-12-04T03:00:00Z",
-   "p": 0.547,
+   "p": 0.546,
    "price": 0.56,
-   "edge": -0.03,
+   "edge": -0.031,
    "news": "News: George scores 33 points to help struggling Jazz beat the Suns - heraldextra.com POR has allowed starting guards 18% fewer assists than average (likely on him: Jrue Holiday, Sidy Cissoko).",
    "result": null
   },
@@ -153759,9 +153759,9 @@
    "side": "over",
    "line": 14.5,
    "start": "2026-12-04T03:00:00Z",
-   "p": 0.509,
+   "p": 0.51,
    "price": 0.47,
-   "edge": 0.022,
+   "edge": 0.023,
    "news": "POR has allowed starting guards 7% more points than average (likely on him: Jrue Holiday, Sidy Cissoko).",
    "result": null
   },
@@ -153774,9 +153774,9 @@
    "side": "under",
    "line": 14.5,
    "start": "2026-12-04T03:00:00Z",
-   "p": 0.491,
+   "p": 0.49,
    "price": 0.54,
-   "edge": -0.066,
+   "edge": -0.067,
    "news": "POR has allowed starting guards 7% more points than average (likely on him: Jrue Holiday, Sidy Cissoko).",
    "result": null
   },
@@ -154569,9 +154569,9 @@
    "side": "over",
    "line": 1.5,
    "start": "2026-12-04T03:00:00Z",
-   "p": 0.439,
+   "p": 0.431,
    "price": 0.34,
-   "edge": 0.083,
+   "edge": 0.075,
    "news": "Damian Lillard is out: Jrue Holiday hit the over in 1/5 games without him vs 5/14 with him; UTA's G Svi Mykhailiuk is out, an easier matchup; UTA's G Josh Green is out, an easier matchup; UTA has allowed bench guards 24% more steals than average.",
    "result": null
   },
@@ -154584,9 +154584,9 @@
    "side": "under",
    "line": 1.5,
    "start": "2026-12-04T03:00:00Z",
-   "p": 0.541,
+   "p": 0.549,
    "price": 0.67,
-   "edge": -0.144,
+   "edge": -0.136,
    "news": "Damian Lillard is out: Jrue Holiday hit the under in 4/5 games without him vs 9/14 with him; UTA's G Svi Mykhailiuk is out, an easier matchup; UTA's G Josh Green is out, an easier matchup; UTA has allowed bench guards 24% more steals than average.",
    "result": null
   },
