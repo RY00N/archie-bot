@@ -516,7 +516,7 @@ Note: v2 files are H.264 10-bit HLG in archie-bot larp-media/ (same raw URL patt
 | hourly | r403-loud-arena.mp4 | quiet confidence #lakers #nba #bmwm4 #nightlife #latenight | POSTED 12/04 8:38am PST trial https://www.instagram.com/reel/DgiJuMTO_vn/ |
 | hourly | r404-mclaren-tonight.mp4 | up tonight #mclaren #ferrari #bmwm4 #nightlife #latenight | POSTED 12/04 9:38am PST trial https://www.instagram.com/reel/DgiQje8BSE0/ |
 | hourly | r405-paid-for-both.mp4 | paid for both #vegas #sushi #hotel #nightlife #latenight | POSTED 12/04 10:38am PST trial https://www.instagram.com/reel/DgiXbZrOLkP/ |
-| hourly | r406-full-tank.mp4 | full tank #ferrari #bmwm4 #carsofinstagram #nightlife #latenight | queued (steady clips) |
+| hourly | r406-full-tank.mp4 | full tank #ferrari #bmwm4 #carsofinstagram #nightlife #latenight | POSTED 12/04 11:39am PST trial https://www.instagram.com/reel/DgieXHFNt8h/ |
 | hourly | r407-paid-the-tab.mp4 | paid the tab #dinner #sushi #finedining #nightlife #latenight | queued (steady clips) |
 | hourly | r408-kalshi-ping.mp4 | one ping #bmwm4 #rooftop #nightdrive #nightlife #latenight | queued (steady clips) |
 | hourly | r409-heavy-lifting.mp4 | heavy lifting #lakers #nba #nightdrive #nightlife #latenight | queued (steady clips) |
