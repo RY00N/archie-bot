@@ -529,3 +529,9 @@ Note: v2 files are H.264 10-bit HLG in archie-bot larp-media/ (same raw URL patt
 | hourly | r416-pick-one.mp4 | pick one #ferrari #bmwm4 #carsofinstagram #nightlife #latenight | queued (steady clips) |
 | hourly | r417-nothing-open.mp4 | open late #amg #hotel #nightdrive #nightlife #latenight | queued (steady clips) |
 | hourly | r418-vegas-deposit.mp4 | loading #vegas #mclaren #sushi #nightlife #latenight | queued (steady clips) |
+| hourly | r419-ran-it-up.mp4 | ran it up #dinner #finedining #hotel #nightlife #latenight | queued (steady clips) |
+| hourly | r420-same-rooftop.mp4 | still paying #bmwm4 #rooftop #carsofinstagram #nightlife #latenight | queued (steady clips) |
+| hourly | r421-watching-kalshi.mp4 | watching mine #lakers #nba #courtside #nightlife #latenight | queued (steady clips) |
+| hourly | r422-green-kalshi.mp4 | green #ferrari #bmwm4 #carsofinstagram #nightlife #latenight | queued (steady clips) |
+| hourly | r423-late-drive.mp4 | did the work #corvette #amg #nightdrive #nightlife #latenight | queued (steady clips) |
+| hourly | r424-trip-easy.mp4 | made it easy #vegas #mclaren #hotel #nightlife #latenight | queued (steady clips) |
