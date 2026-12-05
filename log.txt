@@ -1,0 +1,400 @@
+12-01 17:35:51 net FAILED GET blob:https://www.tiktok.com/132c1072-6575-4406-a5c0-1fb95a6026cb net::ERR_ABORTED
+12-01 17:35:52 net FAILED GET blob:https://www.tiktok.com/132c1072-6575-4406-a5c0-1fb95a6026cb net::ERR_ABORTED
+12-01 17:35:52 net FAILED GET blob:https://www.tiktok.com/132c1072-6575-4406-a5c0-1fb95a6026cb net::ERR_ABORTED
+12-01 17:35:52 net FAILED GET blob:https://www.tiktok.com/132c1072-6575-4406-a5c0-1fb95a6026cb net::ERR_ABORTED
+12-01 17:35:52 net FAILED GET blob:https://www.tiktok.com/132c1072-6575-4406-a5c0-1fb95a6026cb net::ERR_ABORTED
+12-01 17:35:52 net FAILED GET blob:https://www.tiktok.com/132c1072-6575-4406-a5c0-1fb95a6026cb net::ERR_ABORTED
+12-01 17:35:55 net FAILED GET blob:https://www.tiktok.com/132c1072-6575-4406-a5c0-1fb95a6026cb net::ERR_ABORTED
+12-01 17:36:00 net FAILED GET blob:https://www.tiktok.com/132c1072-6575-4406-a5c0-1fb95a6026cb net::ERR_ABORTED
+12-01 17:36:02 net FAILED GET blob:https://www.tiktok.com/132c1072-6575-4406-a5c0-1fb95a6026cb net::ERR_ABORTED
+12-01 17:36:07 console: [E:AE_GAME_TAG] ## 2026-12-01 17:36:07.159 [threadid:3416196,AMGNameManager.cpp,96] ERROR ## [AE_GAME_TAG]Hash Collision occurred, str1: V5, str2: UV
+12-01 17:36:07 console: [E:AE_GAME_TAG] ## 2026-12-01 17:36:07.585 [threadid:3416196,AMGAmazer.cpp,1397] ERROR ## [AE_GAME_TAG]KEY TRACE: init amazer, 0x7f6038
+12-01 17:36:07 console: [E:AE_GAME_TAG] ## 2026-12-01 17:36:07.691 [threadid:3416196,DFDocument.cpp,83] ERROR ## [AE_GAME_TAG]init Doc: buildin/doc#0
+12-01 17:36:07 console: [E:AE_GAME_TAG] ## 2026-12-01 17:36:07.778 [threadid:3416196,AMGUniformBuiltinName.h,663] ERROR ## [AE_GAME_TAG]ENABLE_NAME_OPTIMIZE: false
+12-01 17:36:07 console: [E:WebAudio] ## 2026-12-01 17:36:07.796 [threadid:3416196,AMGWebAudioEngine.cpp,29] ERROR ## [WebAudio]WebAudioPlayer create internal failed!
+12-01 17:36:07 console: [E:AE_GAME_TAG] ## 2026-12-01 17:36:07.805 [threadid:3416196,AMGAssert.cpp,57] ERROR ## [AE_GAME_TAG]AMGAssert failed: internal != nullptr at /Users/bytedance/work/tiktok_effectsdk/AmazingEngine/Featu
+12-01 17:36:09 console: [E:AE_GAME_TAG] ## 2026-12-01 17:36:09.482 [threadid:3416196,AMGAmazer.cpp,2346] ERROR ## [AE_GAME_TAG]initVECodecContext: vecodec_callback is nullptr.
+12-01 17:36:09 console: [E:AE_GAME_TAG] ## 2026-12-01 17:36:09.567 [threadid:3416196,AMGJSScriptSystem.cpp,118] ERROR ## [AE_GAME_TAG]JSScriptSystem Optimize Restart JSModule Is True!!
+12-01 17:36:09 console: [E:AE_GAME_TAG] ## 2026-12-01 17:36:09.670 [threadid:3416196,AMGJSScriptSystem.cpp,118] ERROR ## [AE_GAME_TAG]JSScriptSystem Optimize Restart JSModule Is True!!
+12-01 17:36:09 console: [E:AE_GAME_TAG] ## 2026-12-01 17:36:09.708 [threadid:3416196,AMGAmazer.cpp,1463] ERROR ## [AE_GAME_TAG]KEY TRACE: onLoad amazer, 0x7f6038
+12-01 17:36:16 net FAILED GET blob:https://www.tiktok.com/132c1072-6575-4406-a5c0-1fb95a6026cb net::ERR_ABORTED
+12-01 17:36:31 hid tour overlays
+12-01 17:36:33 popup: Turn on automatic content checks? We'll automatically check your video for copyright and other potential violations. You can adjust these settings anytime in Pr
+12-01 17:36:52 hashtag #lakers -> picked #lakers (1 of 10)
+12-01 17:36:57 hashtag #mclaren -> picked #mclaren (1 of 10)
+12-01 17:37:04 hashtag #nightlife -> picked #nightlife (1 of 11)
+12-01 17:37:14 hashtag #latenight -> picked #latenight (1 of 10)
+12-01 17:37:26 hashtag #luxurylifestyle -> picked #luxurylifestyle (1 of 10)
+12-01 17:37:28 caption now: didn't flinch #lakers #mclaren #nightlife #latenight #luxurylifestyle | hashtag chips: 11
+12-01 17:37:29 error box: none
+12-01 17:37:30 audio: running 44100
+12-01 17:37:31 before Post: BUTTONS: Replace / Hashtags / Mention / Everyone / Edit / Sounds / Text / Post / Save draft / Discard
+12-01 17:37:34 clicked Post (mouse)
+12-01 17:37:35 net 200 https://www.tiktok.com/tiktok/web/project/post/v1/ {"extra":{"fatal_item_ids":[],"logid":"20261202013734A53A768BB3AE78446080","now":1796175455000},"log_pb":{"impr_id":"20261202013734A53A768BB3AE78446080"},"project_id":"7714514747273712654","project_status":1,"single_post_resp_list":[{"batch_index":0,"item_id":"7714514750872259853","status_code":0,"s
+12-01 17:37:38 net 200 https://www.tiktok.com/tiktok/creator/manage/item_list/v1/ {"cursor":1,"enable_query":true,"extra":{"fatal_item_ids":[],"logid":"202612020137377264661F24A56C440646","now":1796175457000},"has_more":true,"is_limited":false,"item_list":[{"comment_count":"0","cover_url":["https://p0-pu-private-useast8.us.tiktok.com/tos-useast5-p-0068-tx/oIJB9APAiA5AIiiw10DA9d7f
+12-01 17:37:40 net 200 https://www.tiktok.com/tiktok/creator/manage/item_list/v1/ {"cursor":50,"enable_query":true,"extra":{"fatal_item_ids":[],"logid":"20261202013737B5905C57C70E2443EB9B","now":1796175458000},"has_more":true,"is_limited":false,"item_list":[{"comment_count":"0","cover_url":["https://p0-pu-private-useast8.us.tiktok.com/tos-useast5-p-0068-tx/oIJB9APAiA5AIiiw10DA9d7
+12-01 17:37:40 TikTok accepted the post
+12-01 17:37:42 2026-12-01 17:35 r94-flinch.mp4 posted
+12-02 10:50:21 pulse: Server String: /tmp/pulse-PKdhtXMmr18n/native | Library Protocol Version: 35 | Server Protocol Version: 35 | 0	auto_null	module-null-sink.c	s16le 2ch 44100Hz	IDLE | 
+12-02 10:50:54 console: WebSocket connection to 'wss://www.tiktok.com/tiktokstudio/Create%20WebSocket' failed: Error during WebSocket handshake: Unexpected response code: 200
+12-02 10:53:32 upload failed: RuntimeError('upload box never appeared (user audemarai)')
+12-02 10:53:33 2026-12-02 10:46 r95-full-tank.mp4 FAILED before Post (try 1/3), retrying in 5 min
+12-02 10:55:14 pulse: Server String: /tmp/pulse-PKdhtXMmr18n/native | Library Protocol Version: 35 | Server Protocol Version: 35 | 0	auto_null	module-null-sink.c	s16le 2ch 44100Hz	IDLE | 
+12-02 10:55:28 console: WebSocket connection to 'wss://www.tiktok.com/tiktokstudio/Create%20WebSocket' failed: Error during WebSocket handshake: Unexpected response code: 200
+12-02 10:55:45 console: WebSocket connection to 'wss://www.tiktok.com/tiktokstudio/itsgonnafail' failed: Error during WebSocket handshake: Unexpected response code: 200
+12-02 10:55:51 console: [IMPORTANT NOTICE] There are more than 2 WEBMSSDKs integrated in this page, please check the issue carefully!! 
+12-02 10:55:56 net FAILED GET blob:https://www.tiktok.com/9b02000d-8b1f-404c-9484-e2ecf116a316 net::ERR_ABORTED
+12-02 10:55:56 net FAILED GET blob:https://www.tiktok.com/9b02000d-8b1f-404c-9484-e2ecf116a316 net::ERR_ABORTED
+12-02 10:55:57 net FAILED GET blob:https://www.tiktok.com/9b02000d-8b1f-404c-9484-e2ecf116a316 net::ERR_ABORTED
+12-02 10:55:57 net FAILED GET blob:https://www.tiktok.com/9b02000d-8b1f-404c-9484-e2ecf116a316 net::ERR_ABORTED
+12-02 10:55:58 net FAILED GET blob:https://www.tiktok.com/9b02000d-8b1f-404c-9484-e2ecf116a316 net::ERR_ABORTED
+12-02 10:55:58 net FAILED GET blob:https://www.tiktok.com/9b02000d-8b1f-404c-9484-e2ecf116a316 net::ERR_ABORTED
+12-02 10:55:58 net FAILED GET blob:https://www.tiktok.com/9b02000d-8b1f-404c-9484-e2ecf116a316 net::ERR_ABORTED
+12-02 10:56:06 net FAILED GET blob:https://www.tiktok.com/9b02000d-8b1f-404c-9484-e2ecf116a316 net::ERR_ABORTED
+12-02 10:56:12 console: [E:AE_GAME_TAG] ## 2026-12-02 10:56:12.787 [threadid:3416196,AMGNameManager.cpp,96] ERROR ## [AE_GAME_TAG]Hash Collision occurred, str1: V5, str2: UV
+12-02 10:56:13 console: [E:AE_GAME_TAG] ## 2026-12-02 10:56:13.373 [threadid:3416196,AMGAmazer.cpp,1397] ERROR ## [AE_GAME_TAG]KEY TRACE: init amazer, 0x7f6038
+12-02 10:56:13 console: [E:AE_GAME_TAG] ## 2026-12-02 10:56:13.531 [threadid:3416196,DFDocument.cpp,83] ERROR ## [AE_GAME_TAG]init Doc: buildin/doc#0
+12-02 10:56:13 console: [E:AE_GAME_TAG] ## 2026-12-02 10:56:13.636 [threadid:3416196,AMGUniformBuiltinName.h,663] ERROR ## [AE_GAME_TAG]ENABLE_NAME_OPTIMIZE: false
+12-02 10:56:13 console: [E:WebAudio] ## 2026-12-02 10:56:13.660 [threadid:3416196,AMGWebAudioEngine.cpp,29] ERROR ## [WebAudio]WebAudioPlayer create internal failed!
+12-02 10:56:13 console: [E:AE_GAME_TAG] ## 2026-12-02 10:56:13.663 [threadid:3416196,AMGAssert.cpp,57] ERROR ## [AE_GAME_TAG]AMGAssert failed: internal != nullptr at /Users/bytedance/work/tiktok_effectsdk/AmazingEngine/Featu
+12-02 10:56:15 console: [E:AE_GAME_TAG] ## 2026-12-02 10:56:15.279 [threadid:3416196,AMGAmazer.cpp,2346] ERROR ## [AE_GAME_TAG]initVECodecContext: vecodec_callback is nullptr.
+12-02 10:56:15 console: [E:AE_GAME_TAG] ## 2026-12-02 10:56:15.330 [threadid:3416196,AMGJSScriptSystem.cpp,118] ERROR ## [AE_GAME_TAG]JSScriptSystem Optimize Restart JSModule Is True!!
+12-02 10:56:15 console: [E:AE_GAME_TAG] ## 2026-12-02 10:56:15.484 [threadid:3416196,AMGJSScriptSystem.cpp,118] ERROR ## [AE_GAME_TAG]JSScriptSystem Optimize Restart JSModule Is True!!
+12-02 10:56:15 console: [E:AE_GAME_TAG] ## 2026-12-02 10:56:15.543 [threadid:3416196,AMGAmazer.cpp,1463] ERROR ## [AE_GAME_TAG]KEY TRACE: onLoad amazer, 0x7f6038
+12-02 10:56:19 net FAILED GET blob:https://www.tiktok.com/9b02000d-8b1f-404c-9484-e2ecf116a316 net::ERR_ABORTED
+12-02 10:56:38 hid tour overlays
+12-02 10:56:41 popup: Turn on automatic content checks? We'll automatically check your video for copyright and other potential violations. You can adjust these settings anytime in Pr
+12-02 10:57:17 hashtag #bmwm4 -> picked #bmwm4 (1 of 1)
+12-02 10:57:23 hashtag #ferrari -> picked #ferrari (1 of 10)
+12-02 10:57:35 hashtag #nightdrive -> picked #nightdrive (1 of 10)
+12-02 10:57:47 hashtag #carsofinstagram -> picked #carsofinstagram (1 of 10)
+12-02 10:57:55 hashtag #latenight -> picked #latenight (1 of 10)
+12-02 10:57:57 caption now: empty roads #bmwm4 #ferrari #nightdrive #carsofinstagram #latenight | hashtag chips: 11
+12-02 10:57:58 error box: none
+12-02 10:57:59 audio: running 44100
+12-02 10:58:00 before Post: BUTTONS: Replace / Hashtags / Mention / Everyone / Edit / Sounds / Text / Post / Save draft / Discard
+12-02 10:58:05 clicked Post (mouse)
+12-02 10:58:10 net 200 https://www.tiktok.com/tiktok/web/project/post/v1/ {"extra":{"fatal_item_ids":[],"logid":"202612021858061A10DCF025306585F41D","now":1796237887000},"log_pb":{"impr_id":"202612021858061A10DCF025306585F41D"},"project_id":"7714782878512698382","project_status":1,"single_post_resp_list":[{"batch_index":0,"item_id":"7714782794525773069","status_code":0,"s
+12-02 10:58:14 TikTok accepted the post
+12-02 10:58:14 net 200 https://www.tiktok.com/tiktok/creator/manage/item_list/v1/ {"cursor":1,"enable_query":true,"extra":{"fatal_item_ids":[],"logid":"20261202185814C71EC5910DED5085053D","now":1796237894000},"has_more":true,"is_limited":false,"item_list":[{"comment_count":"0","cover_url":["https://p0-pu-private-useast8.us.tiktok.com/tos-useast5-p-0068-tx/o4xXBAQiKJDfDUA7awADGIAi
+12-02 10:58:15 net 200 https://www.tiktok.com/tiktok/creator/manage/item_list/v1/ {"cursor":50,"enable_query":true,"extra":{"fatal_item_ids":[],"logid":"202612021858147BF0764B6492AB86DC3D","now":1796237894000},"has_more":true,"is_limited":false,"item_list":[{"comment_count":"0","cover_url":["https://p0-pu-private-useast8.us.tiktok.com/tos-useast5-p-0068-tx/o4xXBAQiKJDfDUA7awADGIA
+12-02 10:58:19 2026-12-02 10:46 r95-full-tank.mp4 posted
+12-02 14:55:08 pulse: Server String: /tmp/pulse-PKdhtXMmr18n/native | Library Protocol Version: 35 | Server Protocol Version: 35 | 0	auto_null	module-null-sink.c	s16le 2ch 44100Hz	IDLE | 
+12-02 14:55:18 console: WebSocket connection to 'wss://www.tiktok.com/tiktokstudio/Create%20WebSocket' failed: Error during WebSocket handshake: Unexpected response code: 200
+12-02 14:55:34 console: WebSocket connection to 'wss://www.tiktok.com/tiktokstudio/itsgonnafail' failed: Error during WebSocket handshake: Unexpected response code: 200
+12-02 14:55:39 console: [IMPORTANT NOTICE] There are more than 2 WEBMSSDKs integrated in this page, please check the issue carefully!! 
+12-02 14:55:43 net FAILED GET blob:https://www.tiktok.com/381e3baf-9204-487c-8d97-880bbdc7f6db net::ERR_ABORTED
+12-02 14:55:43 net FAILED GET blob:https://www.tiktok.com/381e3baf-9204-487c-8d97-880bbdc7f6db net::ERR_ABORTED
+12-02 14:55:45 net FAILED GET blob:https://www.tiktok.com/381e3baf-9204-487c-8d97-880bbdc7f6db net::ERR_ABORTED
+12-02 14:55:45 net FAILED GET blob:https://www.tiktok.com/381e3baf-9204-487c-8d97-880bbdc7f6db net::ERR_ABORTED
+12-02 14:55:45 net FAILED GET blob:https://www.tiktok.com/381e3baf-9204-487c-8d97-880bbdc7f6db net::ERR_ABORTED
+12-02 14:55:45 net FAILED GET blob:https://www.tiktok.com/381e3baf-9204-487c-8d97-880bbdc7f6db net::ERR_ABORTED
+12-02 14:55:53 net FAILED GET blob:https://www.tiktok.com/381e3baf-9204-487c-8d97-880bbdc7f6db net::ERR_ABORTED
+12-02 14:55:53 net FAILED GET blob:https://www.tiktok.com/381e3baf-9204-487c-8d97-880bbdc7f6db net::ERR_ABORTED
+12-02 14:55:57 console: [E:AE_GAME_TAG] ## 2026-12-02 14:55:57.380 [threadid:3416196,AMGNameManager.cpp,96] ERROR ## [AE_GAME_TAG]Hash Collision occurred, str1: V5, str2: UV
+12-02 14:55:57 console: [E:AE_GAME_TAG] ## 2026-12-02 14:55:57.792 [threadid:3416196,AMGAmazer.cpp,1397] ERROR ## [AE_GAME_TAG]KEY TRACE: init amazer, 0x7f6038
+12-02 14:55:57 console: [E:AE_GAME_TAG] ## 2026-12-02 14:55:57.896 [threadid:3416196,DFDocument.cpp,83] ERROR ## [AE_GAME_TAG]init Doc: buildin/doc#0
+12-02 14:55:57 console: [E:AE_GAME_TAG] ## 2026-12-02 14:55:57.991 [threadid:3416196,AMGUniformBuiltinName.h,663] ERROR ## [AE_GAME_TAG]ENABLE_NAME_OPTIMIZE: false
+12-02 14:55:58 console: [E:WebAudio] ## 2026-12-02 14:55:58.002 [threadid:3416196,AMGWebAudioEngine.cpp,29] ERROR ## [WebAudio]WebAudioPlayer create internal failed!
+12-02 14:55:58 console: [E:AE_GAME_TAG] ## 2026-12-02 14:55:58.014 [threadid:3416196,AMGAssert.cpp,57] ERROR ## [AE_GAME_TAG]AMGAssert failed: internal != nullptr at /Users/bytedance/work/tiktok_effectsdk/AmazingEngine/Featu
+12-02 14:55:59 console: [E:AE_GAME_TAG] ## 2026-12-02 14:55:59.187 [threadid:3416196,AMGAmazer.cpp,2346] ERROR ## [AE_GAME_TAG]initVECodecContext: vecodec_callback is nullptr.
+12-02 14:55:59 console: [E:AE_GAME_TAG] ## 2026-12-02 14:55:59.270 [threadid:3416196,AMGJSScriptSystem.cpp,118] ERROR ## [AE_GAME_TAG]JSScriptSystem Optimize Restart JSModule Is True!!
+12-02 14:55:59 console: [E:AE_GAME_TAG] ## 2026-12-02 14:55:59.383 [threadid:3416196,AMGJSScriptSystem.cpp,118] ERROR ## [AE_GAME_TAG]JSScriptSystem Optimize Restart JSModule Is True!!
+12-02 14:55:59 console: [E:AE_GAME_TAG] ## 2026-12-02 14:55:59.426 [threadid:3416196,AMGAmazer.cpp,1463] ERROR ## [AE_GAME_TAG]KEY TRACE: onLoad amazer, 0x7f6038
+12-02 14:56:08 net FAILED GET blob:https://www.tiktok.com/381e3baf-9204-487c-8d97-880bbdc7f6db net::ERR_ABORTED
+12-02 14:56:19 waiting for upload to finish... Turn on automatic content checks? We'll automatically check your video for copyright and other potential violations. You can adjust these settings anytime in Profile > Settings Music copyright check W
+12-02 14:56:36 hid tour overlays
+12-02 14:56:40 popup: Turn on automatic content checks? We'll automatically check your video for copyright and other potential violations. You can adjust these settings anytime in Pr
+12-02 14:57:06 hashtag #vegas -> picked #vegas (1 of 10)
+12-02 14:57:12 hashtag #finedining -> picked #finedining (1 of 10)
+12-02 14:57:18 hashtag #nightlife -> picked #nightlife (1 of 11)
+12-02 14:57:23 hashtag #latenight -> picked #latenight (1 of 10)
+12-02 14:57:32 hashtag #luxurylifestyle -> picked #luxurylifestyle (1 of 10)
+12-02 14:57:34 caption now: on me tonight #vegas #finedining #nightlife #latenight #luxurylifestyle | hashtag chips: 11
+12-02 14:57:34 error box: none
+12-02 14:57:35 audio: running 44100
+12-02 14:57:35 before Post: BUTTONS: Replace / Hashtags / Mention / Everyone / Edit / Sounds / Text / Post / Save draft / Discard
+12-02 14:57:39 clicked Post (mouse)
+12-02 14:57:45 net 200 https://www.tiktok.com/tiktok/web/project/post/v1/ {"extra":{"fatal_item_ids":[],"logid":"20261202225741C4F7E1279B4B300A428B","now":1796252261000},"log_pb":{"impr_id":"20261202225741C4F7E1279B4B300A428B"},"project_id":"7714844616897418253","project_status":1,"single_post_resp_list":[{"batch_index":0,"item_id":"7714844597679164702","status_code":0,"s
+12-02 14:57:51 TikTok accepted the post
+12-02 14:57:56 net 200 https://www.tiktok.com/tiktok/creator/manage/item_list/v1/ {"cursor":1,"enable_query":true,"extra":{"fatal_item_ids":[],"logid":"20261202225753F7BF9FC22051630E455C","now":1796252273000},"has_more":true,"is_limited":false,"item_list":[{"comment_count":"0","cover_url":["https://p0-pu-private-useast8.us.tiktok.com/tos-useast5-p-0068-tx/o0KTSFDSVCDa8IA2uQEEfICA
+12-02 14:57:59 net 200 https://www.tiktok.com/tiktok/creator/manage/item_list/v1/ {"cursor":50,"enable_query":true,"extra":{"fatal_item_ids":[],"logid":"20261202225753D2F63D06C7F9200993F4","now":1796252274000},"has_more":true,"is_limited":false,"item_list":[{"comment_count":"0","cover_url":["https://p0-pu-private-useast8.us.tiktok.com/tos-useast5-p-0068-tx/o0KTSFDSVCDa8IA2uQEEfIC
+12-02 14:58:05 2026-12-02 14:51 r96-tab.mp4 posted
+12-02 20:15:16 pulse: Server String: /tmp/pulse-PKdhtXMmr18n/native | Library Protocol Version: 35 | Server Protocol Version: 35 | 0	auto_null	module-null-sink.c	s16le 2ch 44100Hz	IDLE | 
+12-02 20:15:28 console: WebSocket connection to 'wss://www.tiktok.com/tiktokstudio/Create%20WebSocket' failed: Error during WebSocket handshake: Unexpected response code: 200
+12-02 20:15:30 console: Creating a worker from 'blob:https://www.tiktok.com/e7d1e60f-0b61-4aa1-b224-8029b97a9ba7' violates the following Content Security Policy directive: "worker-src www.tiktok.com/business/sw.js www.tiktok
+12-02 20:15:42 console: WebSocket connection to 'wss://www.tiktok.com/tiktokstudio/itsgonnafail' failed: Error during WebSocket handshake: Unexpected response code: 200
+12-02 20:15:47 console: [IMPORTANT NOTICE] There are more than 2 WEBMSSDKs integrated in this page, please check the issue carefully!! 
+12-02 20:15:51 net FAILED GET blob:https://www.tiktok.com/6a0eb76d-ae29-4a93-bb68-b0e12772e241 net::ERR_ABORTED
+12-02 20:15:51 net FAILED GET blob:https://www.tiktok.com/6a0eb76d-ae29-4a93-bb68-b0e12772e241 net::ERR_ABORTED
+12-02 20:15:51 net FAILED GET blob:https://www.tiktok.com/6a0eb76d-ae29-4a93-bb68-b0e12772e241 net::ERR_ABORTED
+12-02 20:16:04 console: [E:AE_GAME_TAG] ## 2026-12-02 20:16:04.553 [threadid:3416196,AMGNameManager.cpp,96] ERROR ## [AE_GAME_TAG]Hash Collision occurred, str1: V5, str2: UV
+12-02 20:16:05 console: [E:AE_GAME_TAG] ## 2026-12-02 20:16:05.067 [threadid:3416196,AMGAmazer.cpp,1397] ERROR ## [AE_GAME_TAG]KEY TRACE: init amazer, 0x7f6038
+12-02 20:16:05 console: [E:AE_GAME_TAG] ## 2026-12-02 20:16:05.182 [threadid:3416196,DFDocument.cpp,83] ERROR ## [AE_GAME_TAG]init Doc: buildin/doc#0
+12-02 20:16:05 console: [E:AE_GAME_TAG] ## 2026-12-02 20:16:05.280 [threadid:3416196,AMGUniformBuiltinName.h,663] ERROR ## [AE_GAME_TAG]ENABLE_NAME_OPTIMIZE: false
+12-02 20:16:05 console: [E:WebAudio] ## 2026-12-02 20:16:05.295 [threadid:3416196,AMGWebAudioEngine.cpp,29] ERROR ## [WebAudio]WebAudioPlayer create internal failed!
+12-02 20:16:05 console: [E:AE_GAME_TAG] ## 2026-12-02 20:16:05.317 [threadid:3416196,AMGAssert.cpp,57] ERROR ## [AE_GAME_TAG]AMGAssert failed: internal != nullptr at /Users/bytedance/work/tiktok_effectsdk/AmazingEngine/Featu
+12-02 20:16:06 console: [E:AE_GAME_TAG] ## 2026-12-02 20:16:06.551 [threadid:3416196,AMGAmazer.cpp,2346] ERROR ## [AE_GAME_TAG]initVECodecContext: vecodec_callback is nullptr.
+12-02 20:16:06 console: [E:AE_GAME_TAG] ## 2026-12-02 20:16:06.604 [threadid:3416196,AMGJSScriptSystem.cpp,118] ERROR ## [AE_GAME_TAG]JSScriptSystem Optimize Restart JSModule Is True!!
+12-02 20:16:06 console: [E:AE_GAME_TAG] ## 2026-12-02 20:16:06.706 [threadid:3416196,AMGJSScriptSystem.cpp,118] ERROR ## [AE_GAME_TAG]JSScriptSystem Optimize Restart JSModule Is True!!
+12-02 20:16:06 console: [E:AE_GAME_TAG] ## 2026-12-02 20:16:06.744 [threadid:3416196,AMGAmazer.cpp,1463] ERROR ## [AE_GAME_TAG]KEY TRACE: onLoad amazer, 0x7f6038
+12-02 20:16:11 net FAILED GET blob:https://www.tiktok.com/6a0eb76d-ae29-4a93-bb68-b0e12772e241 net::ERR_ABORTED
+12-02 20:16:24 hid tour overlays
+12-02 20:16:26 popup: Turn on automatic content checks? We'll automatically check your video for copyright and other potential violations. You can adjust these settings anytime in Pr
+12-02 20:16:47 hashtag #mclaren -> picked #mclaren (1 of 10)
+12-02 20:16:54 hashtag #ferrari -> picked #ferrari (1 of 10)
+12-02 20:17:01 hashtag #carsofinstagram -> picked #carsofinstagram (1 of 10)
+12-02 20:17:07 hashtag #latenight -> picked #latenight (1 of 10)
+12-02 20:17:16 hashtag #luxurylifestyle -> picked #luxurylifestyle (1 of 10)
+12-02 20:17:19 caption now: good week #mclaren #ferrari #carsofinstagram #latenight #luxurylifestyle | hashtag chips: 11
+12-02 20:17:19 error box: none
+12-02 20:17:19 audio: running 44100
+12-02 20:17:20 before Post: BUTTONS: Replace / Hashtags / Mention / Everyone / Edit / Sounds / Text / Post / Save draft / Discard
+12-02 20:17:22 clicked Post (mouse)
+12-02 20:17:24 net 200 https://www.tiktok.com/tiktok/web/project/post/v1/ {"extra":{"fatal_item_ids":[],"logid":"20261203041722D6576A33618C9F06335F","now":1796271443000},"log_pb":{"impr_id":"20261203041722D6576A33618C9F06335F"},"project_id":"7714927048011043853","project_status":1,"single_post_resp_list":[{"batch_index":0,"item_id":"7714926995427085582","status_code":0,"s
+12-02 20:17:28 net 200 https://www.tiktok.com/tiktok/creator/manage/item_list/v1/ {"cursor":1,"enable_query":true,"extra":{"fatal_item_ids":[],"logid":"20261203041727EDF9CBCAE94B15069F43","now":1796271447000},"has_more":true,"is_limited":false,"item_list":[{"comment_count":"0","cover_url":["https://p0-pu-private-useast8.us.tiktok.com/tos-useast5-p-0068-tx/okh41FCVSDrAEjC02gAAARlh
+12-02 20:17:29 net 200 https://www.tiktok.com/tiktok/creator/manage/item_list/v1/ {"cursor":50,"enable_query":true,"extra":{"fatal_item_ids":[],"logid":"20261203041727D6576A33618C9F063514","now":1796271447000},"has_more":true,"is_limited":false,"item_list":[{"comment_count":"0","cover_url":["https://p0-pu-private-useast8.us.tiktok.com/tos-useast5-p-0068-tx/okh41FCVSDrAEjC02gAAARl
+12-02 20:17:31 TikTok accepted the post
+12-02 20:17:32 2026-12-02 20:11 r97-garage.mp4 posted
+12-03 09:15:04 pulse: Server String: /tmp/pulse-PKdhtXMmr18n/native | Library Protocol Version: 35 | Server Protocol Version: 35 | 0	auto_null	module-null-sink.c	s16le 2ch 44100Hz	IDLE | 
+12-03 09:15:17 console: WebSocket connection to 'wss://www.tiktok.com/tiktokstudio/Create%20WebSocket' failed: Error during WebSocket handshake: Unexpected response code: 200
+12-03 09:15:35 console: WebSocket connection to 'wss://www.tiktok.com/tiktokstudio/itsgonnafail' failed: Error during WebSocket handshake: Unexpected response code: 200
+12-03 09:15:41 console: [IMPORTANT NOTICE] There are more than 2 WEBMSSDKs integrated in this page, please check the issue carefully!! 
+12-03 09:15:45 net FAILED GET blob:https://www.tiktok.com/ddbe8542-dc29-4643-b568-39847db723f7 net::ERR_ABORTED
+12-03 09:15:45 net FAILED GET blob:https://www.tiktok.com/ddbe8542-dc29-4643-b568-39847db723f7 net::ERR_ABORTED
+12-03 09:15:46 net FAILED GET blob:https://www.tiktok.com/ddbe8542-dc29-4643-b568-39847db723f7 net::ERR_ABORTED
+12-03 09:15:46 net FAILED GET blob:https://www.tiktok.com/ddbe8542-dc29-4643-b568-39847db723f7 net::ERR_ABORTED
+12-03 09:15:46 net FAILED GET blob:https://www.tiktok.com/ddbe8542-dc29-4643-b568-39847db723f7 net::ERR_ABORTED
+12-03 09:16:03 net FAILED GET blob:https://www.tiktok.com/ddbe8542-dc29-4643-b568-39847db723f7 net::ERR_ABORTED
+12-03 09:16:03 net FAILED GET blob:https://www.tiktok.com/ddbe8542-dc29-4643-b568-39847db723f7 net::ERR_ABORTED
+12-03 09:16:07 console: [E:AE_GAME_TAG] ## 2026-12-03 09:16:07.210 [threadid:3416196,AMGNameManager.cpp,96] ERROR ## [AE_GAME_TAG]Hash Collision occurred, str1: V5, str2: UV
+12-03 09:16:07 console: [E:AE_GAME_TAG] ## 2026-12-03 09:16:07.951 [threadid:3416196,AMGAmazer.cpp,1397] ERROR ## [AE_GAME_TAG]KEY TRACE: init amazer, 0x7f6038
+12-03 09:16:08 console: [E:AE_GAME_TAG] ## 2026-12-03 09:16:08.076 [threadid:3416196,DFDocument.cpp,83] ERROR ## [AE_GAME_TAG]init Doc: buildin/doc#0
+12-03 09:16:08 console: [E:AE_GAME_TAG] ## 2026-12-03 09:16:08.234 [threadid:3416196,AMGUniformBuiltinName.h,663] ERROR ## [AE_GAME_TAG]ENABLE_NAME_OPTIMIZE: false
+12-03 09:16:08 console: [E:WebAudio] ## 2026-12-03 09:16:08.276 [threadid:3416196,AMGWebAudioEngine.cpp,29] ERROR ## [WebAudio]WebAudioPlayer create internal failed!
+12-03 09:16:08 console: [E:AE_GAME_TAG] ## 2026-12-03 09:16:08.315 [threadid:3416196,AMGAssert.cpp,57] ERROR ## [AE_GAME_TAG]AMGAssert failed: internal != nullptr at /Users/bytedance/work/tiktok_effectsdk/AmazingEngine/Featu
+12-03 09:16:09 console: [E:AE_GAME_TAG] ## 2026-12-03 09:16:09.950 [threadid:3416196,AMGAmazer.cpp,2346] ERROR ## [AE_GAME_TAG]initVECodecContext: vecodec_callback is nullptr.
+12-03 09:16:10 console: [E:AE_GAME_TAG] ## 2026-12-03 09:16:10.010 [threadid:3416196,AMGJSScriptSystem.cpp,118] ERROR ## [AE_GAME_TAG]JSScriptSystem Optimize Restart JSModule Is True!!
+12-03 09:16:10 console: [E:AE_GAME_TAG] ## 2026-12-03 09:16:10.124 [threadid:3416196,AMGJSScriptSystem.cpp,118] ERROR ## [AE_GAME_TAG]JSScriptSystem Optimize Restart JSModule Is True!!
+12-03 09:16:10 console: [E:AE_GAME_TAG] ## 2026-12-03 09:16:10.169 [threadid:3416196,AMGAmazer.cpp,1463] ERROR ## [AE_GAME_TAG]KEY TRACE: onLoad amazer, 0x7f6038
+12-03 09:16:13 net FAILED GET blob:https://www.tiktok.com/ddbe8542-dc29-4643-b568-39847db723f7 net::ERR_ABORTED
+12-03 09:16:29 hid tour overlays
+12-03 09:16:31 popup: Turn on automatic content checks? We'll automatically check your video for copyright and other potential violations. You can adjust these settings anytime in Pr
+12-03 09:16:49 hashtag #bmwm4 -> picked #bmwm4 (1 of 10)
+12-03 09:16:53 hashtag #m4 -> picked #m4 (1 of 10)
+12-03 09:17:00 hashtag #nightdrive -> picked #nightdrive (1 of 10)
+12-03 09:17:10 hashtag #carsofinstagram -> picked #carsofinstagram (1 of 10)
+12-03 09:17:22 hashtag #latenight -> picked #latenight (1 of 10)
+12-03 09:17:25 caption now: clear head #bmwm4 #m4 #nightdrive #carsofinstagram #latenight | hashtag chips: 11
+12-03 09:17:25 error box: none
+12-03 09:17:26 audio: running 44100
+12-03 09:17:26 before Post: BUTTONS: Replace / Hashtags / Mention / Everyone / Edit / Sounds / Text / Post / Save draft / Discard
+12-03 09:17:29 clicked Post (mouse)
+12-03 09:17:33 net 200 https://www.tiktok.com/tiktok/web/project/post/v1/ {"extra":{"fatal_item_ids":[],"logid":"20261203171731248927D928E3600F6380","now":1796318251000},"log_pb":{"impr_id":"20261203171731248927D928E3600F6380"},"project_id":"7715128057270604814","project_status":1,"single_post_resp_list":[{"batch_index":0,"item_id":"7715128098613660942","status_code":0,"s
+12-03 09:17:38 net 200 https://www.tiktok.com/tiktok/creator/manage/item_list/v1/ {"cursor":1,"enable_query":true,"extra":{"fatal_item_ids":[],"logid":"20261203171736F1D037DBD7965E1049E0","now":1796318256000},"has_more":true,"is_limited":false,"item_list":[{"comment_count":"0","cover_url":["https://image.us.tiktok.com/tos-useast5-p-0068-tx/o4AEWRWfIl2CSgECLjrDfDiVP6AFAAagAdKrQR~t
+12-03 09:17:38 net 200 https://www.tiktok.com/tiktok/creator/manage/item_list/v1/ {"cursor":50,"enable_query":true,"extra":{"fatal_item_ids":[],"logid":"20261203171736F1D037DBD7965E1049E6","now":1796318257000},"has_more":true,"is_limited":false,"item_list":[{"comment_count":"0","cover_url":["https://image.us.tiktok.com/tos-useast5-p-0068-tx/o4AEWRWfIl2CSgECLjrDfDiVP6AFAAagAdKrQR~
+12-03 09:17:40 TikTok accepted the post
+12-03 09:17:45 2026-12-03 09:15 r98-clear-head.mp4 posted
+12-03 12:10:25 pulse: Server String: /tmp/pulse-PKdhtXMmr18n/native | Library Protocol Version: 35 | Server Protocol Version: 35 | 0	auto_null	module-null-sink.c	s16le 2ch 44100Hz	IDLE | 
+12-03 12:10:36 console: WebSocket connection to 'wss://www.tiktok.com/tiktokstudio/Create%20WebSocket' failed: Error during WebSocket handshake: Unexpected response code: 200
+12-03 12:10:51 console: WebSocket connection to 'wss://www.tiktok.com/tiktokstudio/itsgonnafail' failed: Error during WebSocket handshake: Unexpected response code: 200
+12-03 12:10:56 console: [IMPORTANT NOTICE] There are more than 2 WEBMSSDKs integrated in this page, please check the issue carefully!! 
+12-03 12:11:00 net FAILED GET blob:https://www.tiktok.com/ddd8bd63-7916-42d0-a3f8-97690c179e2c net::ERR_ABORTED
+12-03 12:11:00 net FAILED GET blob:https://www.tiktok.com/ddd8bd63-7916-42d0-a3f8-97690c179e2c net::ERR_ABORTED
+12-03 12:11:02 net FAILED GET blob:https://www.tiktok.com/ddd8bd63-7916-42d0-a3f8-97690c179e2c net::ERR_ABORTED
+12-03 12:11:02 net FAILED GET blob:https://www.tiktok.com/ddd8bd63-7916-42d0-a3f8-97690c179e2c net::ERR_ABORTED
+12-03 12:11:03 net FAILED GET blob:https://www.tiktok.com/ddd8bd63-7916-42d0-a3f8-97690c179e2c net::ERR_ABORTED
+12-03 12:11:03 net FAILED GET blob:https://www.tiktok.com/ddd8bd63-7916-42d0-a3f8-97690c179e2c net::ERR_ABORTED
+12-03 12:11:27 console: [E:AE_GAME_TAG] ## 2026-12-03 12:11:27.392 [threadid:3416196,AMGNameManager.cpp,96] ERROR ## [AE_GAME_TAG]Hash Collision occurred, str1: V5, str2: UV
+12-03 12:11:28 console: [E:AE_GAME_TAG] ## 2026-12-03 12:11:28.691 [threadid:3416196,AMGAmazer.cpp,1397] ERROR ## [AE_GAME_TAG]KEY TRACE: init amazer, 0x7f6038
+12-03 12:11:28 console: [E:AE_GAME_TAG] ## 2026-12-03 12:11:28.966 [threadid:3416196,DFDocument.cpp,83] ERROR ## [AE_GAME_TAG]init Doc: buildin/doc#0
+12-03 12:11:29 console: [E:AE_GAME_TAG] ## 2026-12-03 12:11:29.189 [threadid:3416196,AMGUniformBuiltinName.h,663] ERROR ## [AE_GAME_TAG]ENABLE_NAME_OPTIMIZE: false
+12-03 12:11:29 console: [E:WebAudio] ## 2026-12-03 12:11:29.214 [threadid:3416196,AMGWebAudioEngine.cpp,29] ERROR ## [WebAudio]WebAudioPlayer create internal failed!
+12-03 12:11:29 console: [E:AE_GAME_TAG] ## 2026-12-03 12:11:29.250 [threadid:3416196,AMGAssert.cpp,57] ERROR ## [AE_GAME_TAG]AMGAssert failed: internal != nullptr at /Users/bytedance/work/tiktok_effectsdk/AmazingEngine/Featu
+12-03 12:11:32 console: [E:AE_GAME_TAG] ## 2026-12-03 12:11:32.522 [threadid:3416196,AMGAmazer.cpp,2346] ERROR ## [AE_GAME_TAG]initVECodecContext: vecodec_callback is nullptr.
+12-03 12:11:32 console: [E:AE_GAME_TAG] ## 2026-12-03 12:11:32.603 [threadid:3416196,AMGJSScriptSystem.cpp,118] ERROR ## [AE_GAME_TAG]JSScriptSystem Optimize Restart JSModule Is True!!
+12-03 12:11:32 console: [E:AE_GAME_TAG] ## 2026-12-03 12:11:32.778 [threadid:3416196,AMGJSScriptSystem.cpp,118] ERROR ## [AE_GAME_TAG]JSScriptSystem Optimize Restart JSModule Is True!!
+12-03 12:11:32 console: [E:AE_GAME_TAG] ## 2026-12-03 12:11:32.852 [threadid:3416196,AMGAmazer.cpp,1463] ERROR ## [AE_GAME_TAG]KEY TRACE: onLoad amazer, 0x7f6038
+12-03 12:11:40 net FAILED GET blob:https://www.tiktok.com/ddd8bd63-7916-42d0-a3f8-97690c179e2c net::ERR_ABORTED
+12-03 12:11:52 hid tour overlays
+12-03 12:11:55 popup: Turn on automatic content checks? We'll automatically check your video for copyright and other potential violations. You can adjust these settings anytime in Pr
+12-03 12:12:13 hashtag #amg -> picked #amg (1 of 10)
+12-03 12:12:19 hashtag #mercedes -> picked #mercedes (1 of 11)
+12-03 12:12:25 hashtag #nightdrive -> picked #nightdrive (1 of 10)
+12-03 12:12:32 hashtag #carsofinstagram -> picked #carsofinstagram (1 of 10)
+12-03 12:12:38 hashtag #latenight -> picked #latenight (1 of 10)
+12-03 12:12:40 caption now: taking it out #amg #mercedes #nightdrive #carsofinstagram #latenight | hashtag chips: 11
+12-03 12:12:41 error box: none
+12-03 12:12:41 audio: running 44100
+12-03 12:12:41 before Post: BUTTONS: Replace / Hashtags / Mention / Everyone / Edit / Sounds / Text / Post / Save draft / Discard
+12-03 12:12:44 clicked Post (mouse)
+12-03 12:12:45 net 200 https://www.tiktok.com/tiktok/web/project/post/v1/ {"extra":{"fatal_item_ids":[],"logid":"20261203201244AF49A37FC182321B664E","now":1796328764000},"log_pb":{"impr_id":"20261203201244AF49A37FC182321B664E"},"project_id":"7715173224442532878","project_status":1,"single_post_resp_list":[{"batch_index":0,"item_id":"7715173243446922509","status_code":0,"s
+12-03 12:12:48 net 200 https://www.tiktok.com/tiktok/creator/manage/item_list/v1/ {"cursor":1,"enable_query":true,"extra":{"fatal_item_ids":[],"logid":"20261203201247981BA8BCB667571AC0CB","now":1796328767000},"has_more":true,"is_limited":false,"item_list":[{"comment_count":"0","cover_url":["https://image.us.tiktok.com/tos-useast5-p-0068-tx/oYF0RAVrEA1EDVYAE6rcAVzCShRfIpiACvegED~t
+12-03 12:12:51 net 200 https://www.tiktok.com/tiktok/creator/manage/item_list/v1/ {"cursor":50,"enable_query":true,"extra":{"fatal_item_ids":[],"logid":"20261203201247C7D6BA0EDD80CF1B42CA","now":1796328767000},"has_more":true,"is_limited":false,"item_list":[{"comment_count":"0","cover_url":["https://image.us.tiktok.com/tos-useast5-p-0068-tx/oYF0RAVrEA1EDVYAE6rcAVzCShRfIpiACvegED~
+12-03 12:12:53 TikTok accepted the post
+12-03 12:12:55 2026-12-03 12:08 r99-amg.mp4 posted
+12-03 15:05:03 pulse: Server String: /tmp/pulse-PKdhtXMmr18n/native | Library Protocol Version: 35 | Server Protocol Version: 35 | 0	auto_null	module-null-sink.c	s16le 2ch 44100Hz	IDLE | 
+12-03 15:05:19 console: WebSocket connection to 'wss://www.tiktok.com/tiktokstudio/Create%20WebSocket' failed: Error during WebSocket handshake: Unexpected response code: 200
+12-03 15:05:42 console: WebSocket connection to 'wss://www.tiktok.com/tiktokstudio/itsgonnafail' failed: Error during WebSocket handshake: Unexpected response code: 200
+12-03 15:05:47 console: [IMPORTANT NOTICE] There are more than 2 WEBMSSDKs integrated in this page, please check the issue carefully!! 
+12-03 15:05:51 net FAILED GET blob:https://www.tiktok.com/148df3ea-9126-4563-b775-ef30044b8f01 net::ERR_ABORTED
+12-03 15:05:51 net FAILED GET blob:https://www.tiktok.com/148df3ea-9126-4563-b775-ef30044b8f01 net::ERR_ABORTED
+12-03 15:05:54 net FAILED GET blob:https://www.tiktok.com/148df3ea-9126-4563-b775-ef30044b8f01 net::ERR_ABORTED
+12-03 15:05:54 net FAILED GET blob:https://www.tiktok.com/148df3ea-9126-4563-b775-ef30044b8f01 net::ERR_ABORTED
+12-03 15:05:54 net FAILED GET blob:https://www.tiktok.com/148df3ea-9126-4563-b775-ef30044b8f01 net::ERR_ABORTED
+12-03 15:06:09 console: [E:AE_GAME_TAG] ## 2026-12-03 15:06:09.193 [threadid:3416196,AMGNameManager.cpp,96] ERROR ## [AE_GAME_TAG]Hash Collision occurred, str1: V5, str2: UV
+12-03 15:06:09 console: [E:AE_GAME_TAG] ## 2026-12-03 15:06:09.739 [threadid:3416196,AMGAmazer.cpp,1397] ERROR ## [AE_GAME_TAG]KEY TRACE: init amazer, 0x7f6038
+12-03 15:06:09 console: [E:AE_GAME_TAG] ## 2026-12-03 15:06:09.845 [threadid:3416196,DFDocument.cpp,83] ERROR ## [AE_GAME_TAG]init Doc: buildin/doc#0
+12-03 15:06:09 console: [E:AE_GAME_TAG] ## 2026-12-03 15:06:09.931 [threadid:3416196,AMGUniformBuiltinName.h,663] ERROR ## [AE_GAME_TAG]ENABLE_NAME_OPTIMIZE: false
+12-03 15:06:09 console: [E:WebAudio] ## 2026-12-03 15:06:09.940 [threadid:3416196,AMGWebAudioEngine.cpp,29] ERROR ## [WebAudio]WebAudioPlayer create internal failed!
+12-03 15:06:09 console: [E:AE_GAME_TAG] ## 2026-12-03 15:06:09.955 [threadid:3416196,AMGAssert.cpp,57] ERROR ## [AE_GAME_TAG]AMGAssert failed: internal != nullptr at /Users/bytedance/work/tiktok_effectsdk/AmazingEngine/Featu
+12-03 15:06:11 console: [E:AE_GAME_TAG] ## 2026-12-03 15:06:11.160 [threadid:3416196,AMGAmazer.cpp,2346] ERROR ## [AE_GAME_TAG]initVECodecContext: vecodec_callback is nullptr.
+12-03 15:06:11 console: [E:AE_GAME_TAG] ## 2026-12-03 15:06:11.229 [threadid:3416196,AMGJSScriptSystem.cpp,118] ERROR ## [AE_GAME_TAG]JSScriptSystem Optimize Restart JSModule Is True!!
+12-03 15:06:11 console: [E:AE_GAME_TAG] ## 2026-12-03 15:06:11.373 [threadid:3416196,AMGJSScriptSystem.cpp,118] ERROR ## [AE_GAME_TAG]JSScriptSystem Optimize Restart JSModule Is True!!
+12-03 15:06:11 console: [E:AE_GAME_TAG] ## 2026-12-03 15:06:11.427 [threadid:3416196,AMGAmazer.cpp,1463] ERROR ## [AE_GAME_TAG]KEY TRACE: onLoad amazer, 0x7f6038
+12-03 15:06:15 net FAILED GET blob:https://www.tiktok.com/148df3ea-9126-4563-b775-ef30044b8f01 net::ERR_ABORTED
+12-03 15:06:26 hid tour overlays
+12-03 15:06:29 popup: Turn on automatic content checks? We'll automatically check your video for copyright and other potential violations. You can adjust these settings anytime in Pr
+12-03 15:06:47 hashtag #ferrari -> picked #ferrari (1 of 10)
+12-03 15:06:53 hashtag #bmwm4 -> picked #bmwm4 (1 of 10)
+12-03 15:06:59 hashtag #nightlife -> picked #nightlife (1 of 11)
+12-03 15:07:08 hashtag #latenight -> picked #latenight (1 of 10)
+12-03 15:07:16 hashtag #luxurylifestyle -> picked #luxurylifestyle (1 of 10)
+12-03 15:07:18 caption now: ours tonight #ferrari #bmwm4 #nightlife #latenight #luxurylifestyle | hashtag chips: 11
+12-03 15:07:19 error box: none
+12-03 15:07:19 audio: running 44100
+12-03 15:07:19 before Post: BUTTONS: Replace / Hashtags / Mention / Everyone / Edit / Sounds / Text / Post / Save draft / Discard
+12-03 15:07:22 clicked Post (mouse)
+12-03 15:07:23 net 200 https://www.tiktok.com/tiktok/web/project/post/v1/ {"extra":{"fatal_item_ids":[],"logid":"20261203230722075097E45C8AE629E581","now":1796339243000},"log_pb":{"impr_id":"20261203230722075097E45C8AE629E581"},"project_id":"7715217532743111694","project_status":1,"single_post_resp_list":[{"batch_index":0,"item_id":"7715218247418760462","status_code":0,"s
+12-03 15:07:27 net 200 https://www.tiktok.com/tiktok/creator/manage/item_list/v1/ {"cursor":1,"enable_query":true,"extra":{"fatal_item_ids":[],"logid":"202612032307265DC5D22568112F29DD52","now":1796339246000},"has_more":true,"is_limited":false,"item_list":[{"comment_count":"0","cover_url":["https://image.us.tiktok.com/tos-useast5-p-0068-tx/o0KvIIcf9GAf6cA7AeLSOWsAAJBAWJQRQBeVjI~t
+12-03 15:07:30 net 200 https://www.tiktok.com/tiktok/creator/manage/item_list/v1/ {"cursor":50,"enable_query":true,"extra":{"fatal_item_ids":[],"logid":"20261203230726A27BD99D17F7B02A21C9","now":1796339246000},"has_more":true,"is_limited":false,"item_list":[{"comment_count":"0","cover_url":["https://image.us.tiktok.com/tos-useast5-p-0068-tx/o0KvIIcf9GAf6cA7AeLSOWsAAJBAWJQRQBeVjI~
+12-03 15:07:32 TikTok accepted the post
+12-03 15:07:34 2026-12-03 15:02 r100-city.mp4 posted
+12-04 09:50:08 pulse: Server String: /tmp/pulse-PKdhtXMmr18n/native | Library Protocol Version: 35 | Server Protocol Version: 35 | 0	auto_null	module-null-sink.c	s16le 2ch 44100Hz	IDLE | 
+12-04 09:50:23 console: WebSocket connection to 'wss://www.tiktok.com/tiktokstudio/Create%20WebSocket' failed: Error during WebSocket handshake: Unexpected response code: 200
+12-04 09:50:41 console: WebSocket connection to 'wss://www.tiktok.com/tiktokstudio/itsgonnafail' failed: Error during WebSocket handshake: Unexpected response code: 200
+12-04 09:50:46 console: [IMPORTANT NOTICE] There are more than 2 WEBMSSDKs integrated in this page, please check the issue carefully!! 
+12-04 09:50:51 net FAILED GET blob:https://www.tiktok.com/89546d5a-1390-4df4-b0fe-f6457e7fcd9d net::ERR_ABORTED
+12-04 09:50:52 net FAILED GET blob:https://www.tiktok.com/89546d5a-1390-4df4-b0fe-f6457e7fcd9d net::ERR_ABORTED
+12-04 09:50:53 net FAILED GET blob:https://www.tiktok.com/89546d5a-1390-4df4-b0fe-f6457e7fcd9d net::ERR_ABORTED
+12-04 09:50:53 net FAILED GET blob:https://www.tiktok.com/89546d5a-1390-4df4-b0fe-f6457e7fcd9d net::ERR_ABORTED
+12-04 09:50:53 net FAILED GET blob:https://www.tiktok.com/89546d5a-1390-4df4-b0fe-f6457e7fcd9d net::ERR_ABORTED
+12-04 09:50:53 net FAILED GET blob:https://www.tiktok.com/89546d5a-1390-4df4-b0fe-f6457e7fcd9d net::ERR_ABORTED
+12-04 09:50:53 net FAILED GET blob:https://www.tiktok.com/89546d5a-1390-4df4-b0fe-f6457e7fcd9d net::ERR_ABORTED
+12-04 09:50:53 net FAILED GET blob:https://www.tiktok.com/89546d5a-1390-4df4-b0fe-f6457e7fcd9d net::ERR_ABORTED
+12-04 09:50:55 net FAILED GET blob:https://www.tiktok.com/89546d5a-1390-4df4-b0fe-f6457e7fcd9d net::ERR_ABORTED
+12-04 09:50:57 net FAILED GET blob:https://www.tiktok.com/89546d5a-1390-4df4-b0fe-f6457e7fcd9d net::ERR_ABORTED
+12-04 09:50:58 net FAILED GET blob:https://www.tiktok.com/89546d5a-1390-4df4-b0fe-f6457e7fcd9d net::ERR_ABORTED
+12-04 09:50:59 net FAILED GET blob:https://www.tiktok.com/89546d5a-1390-4df4-b0fe-f6457e7fcd9d net::ERR_ABORTED
+12-04 09:51:00 net FAILED GET blob:https://www.tiktok.com/89546d5a-1390-4df4-b0fe-f6457e7fcd9d net::ERR_ABORTED
+12-04 09:51:07 console: [E:AE_GAME_TAG] ## 2026-12-04 09:51:07.054 [threadid:3416196,AMGNameManager.cpp,96] ERROR ## [AE_GAME_TAG]Hash Collision occurred, str1: V5, str2: UV
+12-04 09:51:07 console: [E:AE_GAME_TAG] ## 2026-12-04 09:51:07.681 [threadid:3416196,AMGAmazer.cpp,1397] ERROR ## [AE_GAME_TAG]KEY TRACE: init amazer, 0x7f6038
+12-04 09:51:07 console: [E:AE_GAME_TAG] ## 2026-12-04 09:51:07.880 [threadid:3416196,DFDocument.cpp,83] ERROR ## [AE_GAME_TAG]init Doc: buildin/doc#0
+12-04 09:51:08 console: [E:AE_GAME_TAG] ## 2026-12-04 09:51:08.099 [threadid:3416196,AMGUniformBuiltinName.h,663] ERROR ## [AE_GAME_TAG]ENABLE_NAME_OPTIMIZE: false
+12-04 09:51:08 console: [E:WebAudio] ## 2026-12-04 09:51:08.129 [threadid:3416196,AMGWebAudioEngine.cpp,29] ERROR ## [WebAudio]WebAudioPlayer create internal failed!
+12-04 09:51:08 console: [E:AE_GAME_TAG] ## 2026-12-04 09:51:08.157 [threadid:3416196,AMGAssert.cpp,57] ERROR ## [AE_GAME_TAG]AMGAssert failed: internal != nullptr at /Users/bytedance/work/tiktok_effectsdk/AmazingEngine/Featu
+12-04 09:51:11 console: [E:AE_GAME_TAG] ## 2026-12-04 09:51:11.645 [threadid:3416196,AMGAmazer.cpp,2346] ERROR ## [AE_GAME_TAG]initVECodecContext: vecodec_callback is nullptr.
+12-04 09:51:11 console: [E:AE_GAME_TAG] ## 2026-12-04 09:51:11.758 [threadid:3416196,AMGJSScriptSystem.cpp,118] ERROR ## [AE_GAME_TAG]JSScriptSystem Optimize Restart JSModule Is True!!
+12-04 09:51:12 console: [E:AE_GAME_TAG] ## 2026-12-04 09:51:12.106 [threadid:3416196,AMGJSScriptSystem.cpp,118] ERROR ## [AE_GAME_TAG]JSScriptSystem Optimize Restart JSModule Is True!!
+12-04 09:51:12 console: [E:AE_GAME_TAG] ## 2026-12-04 09:51:12.277 [threadid:3416196,AMGAmazer.cpp,1463] ERROR ## [AE_GAME_TAG]KEY TRACE: onLoad amazer, 0x7f6038
+12-04 09:51:25 net FAILED GET blob:https://www.tiktok.com/89546d5a-1390-4df4-b0fe-f6457e7fcd9d net::ERR_ABORTED
+12-04 09:51:32 net FAILED GET blob:https://www.tiktok.com/89546d5a-1390-4df4-b0fe-f6457e7fcd9d net::ERR_ABORTED
+12-04 09:51:32 net FAILED GET blob:https://www.tiktok.com/89546d5a-1390-4df4-b0fe-f6457e7fcd9d net::ERR_ABORTED
+12-04 09:51:47 waiting for upload to finish... Turn on automatic content checks? We'll automatically check your video for copyright and other potential violations. You can adjust these settings anytime in Profile > Settings Music copyright check W
+12-04 09:51:49 net FAILED GET blob:https://www.tiktok.com/89546d5a-1390-4df4-b0fe-f6457e7fcd9d net::ERR_ABORTED
+12-04 09:51:55 hid tour overlays
+12-04 09:51:57 popup: Turn on automatic content checks? We'll automatically check your video for copyright and other potential violations. You can adjust these settings anytime in Pr
+12-04 09:52:18 hashtag #lakers -> picked #lakers (1 of 10)
+12-04 09:52:23 hashtag #nba -> picked #nba (1 of 10)
+12-04 09:52:29 hashtag #nightlife -> picked #nightlife (1 of 11)
+12-04 09:52:34 hashtag #latenight -> picked #latenight (1 of 10)
+12-04 09:52:42 hashtag #luxurylifestyle -> picked #luxurylifestyle (1 of 10)
+12-04 09:52:44 caption now: two tabs #lakers #nba #nightlife #latenight #luxurylifestyle | hashtag chips: 11
+12-04 09:52:45 error box: none
+12-04 09:52:45 audio: running 44100
+12-04 09:52:46 before Post: BUTTONS: Replace / Hashtags / Mention / Everyone / Edit / Sounds / Text / Post / Save draft / Discard
+12-04 09:52:49 clicked Post (mouse)
+12-04 09:52:50 net 200 https://www.tiktok.com/tiktok/web/project/post/v1/ {"extra":{"fatal_item_ids":[],"logid":"202612041752494225D2FA4A30E016A545","now":1796406769000},"log_pb":{"impr_id":"202612041752494225D2FA4A30E016A545"},"project_id":"7715508239437173774","project_status":1,"single_post_resp_list":[{"batch_index":0,"item_id":"7715508270714129677","status_code":0,"s
+12-04 09:52:53 net 200 https://www.tiktok.com/tiktok/creator/manage/item_list/v1/ {"cursor":1,"enable_query":true,"extra":{"fatal_item_ids":[],"logid":"20261204175252969E32B743EEA6163555","now":1796406772000},"has_more":true,"is_limited":false,"item_list":[{"comment_count":"0","cover_url":["https://p0-pu-private-useast8.us.tiktok.com/tos-useast5-p-0068-tx/o48l4agQENDAES1FvACmArf3
+12-04 09:52:55 net 200 https://www.tiktok.com/tiktok/creator/manage/item_list/v1/ {"cursor":50,"enable_query":true,"extra":{"fatal_item_ids":[],"logid":"202612041752529F61D2DAD3C7351634F7","now":1796406773000},"has_more":true,"is_limited":false,"item_list":[{"comment_count":"0","cover_url":["https://p0-pu-private-useast8.us.tiktok.com/tos-useast5-p-0068-tx/o48l4agQENDAES1FvACmArf
+12-04 09:52:56 TikTok accepted the post
+12-04 09:52:58 2026-12-04 09:48 r101-two-tabs.mp4 posted
+12-04 17:20:22 pulse: Server String: /tmp/pulse-PKdhtXMmr18n/native | Library Protocol Version: 35 | Server Protocol Version: 35 | 0	auto_null	module-null-sink.c	s16le 2ch 44100Hz	IDLE | 
+12-04 17:20:31 console: WebSocket connection to 'wss://www.tiktok.com/tiktokstudio/Create%20WebSocket' failed: Error during WebSocket handshake: Unexpected response code: 200
+12-04 17:20:43 console: WebSocket connection to 'wss://www.tiktok.com/tiktokstudio/itsgonnafail' failed: Error during WebSocket handshake: Unexpected response code: 200
+12-04 17:20:48 console: [IMPORTANT NOTICE] There are more than 2 WEBMSSDKs integrated in this page, please check the issue carefully!! 
+12-04 17:20:50 net FAILED GET blob:https://www.tiktok.com/7a65f5bb-4e52-4c39-a97d-c4eaee38d813 net::ERR_ABORTED
+12-04 17:20:50 net FAILED GET blob:https://www.tiktok.com/7a65f5bb-4e52-4c39-a97d-c4eaee38d813 net::ERR_ABORTED
+12-04 17:20:51 net FAILED GET blob:https://www.tiktok.com/7a65f5bb-4e52-4c39-a97d-c4eaee38d813 net::ERR_ABORTED
+12-04 17:21:09 console: [E:AE_GAME_TAG] ## 2026-12-04 17:21:09.055 [threadid:3416196,AMGNameManager.cpp,96] ERROR ## [AE_GAME_TAG]Hash Collision occurred, str1: V5, str2: UV
+12-04 17:21:09 console: [E:AE_GAME_TAG] ## 2026-12-04 17:21:09.440 [threadid:3416196,AMGAmazer.cpp,1397] ERROR ## [AE_GAME_TAG]KEY TRACE: init amazer, 0x7f6038
+12-04 17:21:09 console: [E:AE_GAME_TAG] ## 2026-12-04 17:21:09.544 [threadid:3416196,DFDocument.cpp,83] ERROR ## [AE_GAME_TAG]init Doc: buildin/doc#0
+12-04 17:21:09 console: [E:AE_GAME_TAG] ## 2026-12-04 17:21:09.657 [threadid:3416196,AMGUniformBuiltinName.h,663] ERROR ## [AE_GAME_TAG]ENABLE_NAME_OPTIMIZE: false
+12-04 17:21:09 console: [E:WebAudio] ## 2026-12-04 17:21:09.666 [threadid:3416196,AMGWebAudioEngine.cpp,29] ERROR ## [WebAudio]WebAudioPlayer create internal failed!
+12-04 17:21:09 console: [E:AE_GAME_TAG] ## 2026-12-04 17:21:09.680 [threadid:3416196,AMGAssert.cpp,57] ERROR ## [AE_GAME_TAG]AMGAssert failed: internal != nullptr at /Users/bytedance/work/tiktok_effectsdk/AmazingEngine/Featu
+12-04 17:21:10 console: [E:AE_GAME_TAG] ## 2026-12-04 17:21:10.761 [threadid:3416196,AMGAmazer.cpp,2346] ERROR ## [AE_GAME_TAG]initVECodecContext: vecodec_callback is nullptr.
+12-04 17:21:10 console: [E:AE_GAME_TAG] ## 2026-12-04 17:21:10.796 [threadid:3416196,AMGJSScriptSystem.cpp,118] ERROR ## [AE_GAME_TAG]JSScriptSystem Optimize Restart JSModule Is True!!
+12-04 17:21:10 console: [E:AE_GAME_TAG] ## 2026-12-04 17:21:10.867 [threadid:3416196,AMGJSScriptSystem.cpp,118] ERROR ## [AE_GAME_TAG]JSScriptSystem Optimize Restart JSModule Is True!!
+12-04 17:21:10 console: [E:AE_GAME_TAG] ## 2026-12-04 17:21:10.896 [threadid:3416196,AMGAmazer.cpp,1463] ERROR ## [AE_GAME_TAG]KEY TRACE: onLoad amazer, 0x7f6038
+12-04 17:21:14 net FAILED GET blob:https://www.tiktok.com/7a65f5bb-4e52-4c39-a97d-c4eaee38d813 net::ERR_ABORTED
+12-04 17:21:22 hid tour overlays
+12-04 17:21:25 popup: Turn on automatic content checks? We'll automatically check your video for copyright and other potential violations. You can adjust these settings anytime in Pr
+12-04 17:21:35 net FAILED POST https://www.tiktok.com/top/v1 net::ERR_ABORTED
+12-04 17:21:41 hashtag #ferrari -> picked #ferrari (1 of 10)
+12-04 17:21:51 hashtag #carsofinstagram -> picked #carsofinstagram (1 of 10)
+12-04 17:21:59 hashtag #carmeet -> picked #carmeet (1 of 10)
+12-04 17:22:07 hashtag #nightlife -> picked #nightlife (1 of 11)
+12-04 17:22:15 hashtag #latenight -> picked #latenight (1 of 10)
+12-04 17:22:18 caption now: pulled up #ferrari #carsofinstagram #carmeet #nightlife #latenight | hashtag chips: 11
+12-04 17:22:18 error box: none
+12-04 17:22:18 audio: running 44100
+12-04 17:22:19 before Post: BUTTONS: Replace / Hashtags / Mention / Everyone / Edit / Sounds / Text / Post / Save draft / Discard
+12-04 17:22:21 clicked Post (mouse)
+12-04 17:22:23 net 200 https://www.tiktok.com/tiktok/web/project/post/v1/ {"extra":{"fatal_item_ids":[],"logid":"20261205012221359DEDF59FC7BB3A5CCD","now":1796433742000},"log_pb":{"impr_id":"20261205012221359DEDF59FC7BB3A5CCD"},"project_id":"7715624093168456717","project_status":1,"single_post_resp_list":[{"batch_index":0,"item_id":"7715624074642345230","status_code":0,"s
+12-04 17:22:26 net 200 https://www.tiktok.com/tiktok/creator/manage/item_list/v1/ {"cursor":1,"enable_query":true,"extra":{"fatal_item_ids":[],"logid":"202612050122251229F6667B0DAB3B2402","now":1796433745000},"has_more":true,"is_limited":false,"item_list":[{"comment_count":"0","cover_url":["https://p0-pu-private-useast8.us.tiktok.com/tos-useast5-p-0068-tx/oIZdckASEEKf0JAD2ZrCTDxC
+12-04 17:22:27 net 200 https://www.tiktok.com/tiktok/creator/manage/item_list/v1/ {"cursor":50,"enable_query":true,"extra":{"fatal_item_ids":[],"logid":"2026120501222564D567D08B309B3AB988","now":1796433746000},"has_more":true,"is_limited":false,"item_list":[{"comment_count":"0","cover_url":["https://p0-pu-private-useast8.us.tiktok.com/tos-useast5-p-0068-tx/oIZdckASEEKf0JAD2ZrCTDx
+12-04 17:22:28 TikTok accepted the post
+12-04 17:22:29 2026-12-04 17:19 r102-showed-up.mp4 posted
+12-04 19:50:24 pulse: Server String: /tmp/pulse-PKdhtXMmr18n/native | Library Protocol Version: 35 | Server Protocol Version: 35 | 0	auto_null	module-null-sink.c	s16le 2ch 44100Hz	IDLE | 
+12-04 19:50:34 console: WebSocket connection to 'wss://www.tiktok.com/tiktokstudio/Create%20WebSocket' failed: Error during WebSocket handshake: Unexpected response code: 200
+12-04 19:50:34 console: Access to XMLHttpRequest at 'https://mon16-normal-useast5.tiktokv.us/monitor_web/settings/browser-settings?bid=tiktok_creator_center&store=1' from origin 'https://www.tiktok.com' has been blocked by C
+12-04 19:50:34 net FAILED GET https://mon16-normal-useast5.tiktokv.us/monitor_web/settings/browser-settings net::ERR_FAILED
+12-04 19:50:34 console: Failed to load resource: net::ERR_FAILED
+12-04 19:50:42 console: Access to XMLHttpRequest at 'https://mon16-normal-useast5.tiktokv.us/monitor_web/settings/browser-settings?bid=webmssdk&store=1' from origin 'https://www.tiktok.com' has been blocked by CORS policy: R
+12-04 19:50:42 net FAILED GET https://mon16-normal-useast5.tiktokv.us/monitor_web/settings/browser-settings net::ERR_FAILED
+12-04 19:50:42 console: Failed to load resource: net::ERR_FAILED
+12-04 19:50:47 console: WebSocket connection to 'wss://www.tiktok.com/tiktokstudio/itsgonnafail' failed: Error during WebSocket handshake: Unexpected response code: 200
+12-04 19:50:50 console: [IMPORTANT NOTICE] There are more than 2 WEBMSSDKs integrated in this page, please check the issue carefully!! 
+12-04 19:50:54 net FAILED GET blob:https://www.tiktok.com/2986bd6e-f8b8-4387-b6ea-6857238c6633 net::ERR_ABORTED
+12-04 19:50:54 net FAILED GET blob:https://www.tiktok.com/2986bd6e-f8b8-4387-b6ea-6857238c6633 net::ERR_ABORTED
+12-04 19:50:55 net FAILED GET blob:https://www.tiktok.com/2986bd6e-f8b8-4387-b6ea-6857238c6633 net::ERR_ABORTED
+12-04 19:50:55 net FAILED GET blob:https://www.tiktok.com/2986bd6e-f8b8-4387-b6ea-6857238c6633 net::ERR_ABORTED
+12-04 19:51:12 console: [E:AE_GAME_TAG] ## 2026-12-04 19:51:12.771 [threadid:3416196,AMGNameManager.cpp,96] ERROR ## [AE_GAME_TAG]Hash Collision occurred, str1: V5, str2: UV
+12-04 19:51:13 console: [E:AE_GAME_TAG] ## 2026-12-04 19:51:13.728 [threadid:3416196,AMGAmazer.cpp,1397] ERROR ## [AE_GAME_TAG]KEY TRACE: init amazer, 0x7f6038
+12-04 19:51:14 console: [E:AE_GAME_TAG] ## 2026-12-04 19:51:13.998 [threadid:3416196,DFDocument.cpp,83] ERROR ## [AE_GAME_TAG]init Doc: buildin/doc#0
+12-04 19:51:14 console: [E:AE_GAME_TAG] ## 2026-12-04 19:51:14.205 [threadid:3416196,AMGUniformBuiltinName.h,663] ERROR ## [AE_GAME_TAG]ENABLE_NAME_OPTIMIZE: false
+12-04 19:51:14 console: [E:WebAudio] ## 2026-12-04 19:51:14.254 [threadid:3416196,AMGWebAudioEngine.cpp,29] ERROR ## [WebAudio]WebAudioPlayer create internal failed!
+12-04 19:51:14 console: [E:AE_GAME_TAG] ## 2026-12-04 19:51:14.279 [threadid:3416196,AMGAssert.cpp,57] ERROR ## [AE_GAME_TAG]AMGAssert failed: internal != nullptr at /Users/bytedance/work/tiktok_effectsdk/AmazingEngine/Featu
+12-04 19:51:16 console: [E:AE_GAME_TAG] ## 2026-12-04 19:51:16.652 [threadid:3416196,AMGAmazer.cpp,2346] ERROR ## [AE_GAME_TAG]initVECodecContext: vecodec_callback is nullptr.
+12-04 19:51:16 console: [E:AE_GAME_TAG] ## 2026-12-04 19:51:16.779 [threadid:3416196,AMGJSScriptSystem.cpp,118] ERROR ## [AE_GAME_TAG]JSScriptSystem Optimize Restart JSModule Is True!!
+12-04 19:51:17 console: [E:AE_GAME_TAG] ## 2026-12-04 19:51:17.020 [threadid:3416196,AMGJSScriptSystem.cpp,118] ERROR ## [AE_GAME_TAG]JSScriptSystem Optimize Restart JSModule Is True!!
+12-04 19:51:17 console: [E:AE_GAME_TAG] ## 2026-12-04 19:51:17.082 [threadid:3416196,AMGAmazer.cpp,1463] ERROR ## [AE_GAME_TAG]KEY TRACE: onLoad amazer, 0x7f6038
+12-04 19:51:27 net FAILED GET blob:https://www.tiktok.com/2986bd6e-f8b8-4387-b6ea-6857238c6633 net::ERR_ABORTED
+12-04 19:51:38 hid tour overlays
+12-04 19:51:40 popup: Turn on automatic content checks? We'll automatically check your video for copyright and other potential violations. You can adjust these settings anytime in Pr
+12-04 19:51:48 net FAILED GET https://www.tiktok.com/top/v1 net::ERR_ABORTED
+12-04 19:51:56 hashtag #bmwm4 -> picked #bmwm4 (1 of 10)
+12-04 19:51:59 hashtag #m4 -> picked #m4 (1 of 10)
+12-04 19:52:04 hashtag #sushi -> picked #sushi (1 of 1)
+12-04 19:52:10 hashtag #latenight -> picked #latenight (1 of 10)
+12-04 19:52:16 hashtag #nightlife -> picked #nightlife (1 of 11)
+12-04 19:52:19 caption now: not going home #bmwm4 #m4 #sushi #latenight #nightlife | hashtag chips: 11
+12-04 19:52:19 error box: none
+12-04 19:52:19 audio: running 44100
+12-04 19:52:20 before Post: BUTTONS: Replace / Hashtags / Mention / Everyone / Edit / Sounds / Text / Post / Save draft / Discard
+12-04 19:52:22 clicked Post (mouse)
+12-04 19:52:23 net 200 https://www.tiktok.com/tiktok/web/project/post/v1/ {"extra":{"fatal_item_ids":[],"logid":"202612050352221375CD786F845F481F73","now":1796442743000},"log_pb":{"impr_id":"202612050352221375CD786F845F481F73"},"project_id":"7715662766811583501","project_status":1,"single_post_resp_list":[{"batch_index":0,"item_id":"7715662734347472141","status_code":0,"s
+12-04 19:52:26 net 200 https://www.tiktok.com/tiktok/creator/manage/item_list/v1/ {"cursor":1,"enable_query":true,"extra":{"fatal_item_ids":[],"logid":"20261205035225E46A031DA8C00A47DF52","now":1796442745000},"has_more":true,"is_limited":false,"item_list":[{"comment_count":"0","cover_url":["https://p0-pu-private-useast8.us.tiktok.com/tos-useast5-p-0068-tx/ooEOuAVCEDAflIATArAgfRTU
+12-04 19:52:27 net 200 https://www.tiktok.com/tiktok/creator/manage/item_list/v1/ {"cursor":50,"enable_query":true,"extra":{"fatal_item_ids":[],"logid":"20261205035225DC08ADA80F69B2470488","now":1796442746000},"has_more":true,"is_limited":false,"item_list":[{"comment_count":"0","cover_url":["https://p0-pu-private-useast8.us.tiktok.com/tos-useast5-p-0068-tx/ooEOuAVCEDAflIATArAgfRT
+12-04 19:52:28 TikTok accepted the post
+12-04 19:52:29 2026-12-04 19:49 r103-no-reason.mp4 posted
