@@ -7319,7 +7319,7 @@
    "secs": 0.0
   },
   "props_at": "2026-12-05 05:00 PT",
-  "props_today": 799,
+  "props_today": 823,
   "kalshi_props_today": 166,
   "kalshi_priced_today": 6,
   "books_on_kalshi_props": {
@@ -141322,8 +141322,8 @@
    "line": 2.5,
    "start": "2026-12-06T00:30:00Z",
    "p": 0.477,
-   "price": 0.56,
-   "edge": -0.1,
+   "price": 0.55,
+   "edge": -0.09,
    "news": "News: Jayson Tatum says feeling like his pre-injury self \u2018takes a little time\u2019 - The New York Times DET has allowed starting forwards 12% fewer threes than average (likely on him: Duncan Robinson, Paul Reed); Chaz Lanier can switch onto him (DET allowed forwards 13% fewer threes with him playing; he plays tonight); Ronald Holland II can switch onto him (DET allowed forwards 10% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -142042,8 +142042,8 @@
    "line": 3.5,
    "start": "2026-12-06T00:30:00Z",
    "p": 0.501,
-   "price": 0.47,
-   "edge": 0.014,
+   "price": 0.46,
+   "edge": 0.024,
    "news": "DET has allowed starting forwards 10% more assists than average (likely on him: Duncan Robinson, Paul Reed); Cade Cunningham can switch onto him (DET allowed forwards 17% fewer assists with him playing; he is out tonight); Ronald Holland II can switch onto him (DET allowed forwards 11% fewer assists with him playing; he plays tonight).",
    "result": null
   },
@@ -142162,8 +142162,8 @@
    "line": 1.5,
    "start": "2026-12-06T00:30:00Z",
    "p": 0.619,
-   "price": 0.6,
-   "edge": 0.002,
+   "price": 0.59,
+   "edge": 0.012,
    "news": "BOS has allowed starting forwards 5% more assists than average (likely on him: Jayson Tatum, Paul George); Hugo Gonzalez can switch onto him (BOS allowed forwards 22% fewer assists with him playing; he plays tonight); Ron Harper Jr. can switch onto him (BOS allowed forwards 15% fewer assists with him playing; he plays tonight).",
    "result": null
   },
@@ -142747,8 +142747,8 @@
    "line": 9.5,
    "start": "2026-12-06T00:30:00Z",
    "p": 0.551,
-   "price": 0.57,
-   "edge": -0.036,
+   "price": 0.56,
+   "edge": -0.026,
    "news": "Injury report: Day-To-Day: Huerter (calf) is questionable for Wednesday's game against the Grizzlies. Cade Cunningham is out: Kevin Huerter hit the under in 9/14 games without him vs 16/22 with him; BOS has allowed starting guards 8% fewer points than average (likely on him: Payton Pritchard, Derrick White); Hugo Gonzalez can switch onto him (BOS allowed guards 8% fewer points with him playing; he plays tonight).",
    "result": null
   },
@@ -143047,8 +143047,8 @@
    "line": 3.5,
    "start": "2026-12-06T00:30:00Z",
    "p": 0.618,
-   "price": 0.63,
-   "edge": -0.028,
+   "price": 0.66,
+   "edge": -0.058,
    "news": "DET has allowed bench forwards 4% more rebounds than average (likely on him: Paul Reed, Ronald Holland II); Jalen Duren can switch onto him (DET allowed forwards 21% fewer rebounds with him playing; he is out tonight); Duncan Robinson can switch onto him (DET allowed forwards 11% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -143167,8 +143167,8 @@
    "line": 3.5,
    "start": "2026-12-06T00:30:00Z",
    "p": 0.325,
-   "price": 0.44,
-   "edge": -0.132,
+   "price": 0.43,
+   "edge": -0.122,
    "news": "BOS has allowed bench guards 11% fewer rebounds than average (likely on him: Payton Pritchard, Baylor Scheierman).",
    "result": null
   },
@@ -144141,10 +144141,10 @@
    "side": "over",
    "line": 19.5,
    "start": "2026-12-07T01:20:00Z",
-   "p": 0.536,
+   "p": 0.486,
    "price": 0.48,
-   "edge": 0.039,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.011,
+   "news": "News: C.J. Stroud Clears Injury Report Ahead of Steelers Game - Limapagi",
    "result": null
   },
   {
@@ -144159,7 +144159,7 @@
    "p": 0.464,
    "price": 0.53,
    "edge": -0.083,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: C.J. Stroud Clears Injury Report Ahead of Steelers Game - Limapagi",
    "result": null
   },
   {
@@ -144681,10 +144681,10 @@
    "side": "over",
    "line": 0.5,
    "start": "2026-12-07T01:20:00Z",
-   "p": 0.48,
+   "p": 0.43,
    "price": 0.52,
-   "edge": -0.057,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.107,
+   "news": "News: C.J. Stroud Clears Injury Report Ahead of Steelers Game - Limapagi",
    "result": null
   },
   {
@@ -144699,7 +144699,7 @@
    "p": 0.52,
    "price": 0.49,
    "edge": 0.013,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: C.J. Stroud Clears Injury Report Ahead of Steelers Game - Limapagi",
    "result": null
   },
   {
@@ -145371,10 +145371,10 @@
    "side": "over",
    "line": 1.5,
    "start": "2026-12-07T01:20:00Z",
-   "p": 0.363,
+   "p": 0.313,
    "price": 0.36,
-   "edge": -0.013,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.063,
+   "news": "News: C.J. Stroud Clears Injury Report Ahead of Steelers Game - Limapagi",
    "result": null
   },
   {
@@ -145389,7 +145389,7 @@
    "p": 0.637,
    "price": 0.65,
    "edge": -0.029,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: C.J. Stroud Clears Injury Report Ahead of Steelers Game - Limapagi",
    "result": null
   },
   {
@@ -147561,10 +147561,10 @@
    "side": "over",
    "line": 2.5,
    "start": "2026-12-07T01:20:00Z",
-   "p": 0.577,
+   "p": 0.527,
    "price": 0.51,
-   "edge": 0.05,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.0,
+   "news": "News: DK Metcalf (groin) off injury report for Sunday - FantasyPros",
    "result": null
   },
   {
@@ -147579,7 +147579,7 @@
    "p": 0.423,
    "price": 0.5,
    "edge": -0.095,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: DK Metcalf (groin) off injury report for Sunday - FantasyPros",
    "result": null
   },
   {
@@ -149241,10 +149241,10 @@
    "side": "over",
    "line": 4.5,
    "start": "2026-12-06T18:00:00Z",
-   "p": 0.422,
+   "p": 0.372,
    "price": 0.41,
-   "edge": -0.005,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.055,
+   "news": "News: 49ers | Christian McCaffrey added to Wednesday practice report with rest day - Fantasy Guru",
    "result": null
   },
   {
@@ -149259,7 +149259,7 @@
    "p": 0.578,
    "price": 0.6,
    "edge": -0.039,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: 49ers | Christian McCaffrey added to Wednesday practice report with rest day - Fantasy Guru",
    "result": null
   },
   {
@@ -149271,10 +149271,10 @@
    "side": "over",
    "line": 4.5,
    "start": "2026-12-06T18:00:00Z",
-   "p": 0.521,
+   "p": 0.471,
    "price": 0.48,
-   "edge": 0.024,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.026,
+   "news": "News: 49ers\u2019 George Kittle on Mike Evans injury: \u2018Fractured ribs suck\u2019 - 49ers Webzone",
    "result": null
   },
   {
@@ -149289,7 +149289,7 @@
    "p": 0.479,
    "price": 0.53,
    "edge": -0.068,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: 49ers\u2019 George Kittle on Mike Evans injury: \u2018Fractured ribs suck\u2019 - 49ers Webzone",
    "result": null
   },
   {
@@ -149544,7 +149544,7 @@
    "p": 0.357,
    "price": 0.35,
    "edge": -0.009,
-   "news": "News: Austin Ekeler (ankle/knee) off injury report for Week 13 - FantasyPros",
+   "news": "News: Ekeler cleared off injury report on Friday - NBC Sports",
    "result": null
   },
   {
@@ -149559,7 +149559,7 @@
    "p": 0.593,
    "price": 0.66,
    "edge": -0.083,
-   "news": "News: Austin Ekeler (ankle/knee) off injury report for Week 13 - FantasyPros",
+   "news": "News: Ekeler cleared off injury report on Friday - NBC Sports",
    "result": null
   },
   {
@@ -150021,10 +150021,10 @@
    "side": "over",
    "line": 29.5,
    "start": "2026-12-07T01:20:00Z",
-   "p": 0.549,
+   "p": 0.499,
    "price": 0.52,
-   "edge": 0.012,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.038,
+   "news": "News: DK Metcalf (groin) off injury report for Sunday - FantasyPros",
    "result": null
   },
   {
@@ -150039,7 +150039,7 @@
    "p": 0.451,
    "price": 0.49,
    "edge": -0.056,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: DK Metcalf (groin) off injury report for Sunday - FantasyPros",
    "result": null
   },
   {
@@ -150981,10 +150981,10 @@
    "side": "over",
    "line": 99.5,
    "start": "2026-12-06T18:00:00Z",
-   "p": 0.467,
+   "p": 0.417,
    "price": 0.51,
-   "edge": -0.06,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.11,
+   "news": "News: 49ers | Christian McCaffrey added to Wednesday practice report with rest day - Fantasy Guru",
    "result": null
   },
   {
@@ -150999,7 +150999,7 @@
    "p": 0.533,
    "price": 0.5,
    "edge": 0.016,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: 49ers | Christian McCaffrey added to Wednesday practice report with rest day - Fantasy Guru",
    "result": null
   },
   {
@@ -151014,7 +151014,7 @@
    "p": 0.466,
    "price": 0.51,
    "edge": -0.061,
-   "news": "News: Austin Ekeler (ankle/knee) off injury report for Week 13 - FantasyPros",
+   "news": "News: Ekeler cleared off injury report on Friday - NBC Sports",
    "result": null
   },
   {
@@ -151029,7 +151029,7 @@
    "p": 0.484,
    "price": 0.51,
    "edge": -0.043,
-   "news": "News: Austin Ekeler (ankle/knee) off injury report for Week 13 - FantasyPros",
+   "news": "News: Ekeler cleared off injury report on Friday - NBC Sports",
    "result": null
   },
   {
@@ -151461,10 +151461,10 @@
    "side": "over",
    "line": 3.5,
    "start": "2026-12-07T01:20:00Z",
-   "p": 0.445,
+   "p": 0.395,
    "price": 0.47,
-   "edge": -0.042,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.092,
+   "news": "News: C.J. Stroud Clears Injury Report Ahead of Steelers Game - Limapagi",
    "result": null
   },
   {
@@ -151479,7 +151479,7 @@
    "p": 0.555,
    "price": 0.55,
    "edge": -0.012,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: C.J. Stroud Clears Injury Report Ahead of Steelers Game - Limapagi",
    "result": null
   },
   {
@@ -152001,10 +152001,10 @@
    "side": "over",
    "line": 14.5,
    "start": "2026-12-06T18:00:00Z",
-   "p": 0.527,
+   "p": 0.477,
    "price": 0.51,
-   "edge": -0.0,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.05,
+   "news": "News: 49ers | Christian McCaffrey added to Wednesday practice report with rest day - Fantasy Guru",
    "result": null
   },
   {
@@ -152019,7 +152019,7 @@
    "p": 0.473,
    "price": 0.5,
    "edge": -0.045,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: 49ers | Christian McCaffrey added to Wednesday practice report with rest day - Fantasy Guru",
    "result": null
   },
   {
