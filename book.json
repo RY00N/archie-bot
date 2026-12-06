@@ -7484,25 +7484,25 @@
    "secs": 0.0
   },
   "props_at": "2026-12-06 07:00 PT",
-  "props_today": 3250,
-  "kalshi_props_today": 941,
+  "props_today": 3251,
+  "kalshi_props_today": 942,
   "kalshi_priced_today": 102,
   "books_on_kalshi_props": {
-   "AN Consensus": 936,
-   "AN Open": 937,
-   "BetMGM": 677,
-   "BetRivers": 595,
-   "Caesars": 836,
-   "DraftKings": 888,
-   "FanDuel": 861,
-   "Fanatics": 750,
+   "AN Consensus": 937,
+   "AN Open": 938,
+   "BetMGM": 678,
+   "BetRivers": 596,
+   "Caesars": 837,
+   "DraftKings": 889,
+   "FanDuel": 862,
+   "Fanatics": 751,
    "Hard Rock Bet": 301,
-   "Parx": 756,
+   "Parx": 757,
    "Pinnacle": 726,
-   "Sleeper": 907,
-   "Underdog": 941,
+   "Sleeper": 911,
+   "Underdog": 942,
    "Unibet": 129,
-   "bet365": 913
+   "bet365": 914
   },
   "data_files": [
    "mlb.sqlite",
@@ -137303,8 +137303,8 @@
    "line": 1.5,
    "start": "2026-12-07T00:00:00Z",
    "p": 0.565,
-   "price": 0.54,
-   "edge": 0.008,
+   "price": 0.53,
+   "edge": 0.018,
    "news": "OKC has allowed starting guards 15% more threes than average (likely on him: Shai Gilgeous-Alexander, Jared McCain); Ajay Mitchell can switch onto him (OKC allowed guards 20% fewer threes with him playing; he plays tonight); Josh Dix can switch onto him (OKC allowed guards 18% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -137498,8 +137498,8 @@
    "line": 0.5,
    "start": "2026-12-06T22:00:00Z",
    "p": 0.695,
-   "price": 0.66,
-   "edge": 0.019,
+   "price": 0.67,
+   "edge": 0.01,
    "news": "UTA's G Svi Mykhailiuk is out, an easier matchup; UTA's G Josh Green is out, an easier matchup.",
    "result": null
   },
@@ -137528,8 +137528,8 @@
    "line": 1.5,
    "start": "2026-12-06T22:00:00Z",
    "p": 0.384,
-   "price": 0.33,
-   "edge": 0.039,
+   "price": 0.34,
+   "edge": 0.028,
    "news": "UTA's G Svi Mykhailiuk is out, an easier matchup; UTA's G Josh Green is out, an easier matchup.",
    "result": null
   },
@@ -137648,8 +137648,8 @@
    "line": 2.5,
    "start": "2026-12-06T22:00:00Z",
    "p": 0.495,
-   "price": 0.41,
-   "edge": 0.068,
+   "price": 0.42,
+   "edge": 0.058,
    "news": "Cormac Ryan (G) is out, so Ryan Rollins's role likely grows; UTA's G Svi Mykhailiuk is out, an easier matchup; UTA's G Josh Green is out, an easier matchup.",
    "result": null
   },
@@ -138008,8 +138008,8 @@
    "line": 1.5,
    "start": "2026-12-06T23:00:00Z",
    "p": 0.434,
-   "price": 0.4,
-   "edge": 0.017,
+   "price": 0.39,
+   "edge": 0.027,
    "news": "ORL has allowed starting guards 13% more threes than average (likely on him: Desmond Bane, Anthony Black).",
    "result": null
   },
@@ -138338,8 +138338,8 @@
    "line": 1.5,
    "start": "2026-12-06T20:30:00Z",
    "p": 0.535,
-   "price": 0.57,
-   "edge": -0.052,
+   "price": 0.56,
+   "edge": -0.042,
    "news": "PHX has allowed starting forwards 14% fewer threes than average (likely on him: Miles Bridges, Dillon Brooks); Ryan Dunn can switch onto him (PHX allowed forwards 23% fewer threes with him playing; he plays tonight); Khaman Maluach can switch onto him (PHX allowed forwards 11% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -138353,8 +138353,8 @@
    "line": 1.5,
    "start": "2026-12-06T20:30:00Z",
    "p": 0.465,
-   "price": 0.44,
-   "edge": 0.008,
+   "price": 0.45,
+   "edge": -0.002,
    "news": "PHX has allowed starting forwards 14% fewer threes than average (likely on him: Miles Bridges, Dillon Brooks); Ryan Dunn can switch onto him (PHX allowed forwards 23% fewer threes with him playing; he plays tonight); Khaman Maluach can switch onto him (PHX allowed forwards 11% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -138398,8 +138398,8 @@
    "line": 2.5,
    "start": "2026-12-06T20:30:00Z",
    "p": 0.385,
-   "price": 0.42,
-   "edge": -0.052,
+   "price": 0.43,
+   "edge": -0.062,
    "news": "HOU has allowed bench guards 2% more threes than average (likely on him: Marcus Smart, Reed Sheppard); Marcus Smart can switch onto him (HOU allowed guards 12% fewer threes with him playing; he plays tonight); Fred VanVleet can switch onto him (HOU allowed guards 11% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -138878,8 +138878,8 @@
    "line": 1.5,
    "start": "2026-12-06T23:00:00Z",
    "p": 0.52,
-   "price": 0.6,
-   "edge": -0.097,
+   "price": 0.59,
+   "edge": -0.087,
    "news": "Injury report: Questionable:  (official NBA report) WSH has allowed starting forwards 26% more threes than average (likely on him: Anthony Davis, AJ Dybantsa); Deandre Ayton can switch onto him (WSH allowed forwards 16% fewer threes with him playing; he plays tonight); Tre Johnson can switch onto him (WSH allowed forwards 10% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -139358,8 +139358,8 @@
    "line": 3.5,
    "start": "2026-12-07T00:00:00Z",
    "p": 0.532,
-   "price": 0.55,
-   "edge": -0.035,
+   "price": 0.56,
+   "edge": -0.045,
    "news": "News: Ajay Mitchell injury update: Will OKC Thunder guard return vs Lakers? - Fresno Bee Jalen Williams is out: Ajay Mitchell hit the over in 18/35 games without him vs 3/5 with him; Cason Wallace is out: Ajay Mitchell hit the over in 16/28 games without him vs 4/11 with him; LAL has allowed starting guards 5% fewer assists than average (likely on him: Luka Doncic, Austin Reaves).",
    "result": null
   },
@@ -139373,8 +139373,8 @@
    "line": 3.5,
    "start": "2026-12-07T00:00:00Z",
    "p": 0.418,
-   "price": 0.46,
-   "edge": -0.059,
+   "price": 0.45,
+   "edge": -0.049,
    "news": "News: Ajay Mitchell injury update: Will OKC Thunder guard return vs Lakers? - Fresno Bee Jalen Williams is out: Ajay Mitchell hit the under in 17/35 games without him vs 2/5 with him; Cason Wallace is out: Ajay Mitchell hit the under in 12/28 games without him vs 7/11 with him; LAL has allowed starting guards 5% fewer assists than average (likely on him: Luka Doncic, Austin Reaves).",
    "result": null
   },
@@ -139568,8 +139568,8 @@
    "line": 3.5,
    "start": "2026-12-06T23:00:00Z",
    "p": 0.563,
-   "price": 0.54,
-   "edge": 0.006,
+   "price": 0.55,
+   "edge": -0.004,
    "news": "CLE has allowed starting guards 11% more assists than average (likely on him: James Harden, Donovan Mitchell); Donovan Mitchell can switch onto him (CLE allowed guards 18% fewer assists with him playing; he plays tonight); Mario Hezonja can switch onto him (CLE allowed guards 11% fewer assists with him playing; he plays tonight).",
    "result": null
   },
@@ -139583,8 +139583,8 @@
    "line": 3.5,
    "start": "2026-12-06T23:00:00Z",
    "p": 0.437,
-   "price": 0.47,
-   "edge": -0.05,
+   "price": 0.46,
+   "edge": -0.04,
    "news": "CLE has allowed starting guards 11% more assists than average (likely on him: James Harden, Donovan Mitchell); Donovan Mitchell can switch onto him (CLE allowed guards 18% fewer assists with him playing; he plays tonight); Mario Hezonja can switch onto him (CLE allowed guards 11% fewer assists with him playing; he plays tonight).",
    "result": null
   },
@@ -140228,8 +140228,8 @@
    "line": 19.5,
    "start": "2026-12-06T22:00:00Z",
    "p": 0.475,
-   "price": 0.5,
-   "edge": -0.043,
+   "price": 0.51,
+   "edge": -0.052,
    "news": "Injury report: Day-To-Day: Jaquez (ankle) is questionable for Wednesday's game against the Knicks. UTA's F Lauri Markkanen is out, an easier matchup.",
    "result": null
   },
@@ -140363,8 +140363,8 @@
    "line": 19.5,
    "start": "2026-12-06T23:00:00Z",
    "p": 0.535,
-   "price": 0.48,
-   "edge": 0.038,
+   "price": 0.47,
+   "edge": 0.048,
    "news": "CLE has allowed starting guards 4% more pra than average (likely on him: James Harden, Donovan Mitchell); minutes trending down (we project 29, his last 5 avg 28 vs 30 over 15).",
    "result": null
   },
@@ -140543,8 +140543,8 @@
    "line": 24.5,
    "start": "2026-12-06T23:00:00Z",
    "p": 0.516,
-   "price": 0.52,
-   "edge": -0.021,
+   "price": 0.51,
+   "edge": -0.011,
    "news": "Injury report: Questionable:  (official NBA report) WSH has allowed starting forwards 15% more pra than average (likely on him: Anthony Davis, AJ Dybantsa); those defenders hold shooters 3.9% below their normal FG%, among the league's stingiest.",
    "result": null
   },
@@ -140723,8 +140723,8 @@
    "line": 9.5,
    "start": "2026-12-07T00:00:00Z",
    "p": 0.503,
-   "price": 0.49,
-   "edge": -0.004,
+   "price": 0.48,
+   "edge": 0.006,
    "news": "News: Rudy Gobert (foot) off injury report Sunday - FantasyPros",
    "result": null
   },
@@ -140993,8 +140993,8 @@
    "line": 19.5,
    "start": "2026-12-06T20:30:00Z",
    "p": 0.506,
-   "price": 0.48,
-   "edge": 0.009,
+   "price": 0.47,
+   "edge": 0.019,
    "news": "News: Sengun welcomes midseason rest, addresses three-point surge: \u201cShoot it with confidence\u201d - Eurohoops PHX has allowed starting centers 0% fewer points than average (likely on him: Khaman Maluach); Rasheer Fleming can switch onto him (PHX allowed centers 16% fewer points with him playing; he plays tonight); those defenders hold shooters 4.7% below their normal FG%, among the league's stingiest.",
    "result": null
   },
@@ -142268,8 +142268,8 @@
    "line": 13.5,
    "start": "2026-12-06T23:00:00Z",
    "p": 0.337,
-   "price": 0.44,
-   "edge": -0.12,
+   "price": 0.43,
+   "edge": -0.11,
    "news": "News: Knicks\u2019 Karl-Anthony Towns Get Major Injury Update After Sudden Achilles Concern - Yahoo Sports Andre Drummond is out: Karl-Anthony Towns hit the over in 2/7 games without him vs 6/14 with him; WSH has allowed starting centers 8% more rebounds than average (likely on him: Alex Sarr, Deandre Ayton); Khris Middleton can switch onto him (WSH allowed centers 15% fewer rebounds with him playing; he plays tonight); Anthony Davis can switch onto him (WSH allowed centers 8% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -142493,8 +142493,8 @@
    "line": 0.5,
    "start": "2026-12-07T00:00:00Z",
    "p": 0.388,
-   "price": 0.39,
-   "edge": -0.019,
+   "price": 0.38,
+   "edge": -0.008,
    "news": "News: Darius Garland (groin) off injury report Sunday - FantasyPros MIN has allowed starting guards 11% fewer steals than average (likely on him: Ayo Dosunmu, Terrence Shannon Jr.); Ayo Dosunmu can switch onto him (MIN allowed guards 13% fewer steals with him playing; he plays tonight); Joan Beringer can switch onto him (MIN allowed guards 12% fewer steals with him playing; he plays tonight).",
    "result": null
   },
@@ -142523,8 +142523,8 @@
    "line": 1.5,
    "start": "2026-12-07T00:00:00Z",
    "p": 0.525,
-   "price": 0.66,
-   "edge": -0.151,
+   "price": 0.64,
+   "edge": -0.131,
    "news": "LaMelo Ball is out: Ayo Dosunmu hit the under in 1/5 games without him vs 9/14 with him; Jaylen Clark is out: Ayo Dosunmu hit the under in 8/18 games without him vs 7/12 with him; Donte DiVincenzo is out: Ayo Dosunmu hit the under in 11/22 games without him vs 5/9 with him; Anthony Edwards is out: Ayo Dosunmu hit the under in 12/22 games without him vs 1/3 with him.",
    "result": null
   },
@@ -142673,8 +142673,8 @@
    "line": 1.5,
    "start": "2026-12-06T23:00:00Z",
    "p": 0.638,
-   "price": 0.67,
-   "edge": -0.047,
+   "price": 0.65,
+   "edge": -0.028,
    "news": "CLE has allowed starting guards 19% fewer steals than average (likely on him: James Harden, Donovan Mitchell); Craig Porter Jr. can switch onto him (CLE allowed guards 24% fewer steals with him playing; he plays tonight); Tyrese Proctor can switch onto him (CLE allowed guards 13% fewer steals with him playing; he plays tonight).",
    "result": null
   },
@@ -142703,8 +142703,8 @@
    "line": 1.5,
    "start": "2026-12-06T23:00:00Z",
    "p": 0.6,
-   "price": 0.6,
-   "edge": -0.017,
+   "price": 0.62,
+   "edge": -0.036,
    "news": "CLE has allowed starting guards 19% fewer steals than average (likely on him: James Harden, Donovan Mitchell); Craig Porter Jr. can switch onto him (CLE allowed guards 24% fewer steals with him playing; he plays tonight); Tyrese Proctor can switch onto him (CLE allowed guards 13% fewer steals with him playing; he plays tonight).",
    "result": null
   },
@@ -142870,7 +142870,7 @@
    "p": 0.511,
    "price": 0.51,
    "edge": -0.016,
-   "news": "News: Bills QB Josh Allen admits he's struggling, but don't call it a funk - NFL.com",
+   "news": "News: Josh Allen has struggled, but Patriots still face tough task against Bills - The Portland Press Herald",
    "result": null
   },
   {
@@ -142885,7 +142885,7 @@
    "p": 0.439,
    "price": 0.5,
    "edge": -0.079,
-   "news": "News: Bills QB Josh Allen admits he's struggling, but don't call it a funk - NFL.com",
+   "news": "News: Josh Allen has struggled, but Patriots still face tough task against Bills - The Portland Press Herald",
    "result": null
   },
   {
@@ -143033,8 +143033,8 @@
    "line": 33.5,
    "start": "2026-12-06T18:00:00Z",
    "p": 0.52,
-   "price": 0.56,
-   "edge": -0.057,
+   "price": 0.57,
+   "edge": -0.067,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -143260,7 +143260,7 @@
    "p": 0.524,
    "price": 0.54,
    "edge": -0.033,
-   "news": "News: Bills QB Josh Allen admits he's struggling, but don't call it a funk - NFL.com",
+   "news": "News: Josh Allen has struggled, but Patriots still face tough task against Bills - The Portland Press Herald",
    "result": null
   },
   {
@@ -143275,7 +143275,7 @@
    "p": 0.426,
    "price": 0.48,
    "edge": -0.071,
-   "news": "News: Bills QB Josh Allen admits he's struggling, but don't call it a funk - NFL.com",
+   "news": "News: Josh Allen has struggled, but Patriots still face tough task against Bills - The Portland Press Herald",
    "result": null
   },
   {
@@ -143770,7 +143770,7 @@
    "p": 0.391,
    "price": 0.47,
    "edge": -0.096,
-   "news": "News: Bills QB Josh Allen admits he's struggling, but don't call it a funk - NFL.com",
+   "news": "News: Josh Allen has struggled, but Patriots still face tough task against Bills - The Portland Press Herald",
    "result": null
   },
   {
@@ -143785,7 +143785,7 @@
    "p": 0.559,
    "price": 0.54,
    "edge": 0.002,
-   "news": "News: Bills QB Josh Allen admits he's struggling, but don't call it a funk - NFL.com",
+   "news": "News: Josh Allen has struggled, but Patriots still face tough task against Bills - The Portland Press Herald",
    "result": null
   },
   {
@@ -144430,7 +144430,7 @@
    "p": 0.409,
    "price": 0.45,
    "edge": -0.058,
-   "news": "News: Bills QB Josh Allen admits he's struggling, but don't call it a funk - NFL.com",
+   "news": "News: Josh Allen has struggled, but Patriots still face tough task against Bills - The Portland Press Herald",
    "result": null
   },
   {
@@ -144445,7 +144445,7 @@
    "p": 0.541,
    "price": 0.56,
    "edge": -0.036,
-   "news": "News: Bills QB Josh Allen admits he's struggling, but don't call it a funk - NFL.com",
+   "news": "News: Josh Allen has struggled, but Patriots still face tough task against Bills - The Portland Press Herald",
    "result": null
   },
   {
@@ -145567,10 +145567,10 @@
    "side": "over",
    "line": 3.5,
    "start": "2026-12-06T21:25:00Z",
-   "p": 0.372,
+   "p": 0.422,
    "price": 0.45,
-   "edge": -0.095,
-   "news": "News: Rhamondre Stevenson admits the truth about the rest of the Patriots' season - Musket Fire",
+   "edge": -0.045,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -145585,7 +145585,7 @@
    "p": 0.578,
    "price": 0.56,
    "edge": 0.001,
-   "news": "News: Rhamondre Stevenson admits the truth about the rest of the Patriots' season - Musket Fire",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -147667,10 +147667,10 @@
    "side": "over",
    "line": 3.5,
    "start": "2026-12-06T18:00:00Z",
-   "p": 0.338,
+   "p": 0.388,
    "price": 0.46,
-   "edge": -0.139,
-   "news": "News: Josh Cameron is a Sneaky Week 13 Fantasy Option in Wake of Parker Washington Injury - Sports Illustrated Parker Washington (WR) is out, so Josh Cameron's role likely grows.",
+   "edge": -0.089,
+   "news": "Parker Washington (WR) is out, so Josh Cameron's role likely grows.",
    "result": null
   },
   {
@@ -147685,7 +147685,7 @@
    "p": 0.582,
    "price": 0.55,
    "edge": 0.015,
-   "news": "News: Josh Cameron is a Sneaky Week 13 Fantasy Option in Wake of Parker Washington Injury - Sports Illustrated Parker Washington (WR) is out, so Josh Cameron's role likely grows.",
+   "news": "Parker Washington (WR) is out, so Josh Cameron's role likely grows.",
    "result": null
   },
   {
@@ -147818,8 +147818,8 @@
    "line": 1.5,
    "start": "2026-12-06T18:00:00Z",
    "p": 0.406,
-   "price": 0.52,
-   "edge": -0.131,
+   "price": 0.51,
+   "edge": -0.121,
    "news": "Injury report: Questionable: questionable Kimani Vidal (RB) is out, so Keaton Mitchell's role likely grows.",
    "result": null
   },
@@ -148148,8 +148148,8 @@
    "line": 2.5,
    "start": "2026-12-06T21:05:00Z",
    "p": 0.486,
-   "price": 0.47,
-   "edge": -0.001,
+   "price": 0.46,
+   "edge": 0.009,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -148163,8 +148163,8 @@
    "line": 2.5,
    "start": "2026-12-06T21:05:00Z",
    "p": 0.514,
-   "price": 0.54,
-   "edge": -0.043,
+   "price": 0.55,
+   "edge": -0.053,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -148178,8 +148178,8 @@
    "line": 1.5,
    "start": "2026-12-06T21:05:00Z",
    "p": 0.614,
-   "price": 0.63,
-   "edge": -0.032,
+   "price": 0.62,
+   "edge": -0.022,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -148193,8 +148193,8 @@
    "line": 1.5,
    "start": "2026-12-06T21:05:00Z",
    "p": 0.386,
-   "price": 0.38,
-   "edge": -0.01,
+   "price": 0.39,
+   "edge": -0.021,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -148478,8 +148478,8 @@
    "line": 2.5,
    "start": "2026-12-06T21:05:00Z",
    "p": 0.456,
-   "price": 0.51,
-   "edge": -0.071,
+   "price": 0.5,
+   "edge": -0.061,
    "news": "News: Harrison Wallace III Limited again Thursday - Fantasy Footballers Podcast",
    "result": null
   },
@@ -148628,8 +148628,8 @@
    "line": 1.5,
    "start": "2026-12-06T21:05:00Z",
    "p": 0.316,
-   "price": 0.31,
-   "edge": -0.009,
+   "price": 0.3,
+   "edge": 0.001,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -148643,8 +148643,8 @@
    "line": 1.5,
    "start": "2026-12-06T21:05:00Z",
    "p": 0.684,
-   "price": 0.7,
-   "edge": -0.031,
+   "price": 0.71,
+   "edge": -0.04,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -148658,8 +148658,8 @@
    "line": 1.5,
    "start": "2026-12-06T21:05:00Z",
    "p": 0.365,
-   "price": 0.36,
-   "edge": -0.011,
+   "price": 0.35,
+   "edge": -0.001,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -148763,8 +148763,8 @@
    "line": 1.5,
    "start": "2026-12-06T21:05:00Z",
    "p": 0.714,
-   "price": 0.67,
-   "edge": 0.029,
+   "price": 0.66,
+   "edge": 0.038,
    "news": "News: Will Shipley (foot) off injury report for Week 13 - FantasyPros Tank Bigsby is out: Will Shipley hit the under in 2/2 games without him vs 14/17 with him.",
    "result": null
   },
@@ -149017,10 +149017,10 @@
    "side": "over",
    "line": 0.5,
    "start": "2026-12-06T18:00:00Z",
-   "p": 0.574,
+   "p": 0.624,
    "price": 0.55,
-   "edge": 0.007,
-   "news": "News: 49ers GM relieved Kyle Juszczyk avoided serious injury: \u2018That had ACL written all over it\u2019 - 49ers Webzone",
+   "edge": 0.057,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -149035,7 +149035,7 @@
    "p": 0.376,
    "price": 0.46,
    "edge": -0.101,
-   "news": "News: 49ers GM relieved Kyle Juszczyk avoided serious injury: \u2018That had ACL written all over it\u2019 - 49ers Webzone",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -149348,8 +149348,8 @@
    "line": 1.5,
    "start": "2026-12-06T18:00:00Z",
    "p": 0.369,
-   "price": 0.42,
-   "edge": -0.068,
+   "price": 0.41,
+   "edge": -0.058,
    "news": "Injury report: Questionable: Calf; Full Participation in Practice (official NFL report) Antonio Williams (WR) is out, so Dyami Brown's role likely grows.",
    "result": null
   },
@@ -149738,8 +149738,8 @@
    "line": 19.5,
    "start": "2026-12-06T18:00:00Z",
    "p": 0.457,
-   "price": 0.51,
-   "edge": -0.07,
+   "price": 0.5,
+   "edge": -0.06,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -151420,7 +151420,7 @@
    "p": 0.451,
    "price": 0.43,
    "edge": 0.004,
-   "news": "News: Bills QB Josh Allen admits he's struggling, but don't call it a funk - NFL.com",
+   "news": "News: Josh Allen has struggled, but Patriots still face tough task against Bills - The Portland Press Herald",
    "result": null
   },
   {
@@ -151435,7 +151435,7 @@
    "p": 0.499,
    "price": 0.58,
    "edge": -0.098,
-   "news": "News: Bills QB Josh Allen admits he's struggling, but don't call it a funk - NFL.com",
+   "news": "News: Josh Allen has struggled, but Patriots still face tough task against Bills - The Portland Press Herald",
    "result": null
   },
   {
@@ -151477,10 +151477,10 @@
    "side": "over",
    "line": 13.5,
    "start": "2026-12-06T21:25:00Z",
-   "p": 0.388,
-   "price": 0.48,
-   "edge": -0.109,
-   "news": "News: Rhamondre Stevenson admits the truth about the rest of the Patriots' season - Musket Fire",
+   "p": 0.438,
+   "price": 0.49,
+   "edge": -0.069,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -151493,9 +151493,9 @@
    "line": 13.5,
    "start": "2026-12-06T21:25:00Z",
    "p": 0.562,
-   "price": 0.53,
-   "edge": 0.015,
-   "news": "News: Rhamondre Stevenson admits the truth about the rest of the Patriots' season - Musket Fire",
+   "price": 0.52,
+   "edge": 0.025,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -151688,8 +151688,8 @@
    "line": 4.5,
    "start": "2026-12-06T18:00:00Z",
    "p": 0.343,
-   "price": 0.48,
-   "edge": -0.154,
+   "price": 0.47,
+   "edge": -0.144,
    "news": "News: New Shedeur Sanders Rumors Leak Ahead of 1st Start for Browns Since Deshaun Watson's Major Injury - Bleacher Report",
    "result": null
   },
@@ -151838,8 +151838,8 @@
    "line": 3.5,
    "start": "2026-12-07T01:20:00Z",
    "p": 0.435,
-   "price": 0.45,
-   "edge": -0.032,
+   "price": 0.46,
+   "edge": -0.042,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -152587,10 +152587,10 @@
    "side": "over",
    "line": 54.5,
    "start": "2026-12-06T21:25:00Z",
-   "p": 0.405,
+   "p": 0.455,
    "price": 0.48,
-   "edge": -0.092,
-   "news": "News: Rhamondre Stevenson admits the truth about the rest of the Patriots' season - Musket Fire",
+   "edge": -0.042,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -152605,7 +152605,7 @@
    "p": 0.545,
    "price": 0.53,
    "edge": -0.002,
-   "news": "News: Rhamondre Stevenson admits the truth about the rest of the Patriots' season - Musket Fire",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -153247,10 +153247,10 @@
    "side": "over",
    "line": 23.5,
    "start": "2026-12-08T01:15:00Z",
-   "p": 0.496,
+   "p": 0.446,
    "price": 0.47,
-   "edge": 0.009,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.041,
+   "news": "News: Peyton Manning gives Dak Prescott MVP shout despite Cowboys\u2019 struggles - Yahoo Sports",
    "result": null
   },
   {
@@ -153265,7 +153265,7 @@
    "p": 0.504,
    "price": 0.54,
    "edge": -0.053,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: Peyton Manning gives Dak Prescott MVP shout despite Cowboys\u2019 struggles - Yahoo Sports",
    "result": null
   },
   {
@@ -153307,10 +153307,10 @@
    "side": "over",
    "line": 0.5,
    "start": "2026-12-08T01:15:00Z",
-   "p": 0.528,
+   "p": 0.478,
    "price": 0.58,
-   "edge": -0.069,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.119,
+   "news": "News: Peyton Manning gives Dak Prescott MVP shout despite Cowboys\u2019 struggles - Yahoo Sports",
    "result": null
   },
   {
@@ -153325,7 +153325,7 @@
    "p": 0.472,
    "price": 0.43,
    "edge": 0.025,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: Peyton Manning gives Dak Prescott MVP shout despite Cowboys\u2019 struggles - Yahoo Sports",
    "result": null
   },
   {
@@ -153367,10 +153367,10 @@
    "side": "over",
    "line": 1.5,
    "start": "2026-12-08T01:15:00Z",
-   "p": 0.469,
+   "p": 0.419,
    "price": 0.5,
-   "edge": -0.049,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.099,
+   "news": "News: Peyton Manning gives Dak Prescott MVP shout despite Cowboys\u2019 struggles - Yahoo Sports",
    "result": null
   },
   {
@@ -153385,7 +153385,7 @@
    "p": 0.531,
    "price": 0.51,
    "edge": 0.004,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: Peyton Manning gives Dak Prescott MVP shout despite Cowboys\u2019 struggles - Yahoo Sports",
    "result": null
   },
   {
