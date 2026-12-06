@@ -538,7 +538,7 @@ Note: v2 files are H.264 10-bit HLG in archie-bot larp-media/ (same raw URL patt
 | hourly | r425-saturday-plans.mp4 | courtesy of kalshi #sushi #dinner #vegas #nightlife #latenight | POSTED 12/05 3:38pm PST trial https://www.instagram.com/reel/Dglekc0ov_Z/ |
 | hourly | r426-quiet-lot.mp4 | louder #ferrari #bmwm4 #carsofinstagram #nightlife #latenight | POSTED 12/05 4:38pm PST trial https://www.instagram.com/reel/DgllZ44xevk/ |
 | hourly | r427-half-time.mp4 | halftime #lakers #nba #nightdrive #nightlife #latenight | POSTED 12/05 5:38pm PST trial https://www.instagram.com/reel/DglsP3GC3Tj/ |
-| hourly | r428-headlights-again.mp4 | since breakfast #bmwm4 #rooftop #ferrari #nightlife #latenight | queued (steady clips) |
+| hourly | r428-headlights-again.mp4 | since breakfast #bmwm4 #rooftop #ferrari #nightlife #latenight | POSTED 12/05 6:38pm PST trial https://www.instagram.com/reel/DglzLYap07B/ |
 | hourly | r429-amg-weekend.mp4 | for the bills #amg #mercedes #nightdrive #nightlife #latenight | queued (steady clips) |
 | hourly | r430-mclaren-saturday.mp4 | on a heater #mclaren #hotel #carsofinstagram #nightlife #latenight | queued (steady clips) |
 | hourly | r431-dessert-too.mp4 | why not #dinner #sushi #finedining #nightlife #latenight | queued (steady clips) |
