@@ -7484,25 +7484,10 @@
    "secs": 0.0
   },
   "props_at": "2026-12-06 19:00 PT",
-  "props_today": 99,
-  "kalshi_props_today": 42,
+  "props_today": 0,
+  "kalshi_props_today": 0,
   "kalshi_priced_today": 0,
-  "books_on_kalshi_props": {
-   "AN Consensus": 42,
-   "AN Open": 42,
-   "BetMGM": 28,
-   "BetRivers": 31,
-   "Caesars": 33,
-   "DraftKings": 36,
-   "FanDuel": 34,
-   "Fanatics": 33,
-   "Parx": 31,
-   "Pinnacle": 26,
-   "Sleeper": 41,
-   "Underdog": 42,
-   "Unibet": 1,
-   "bet365": 42
-  },
+  "books_on_kalshi_props": {},
   "data_files": [
    "mlb.sqlite",
    "nba.sqlite",
@@ -156486,10 +156471,10 @@
    "side": "over",
    "line": 1.5,
    "start": "2026-12-08T01:15:00Z",
-   "p": 0.528,
+   "p": 0.578,
    "price": 0.61,
-   "edge": -0.099,
-   "news": "News: Zach Charbonnet off injury report for Week 13 - AOL.com",
+   "edge": -0.049,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -156504,7 +156489,7 @@
    "p": 0.422,
    "price": 0.4,
    "edge": 0.005,
-   "news": "News: Zach Charbonnet off injury report for Week 13 - AOL.com",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -156636,10 +156621,10 @@
    "side": "over",
    "line": 18.5,
    "start": "2026-12-08T01:15:00Z",
-   "p": 0.37,
+   "p": 0.42,
    "price": 0.53,
-   "edge": -0.177,
-   "news": "News: Zach Charbonnet off injury report for Week 13 - AOL.com",
+   "edge": -0.127,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -156654,7 +156639,7 @@
    "p": 0.58,
    "price": 0.48,
    "edge": 0.083,
-   "news": "News: Zach Charbonnet off injury report for Week 13 - AOL.com",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -156696,10 +156681,10 @@
    "side": "over",
    "line": 79.5,
    "start": "2026-12-08T01:15:00Z",
-   "p": 0.382,
+   "p": 0.432,
    "price": 0.49,
-   "edge": -0.125,
-   "news": "News: Zach Charbonnet off injury report for Week 13 - AOL.com",
+   "edge": -0.075,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -156714,7 +156699,7 @@
    "p": 0.568,
    "price": 0.52,
    "edge": 0.031,
-   "news": "News: Zach Charbonnet off injury report for Week 13 - AOL.com",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   }
  ]
