@@ -7485,11 +7485,11 @@
   },
   "props_at": "2026-12-06 17:00 PT",
   "props_today": 537,
-  "kalshi_props_today": 222,
+  "kalshi_props_today": 224,
   "kalshi_priced_today": 9,
   "books_on_kalshi_props": {
-   "AN Consensus": 91,
-   "AN Open": 89,
+   "AN Consensus": 93,
+   "AN Open": 91,
    "BetMGM": 75,
    "BetRivers": 61,
    "Caesars": 80,
@@ -7499,10 +7499,10 @@
    "Hard Rock Bet": 32,
    "Parx": 73,
    "Pinnacle": 73,
-   "Sleeper": 215,
-   "Underdog": 222,
+   "Sleeper": 217,
+   "Underdog": 224,
    "Unibet": 12,
-   "bet365": 91
+   "bet365": 93
   },
   "data_files": [
    "mlb.sqlite",
@@ -138878,8 +138878,8 @@
    "line": 1.5,
    "start": "2026-12-07T02:00:00Z",
    "p": 0.392,
-   "price": 0.42,
-   "edge": -0.045,
+   "price": 0.41,
+   "edge": -0.035,
    "news": "Injury report: Day-To-Day: Braun (illness) is listed as questionable for Wednesday's game versus Philadelphia. SAC's G Zach LaVine is out, an easier matchup; SAC has allowed starting guards 29% more threes than average (likely on him: Darius Acuff Jr., Malik Monk); Domantas Sabonis can switch onto him (SAC allowed guards 13% fewer threes with him playing; he plays tonight); Emanuel Sharp can switch onto him (SAC allowed guards 10% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -141068,8 +141068,8 @@
    "line": 19.5,
    "start": "2026-12-07T02:00:00Z",
    "p": 0.529,
-   "price": 0.49,
-   "edge": 0.022,
+   "price": 0.48,
+   "edge": 0.032,
    "news": "Spencer Jones is out: Aaron Gordon hit the over in 11/18 games without him vs 9/22 with him; SAC has allowed starting forwards 0% fewer pra than average (likely on him: Leaky Black, De'Andre Hunter); Leaky Black can switch onto him (SAC allowed forwards 8% fewer pra with him playing; he plays tonight).",
    "result": null
   },
@@ -149048,8 +149048,8 @@
    "line": 2.5,
    "start": "2026-12-07T01:20:00Z",
    "p": 0.517,
-   "price": 0.49,
-   "edge": 0.01,
+   "price": 0.48,
+   "edge": 0.02,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
