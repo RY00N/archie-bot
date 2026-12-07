@@ -1,39 +1,27 @@
 {
- "updated": "2026-12-04T12:08:43+00:00",
+ "updated": "2026-12-07T12:09:30+00:00",
  "window": [
-  "2026-12-04",
-  "2026-12-25"
+  "2026-12-07",
+  "2026-12-10"
  ],
  "symbols": {
   "ADBE": {
    "date": "2026-12-09",
    "hour": "amc",
    "eps_est": 6.4551,
-   "trading_days": 3
+   "trading_days": 2
   },
   "AVGO": {
    "date": "2026-12-09",
    "hour": "amc",
    "eps_est": 3.8908,
-   "trading_days": 3
+   "trading_days": 2
   },
   "COST": {
    "date": "2026-12-10",
    "hour": "amc",
    "eps_est": 5.0201,
-   "trading_days": 4
-  },
-  "MU": {
-   "date": "2026-12-17",
-   "hour": "amc",
-   "eps_est": 39.3915,
-   "trading_days": 9
-  },
-  "ORCL": {
-   "date": "2026-12-14",
-   "hour": "",
-   "eps_est": 1.9338,
-   "trading_days": 6
+   "trading_days": 3
   }
  }
 }
