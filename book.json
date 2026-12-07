@@ -7551,24 +7551,24 @@
   },
   "props_at": "2026-12-07 11:00 PT",
   "props_today": 682,
-  "kalshi_props_today": 308,
-  "kalshi_priced_today": 9,
+  "kalshi_props_today": 309,
+  "kalshi_priced_today": 10,
   "books_on_kalshi_props": {
-   "AN Consensus": 308,
-   "AN Open": 308,
+   "AN Consensus": 309,
+   "AN Open": 309,
    "BetMGM": 196,
    "BetRivers": 220,
    "Caesars": 244,
-   "DraftKings": 252,
+   "DraftKings": 253,
    "FanDuel": 246,
-   "Fanatics": 253,
+   "Fanatics": 254,
    "Hard Rock Bet": 22,
    "Parx": 231,
    "Pinnacle": 186,
-   "Sleeper": 305,
-   "Underdog": 308,
+   "Sleeper": 306,
+   "Underdog": 309,
    "Unibet": 45,
-   "bet365": 307
+   "bet365": 308
   },
   "data_files": [
    "mlb.sqlite",
@@ -7576,7 +7576,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 8
+  "kalshi_legs_today": 9
  },
  "shadow": [
   {
@@ -136986,6 +136986,36 @@
   },
   {
    "date": "2026-12-07",
+   "ticker": "KXNBA3PT-26DEC07BKNCHI-BKNDSHARPE20-1",
+   "league": "nba",
+   "player": "Day'Ron Sharpe",
+   "stat": "threes",
+   "side": "over",
+   "line": 0.5,
+   "start": "2026-12-08T01:00:00Z",
+   "p": 0.339,
+   "price": 0.37,
+   "edge": -0.047,
+   "news": "Moritz Wagner is out: Day'Ron Sharpe hit the over in 2/6 games without him vs 4/15 with him; CHI has allowed starting centers 15% more threes than average (likely on him: Nic Claxton); Caleb Wilson can switch onto him (CHI allowed centers 32% fewer threes with him playing; he is out tonight); Jalen Smith can switch onto him (CHI allowed centers 23% fewer threes with him playing; he plays tonight).",
+   "result": null
+  },
+  {
+   "date": "2026-12-07",
+   "ticker": "KXNBA3PT-26DEC07BKNCHI-BKNDSHARPE20-1",
+   "league": "nba",
+   "player": "Day'Ron Sharpe",
+   "stat": "threes",
+   "side": "under",
+   "line": 0.5,
+   "start": "2026-12-08T01:00:00Z",
+   "p": 0.661,
+   "price": 0.79,
+   "edge": -0.141,
+   "news": "Moritz Wagner is out: Day'Ron Sharpe hit the under in 4/6 games without him vs 11/15 with him; CHI has allowed starting centers 15% more threes than average (likely on him: Nic Claxton); Caleb Wilson can switch onto him (CHI allowed centers 32% fewer threes with him playing; he is out tonight); Jalen Smith can switch onto him (CHI allowed centers 23% fewer threes with him playing; he plays tonight).",
+   "result": null
+  },
+  {
+   "date": "2026-12-07",
    "ticker": "KXNBA3PT-26DEC07BKNCHI-BKNDWOLF2-2",
    "league": "nba",
    "player": "Danny Wolf",
@@ -137144,8 +137174,8 @@
    "line": 1.5,
    "start": "2026-12-08T01:00:00Z",
    "p": 0.447,
-   "price": 0.41,
-   "edge": 0.02,
+   "price": 0.42,
+   "edge": 0.01,
    "news": "CHI's F Caleb Wilson is out, an easier matchup; CHI has allowed bench forwards 4% fewer threes than average (likely on him: Patrick Williams, Isaac Okoro); Nic Claxton can switch onto him (CHI allowed forwards 24% fewer threes with him playing; he plays tonight); Zach Collins can switch onto him (CHI allowed forwards 23% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -137159,8 +137189,8 @@
    "line": 1.5,
    "start": "2026-12-08T01:00:00Z",
    "p": 0.543,
-   "price": 0.6,
-   "edge": -0.074,
+   "price": 0.59,
+   "edge": -0.064,
    "news": "CHI's F Caleb Wilson is out, an easier matchup; CHI has allowed bench forwards 4% fewer threes than average (likely on him: Patrick Williams, Isaac Okoro); Nic Claxton can switch onto him (CHI allowed forwards 24% fewer threes with him playing; he plays tonight); Zach Collins can switch onto him (CHI allowed forwards 23% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -137204,8 +137234,8 @@
    "line": 3.5,
    "start": "2026-12-08T01:00:00Z",
    "p": 0.424,
-   "price": 0.41,
-   "edge": -0.003,
+   "price": 0.4,
+   "edge": 0.007,
    "news": "Norman Powell (G) is out, so Buddy Hield's role likely grows; BKN's G Nolan Traore is out, an easier matchup; BKN has allowed starting guards 8% more threes than average (likely on him: Mikel Brown Jr., Keon Ellis); Chaney Johnson can switch onto him (BKN allowed guards 19% fewer threes with him playing; he is out tonight); Josh Minott can switch onto him (BKN allowed guards 17% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -137219,8 +137249,8 @@
    "line": 3.5,
    "start": "2026-12-08T01:00:00Z",
    "p": 0.536,
-   "price": 0.6,
-   "edge": -0.081,
+   "price": 0.61,
+   "edge": -0.091,
    "news": "Norman Powell (G) is out, so Buddy Hield's role likely grows; BKN's G Nolan Traore is out, an easier matchup; BKN has allowed starting guards 8% more threes than average (likely on him: Mikel Brown Jr., Keon Ellis); Chaney Johnson can switch onto him (BKN allowed guards 19% fewer threes with him playing; he is out tonight); Josh Minott can switch onto him (BKN allowed guards 17% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -137503,10 +137533,10 @@
    "side": "over",
    "line": 2.5,
    "start": "2026-12-08T00:30:00Z",
-   "p": 0.568,
+   "p": 0.518,
    "price": 0.52,
-   "edge": 0.031,
-   "news": "CHA's G Dennis Schroder is out, an easier matchup; CHA has allowed starting guards 7% more threes than average (likely on him: Grayson Allen, Sion James); Dennis Schroder can switch onto him (CHA allowed guards 17% fewer threes with him playing; he is out tonight); Grayson Allen can switch onto him (CHA allowed guards 11% fewer threes with him playing; he plays tonight).",
+   "edge": -0.019,
+   "news": "News: Immanuel Quickley injury update ahead of Hornets - TalkBasket.net CHA's G Dennis Schroder is out, an easier matchup; CHA has allowed starting guards 7% more threes than average (likely on him: Grayson Allen, Sion James); Dennis Schroder can switch onto him (CHA allowed guards 17% fewer threes with him playing; he is out tonight); Grayson Allen can switch onto him (CHA allowed guards 11% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -137521,7 +137551,7 @@
    "p": 0.422,
    "price": 0.49,
    "edge": -0.085,
-   "news": "CHA's G Dennis Schroder is out, an easier matchup; CHA has allowed starting guards 7% more threes than average (likely on him: Grayson Allen, Sion James); Dennis Schroder can switch onto him (CHA allowed guards 17% fewer threes with him playing; he is out tonight); Grayson Allen can switch onto him (CHA allowed guards 11% fewer threes with him playing; he plays tonight).",
+   "news": "News: Immanuel Quickley injury update ahead of Hornets - TalkBasket.net CHA's G Dennis Schroder is out, an easier matchup; CHA has allowed starting guards 7% more threes than average (likely on him: Grayson Allen, Sion James); Dennis Schroder can switch onto him (CHA allowed guards 17% fewer threes with him playing; he is out tonight); Grayson Allen can switch onto him (CHA allowed guards 11% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -137984,8 +138014,8 @@
    "line": 1.5,
    "start": "2026-12-08T00:00:00Z",
    "p": 0.712,
-   "price": 0.59,
-   "edge": 0.105,
+   "price": 0.58,
+   "edge": 0.115,
    "news": "Johnny Furphy is out: Andrew Nembhard hit the over in 22/34 games without him vs 3/6 with him; Tyrese Haliburton is out: Andrew Nembhard hit the over in 24/37 games without him vs 1/3 with him; Ben Sheppard is out: Andrew Nembhard hit the over in 15/23 games without him vs 10/17 with him; MIA has allowed starting guards 11% more threes than average (likely on him: Davion Mitchell, Pelle Larsson); Ryan Conwell can switch onto him (MIA allowed guards 14% fewer threes with him playing; he plays tonight); Klay Thompson can switch onto him (MIA allowed guards 9% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -137999,8 +138029,8 @@
    "line": 1.5,
    "start": "2026-12-08T00:00:00Z",
    "p": 0.288,
-   "price": 0.42,
-   "edge": -0.149,
+   "price": 0.43,
+   "edge": -0.159,
    "news": "Johnny Furphy is out: Andrew Nembhard hit the under in 12/34 games without him vs 3/6 with him; Tyrese Haliburton is out: Andrew Nembhard hit the under in 13/37 games without him vs 2/3 with him; Ben Sheppard is out: Andrew Nembhard hit the under in 8/23 games without him vs 7/17 with him; MIA has allowed starting guards 11% more threes than average (likely on him: Davion Mitchell, Pelle Larsson); Ryan Conwell can switch onto him (MIA allowed guards 14% fewer threes with him playing; he plays tonight); Klay Thompson can switch onto him (MIA allowed guards 9% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -138674,8 +138704,8 @@
    "line": 1.5,
    "start": "2026-12-08T01:00:00Z",
    "p": 0.406,
-   "price": 0.33,
-   "edge": 0.061,
+   "price": 0.32,
+   "edge": 0.071,
    "news": "Kristaps Porzingis is out: Charles Bassey hit the over in 5/12 games without him vs 1/3 with him; NOP has allowed starting centers 30% more blocks than average.",
    "result": null
   },
@@ -139634,8 +139664,8 @@
    "line": 9.5,
    "start": "2026-12-08T01:00:00Z",
    "p": 0.479,
-   "price": 0.51,
-   "edge": -0.048,
+   "price": 0.5,
+   "edge": -0.039,
    "news": "GSW has allowed bench centers 6% more points than average (likely on him: Al Horford, Charles Bassey); Yaxel Lendeborg can switch onto him (GSW allowed centers 10% fewer points with him playing; he plays tonight); those defenders hold shooters 4.6% below their normal FG%, among the league's stingiest.",
    "result": null
   },
@@ -140113,10 +140143,10 @@
    "side": "over",
    "line": 3.5,
    "start": "2026-12-08T00:30:00Z",
-   "p": 0.474,
+   "p": 0.424,
    "price": 0.47,
-   "edge": -0.013,
-   "news": "CHA's G Dennis Schroder is out, an easier matchup; CHA has allowed starting guards 6% more rebounds than average (likely on him: Grayson Allen, Sion James); Tidjane Salaun can switch onto him (CHA allowed guards 14% fewer rebounds with him playing; he plays tonight); Grayson Allen can switch onto him (CHA allowed guards 14% fewer rebounds with him playing; he plays tonight).",
+   "edge": -0.063,
+   "news": "News: Immanuel Quickley injury update ahead of Hornets - TalkBasket.net CHA's G Dennis Schroder is out, an easier matchup; CHA has allowed starting guards 6% more rebounds than average (likely on him: Grayson Allen, Sion James); Tidjane Salaun can switch onto him (CHA allowed guards 14% fewer rebounds with him playing; he plays tonight); Grayson Allen can switch onto him (CHA allowed guards 14% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -140131,7 +140161,7 @@
    "p": 0.516,
    "price": 0.54,
    "edge": -0.041,
-   "news": "CHA's G Dennis Schroder is out, an easier matchup; CHA has allowed starting guards 6% more rebounds than average (likely on him: Grayson Allen, Sion James); Tidjane Salaun can switch onto him (CHA allowed guards 14% fewer rebounds with him playing; he plays tonight); Grayson Allen can switch onto him (CHA allowed guards 14% fewer rebounds with him playing; he plays tonight).",
+   "news": "News: Immanuel Quickley injury update ahead of Hornets - TalkBasket.net CHA's G Dennis Schroder is out, an easier matchup; CHA has allowed starting guards 6% more rebounds than average (likely on him: Grayson Allen, Sion James); Tidjane Salaun can switch onto him (CHA allowed guards 14% fewer rebounds with him playing; he plays tonight); Grayson Allen can switch onto him (CHA allowed guards 14% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -140174,8 +140204,8 @@
    "line": 3.5,
    "start": "2026-12-08T00:30:00Z",
    "p": 0.534,
-   "price": 0.53,
-   "edge": -0.013,
+   "price": 0.51,
+   "edge": 0.007,
    "news": "CHA's G Dennis Schroder is out, an easier matchup; CHA has allowed starting guards 6% more rebounds than average (likely on him: Grayson Allen, Sion James); Tidjane Salaun can switch onto him (CHA allowed guards 14% fewer rebounds with him playing; he plays tonight); Grayson Allen can switch onto him (CHA allowed guards 14% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -140189,8 +140219,8 @@
    "line": 3.5,
    "start": "2026-12-08T00:30:00Z",
    "p": 0.456,
-   "price": 0.48,
-   "edge": -0.041,
+   "price": 0.5,
+   "edge": -0.061,
    "news": "CHA's G Dennis Schroder is out, an easier matchup; CHA has allowed starting guards 6% more rebounds than average (likely on him: Grayson Allen, Sion James); Tidjane Salaun can switch onto him (CHA allowed guards 14% fewer rebounds with him playing; he plays tonight); Grayson Allen can switch onto him (CHA allowed guards 14% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -140504,8 +140534,8 @@
    "line": 1.5,
    "start": "2026-12-08T01:00:00Z",
    "p": 0.437,
-   "price": 0.35,
-   "edge": 0.071,
+   "price": 0.36,
+   "edge": 0.061,
    "news": "Moritz Wagner is out: Day'Ron Sharpe hit the over in 4/6 games without him vs 2/15 with him; CHI has allowed starting centers 14% fewer steals than average (likely on him: Nic Claxton); Zach Collins can switch onto him (CHI allowed centers 25% fewer steals with him playing; he plays tonight); Noa Essengue can switch onto him (CHI allowed centers 21% fewer steals with him playing; he plays tonight).",
    "result": null
   },
@@ -140519,8 +140549,8 @@
    "line": 1.5,
    "start": "2026-12-08T01:00:00Z",
    "p": 0.563,
-   "price": 0.66,
-   "edge": -0.113,
+   "price": 0.65,
+   "edge": -0.103,
    "news": "Moritz Wagner is out: Day'Ron Sharpe hit the under in 2/6 games without him vs 13/15 with him; CHI has allowed starting centers 14% fewer steals than average (likely on him: Nic Claxton); Zach Collins can switch onto him (CHI allowed centers 25% fewer steals with him playing; he plays tonight); Noa Essengue can switch onto him (CHI allowed centers 21% fewer steals with him playing; he plays tonight).",
    "result": null
   },
@@ -140639,8 +140669,8 @@
    "line": 1.5,
    "start": "2026-12-08T01:00:00Z",
    "p": 0.658,
-   "price": 0.7,
-   "edge": -0.057,
+   "price": 0.69,
+   "edge": -0.047,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
