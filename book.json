@@ -7484,7 +7484,7 @@
    "secs": 0.0
   },
   "props_at": "2026-12-06 17:00 PT",
-  "props_today": 307,
+  "props_today": 309,
   "kalshi_props_today": 94,
   "kalshi_priced_today": 10,
   "books_on_kalshi_props": {
@@ -155528,8 +155528,8 @@
    "line": 24.5,
    "start": "2026-12-07T01:20:00Z",
    "p": 0.53,
-   "price": 0.51,
-   "edge": 0.003,
+   "price": 0.52,
+   "edge": -0.007,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
