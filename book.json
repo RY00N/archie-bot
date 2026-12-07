@@ -7483,26 +7483,26 @@
    "at": "2026-10-28T03:37:43+00:00",
    "secs": 0.0
   },
-  "props_at": "2026-12-06 16:00 PT",
-  "props_today": 535,
+  "props_at": "2026-12-06 17:00 PT",
+  "props_today": 534,
   "kalshi_props_today": 221,
-  "kalshi_priced_today": 13,
+  "kalshi_priced_today": 9,
   "books_on_kalshi_props": {
-   "AN Consensus": 220,
-   "AN Open": 219,
-   "BetMGM": 163,
-   "BetRivers": 165,
-   "Caesars": 188,
-   "DraftKings": 204,
-   "FanDuel": 199,
-   "Fanatics": 175,
+   "AN Consensus": 89,
+   "AN Open": 88,
+   "BetMGM": 75,
+   "BetRivers": 61,
+   "Caesars": 80,
+   "DraftKings": 86,
+   "FanDuel": 84,
+   "Fanatics": 73,
    "Hard Rock Bet": 32,
-   "Parx": 177,
-   "Pinnacle": 148,
+   "Parx": 73,
+   "Pinnacle": 73,
    "Sleeper": 214,
    "Underdog": 221,
-   "Unibet": 32,
-   "bet365": 221
+   "Unibet": 12,
+   "bet365": 90
   },
   "data_files": [
    "mlb.sqlite",
@@ -7510,7 +7510,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 8
+  "kalshi_legs_today": 2
  },
  "shadow": [
   {
@@ -138877,9 +138877,9 @@
    "side": "over",
    "line": 1.5,
    "start": "2026-12-07T02:00:00Z",
-   "p": 0.391,
+   "p": 0.392,
    "price": 0.42,
-   "edge": -0.046,
+   "edge": -0.045,
    "news": "Injury report: Day-To-Day: Braun (illness) is listed as questionable for Wednesday's game versus Philadelphia. SAC's G Zach LaVine is out, an easier matchup; SAC has allowed starting guards 29% more threes than average (likely on him: Darius Acuff Jr., Malik Monk); Domantas Sabonis can switch onto him (SAC allowed guards 13% fewer threes with him playing; he plays tonight); Emanuel Sharp can switch onto him (SAC allowed guards 10% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -138892,9 +138892,9 @@
    "side": "under",
    "line": 1.5,
    "start": "2026-12-07T02:00:00Z",
-   "p": 0.519,
-   "price": 0.59,
-   "edge": -0.088,
+   "p": 0.518,
+   "price": 0.6,
+   "edge": -0.099,
    "news": "Injury report: Day-To-Day: Braun (illness) is listed as questionable for Wednesday's game versus Philadelphia. SAC's G Zach LaVine is out, an easier matchup; SAC has allowed starting guards 29% more threes than average (likely on him: Darius Acuff Jr., Malik Monk); Domantas Sabonis can switch onto him (SAC allowed guards 13% fewer threes with him playing; he plays tonight); Emanuel Sharp can switch onto him (SAC allowed guards 10% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -141068,8 +141068,8 @@
    "line": 19.5,
    "start": "2026-12-07T02:00:00Z",
    "p": 0.529,
-   "price": 0.49,
-   "edge": 0.022,
+   "price": 0.48,
+   "edge": 0.032,
    "news": "Spencer Jones is out: Aaron Gordon hit the over in 11/18 games without him vs 9/22 with him; SAC has allowed starting forwards 0% fewer pra than average (likely on him: Leaky Black, De'Andre Hunter); Leaky Black can switch onto him (SAC allowed forwards 8% fewer pra with him playing; he plays tonight).",
    "result": null
   },
@@ -148777,9 +148777,9 @@
    "side": "over",
    "line": 2.5,
    "start": "2026-12-07T01:20:00Z",
-   "p": 0.564,
+   "p": 0.563,
    "price": 0.5,
-   "edge": 0.046,
+   "edge": 0.045,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -148792,9 +148792,9 @@
    "side": "under",
    "line": 2.5,
    "start": "2026-12-07T01:20:00Z",
-   "p": 0.436,
+   "p": 0.437,
    "price": 0.51,
-   "edge": -0.091,
+   "edge": -0.09,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -148807,9 +148807,9 @@
    "side": "over",
    "line": 4.5,
    "start": "2026-12-07T01:20:00Z",
-   "p": 0.491,
+   "p": 0.489,
    "price": 0.48,
-   "edge": -0.006,
+   "edge": -0.008,
    "news": "Kayshon Boutte (WR) is out, so Nico Collins's role likely grows.",
    "result": null
   },
@@ -148822,9 +148822,9 @@
    "side": "under",
    "line": 4.5,
    "start": "2026-12-07T01:20:00Z",
-   "p": 0.479,
+   "p": 0.481,
    "price": 0.53,
-   "edge": -0.068,
+   "edge": -0.066,
    "news": "Kayshon Boutte (WR) is out, so Nico Collins's role likely grows.",
    "result": null
   },
@@ -148927,9 +148927,9 @@
    "side": "over",
    "line": 2.5,
    "start": "2026-12-07T01:20:00Z",
-   "p": 0.517,
+   "p": 0.516,
    "price": 0.49,
-   "edge": 0.01,
+   "edge": 0.009,
    "news": "Kayshon Boutte (WR) is out, so Xavier Hutchinson's role likely grows.",
    "result": null
   },
@@ -148942,9 +148942,9 @@
    "side": "under",
    "line": 2.5,
    "start": "2026-12-07T01:20:00Z",
-   "p": 0.453,
+   "p": 0.454,
    "price": 0.52,
-   "edge": -0.084,
+   "edge": -0.083,
    "news": "Kayshon Boutte (WR) is out, so Xavier Hutchinson's role likely grows.",
    "result": null
   },
@@ -148987,9 +148987,9 @@
    "side": "over",
    "line": 1.5,
    "start": "2026-12-07T01:20:00Z",
-   "p": 0.527,
+   "p": 0.528,
    "price": 0.48,
-   "edge": 0.03,
+   "edge": 0.031,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -149002,9 +149002,9 @@
    "side": "under",
    "line": 1.5,
    "start": "2026-12-07T01:20:00Z",
-   "p": 0.473,
+   "p": 0.472,
    "price": 0.53,
-   "edge": -0.074,
+   "edge": -0.075,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -149107,9 +149107,9 @@
    "side": "over",
    "line": 0.5,
    "start": "2026-12-07T01:20:00Z",
-   "p": 0.583,
+   "p": 0.581,
    "price": 0.53,
-   "edge": 0.036,
+   "edge": 0.034,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -149122,9 +149122,9 @@
    "side": "under",
    "line": 0.5,
    "start": "2026-12-07T01:20:00Z",
-   "p": 0.417,
+   "p": 0.419,
    "price": 0.48,
-   "edge": -0.08,
+   "edge": -0.078,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -152197,9 +152197,9 @@
    "side": "over",
    "line": 29.5,
    "start": "2026-12-07T01:20:00Z",
-   "p": 0.482,
+   "p": 0.484,
    "price": 0.49,
-   "edge": -0.025,
+   "edge": -0.023,
    "news": "Injury report: Questionable: Shoulder; Limited Participation in Practice (official NFL report)",
    "result": null
   },
@@ -152212,9 +152212,9 @@
    "side": "under",
    "line": 29.5,
    "start": "2026-12-07T01:20:00Z",
-   "p": 0.438,
+   "p": 0.436,
    "price": 0.52,
-   "edge": -0.099,
+   "edge": -0.101,
    "news": "Injury report: Questionable: Shoulder; Limited Participation in Practice (official NFL report)",
    "result": null
   },
@@ -154387,9 +154387,9 @@
    "side": "over",
    "line": 13.5,
    "start": "2026-12-07T01:20:00Z",
-   "p": 0.331,
+   "p": 0.332,
    "price": 0.47,
-   "edge": -0.156,
+   "edge": -0.155,
    "news": "News: David Montgomery (foot) off injury report for Week 13 - FantasyPros",
    "result": null
   },
@@ -154402,9 +154402,9 @@
    "side": "under",
    "line": 13.5,
    "start": "2026-12-07T01:20:00Z",
-   "p": 0.619,
+   "p": 0.618,
    "price": 0.54,
-   "edge": 0.062,
+   "edge": 0.061,
    "news": "News: David Montgomery (foot) off injury report for Week 13 - FantasyPros",
    "result": null
   },
@@ -154447,9 +154447,9 @@
    "side": "over",
    "line": 16.5,
    "start": "2026-12-07T01:20:00Z",
-   "p": 0.44,
+   "p": 0.441,
    "price": 0.51,
-   "edge": -0.087,
+   "edge": -0.086,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -154462,9 +154462,9 @@
    "side": "under",
    "line": 16.5,
    "start": "2026-12-07T01:20:00Z",
-   "p": 0.56,
+   "p": 0.559,
    "price": 0.5,
-   "edge": 0.043,
+   "edge": 0.042,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -155903,8 +155903,8 @@
    "line": 30.5,
    "start": "2026-12-08T01:15:00Z",
    "p": 0.41,
-   "price": 0.53,
-   "edge": -0.137,
+   "price": 0.54,
+   "edge": -0.147,
    "news": "News: What I\u2019m hearing about Sam Darnold\u2019s struggles, Mike Tomlin\u2019s future, Shedeur Sanders\u2019 big chance - The Athletic - The New York Times Drew Lock is out: Sam Darnold hit the under in 10/19 games without him vs 4/4 with him.",
    "result": null
   },
@@ -156457,10 +156457,10 @@
    "side": "over",
    "line": 1.5,
    "start": "2026-12-08T01:15:00Z",
-   "p": 0.578,
+   "p": 0.528,
    "price": 0.61,
-   "edge": -0.049,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.099,
+   "news": "News: Zach Charbonnet off injury report for Week 13 - AOL.com",
    "result": null
   },
   {
@@ -156475,7 +156475,7 @@
    "p": 0.422,
    "price": 0.4,
    "edge": 0.005,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: Zach Charbonnet off injury report for Week 13 - AOL.com",
    "result": null
   },
   {
@@ -156607,10 +156607,10 @@
    "side": "over",
    "line": 18.5,
    "start": "2026-12-08T01:15:00Z",
-   "p": 0.42,
+   "p": 0.37,
    "price": 0.53,
-   "edge": -0.127,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.177,
+   "news": "News: Zach Charbonnet off injury report for Week 13 - AOL.com",
    "result": null
   },
   {
@@ -156625,7 +156625,7 @@
    "p": 0.58,
    "price": 0.48,
    "edge": 0.083,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: Zach Charbonnet off injury report for Week 13 - AOL.com",
    "result": null
   },
   {
@@ -156667,10 +156667,10 @@
    "side": "over",
    "line": 79.5,
    "start": "2026-12-08T01:15:00Z",
-   "p": 0.432,
+   "p": 0.382,
    "price": 0.51,
-   "edge": -0.095,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.145,
+   "news": "News: Zach Charbonnet off injury report for Week 13 - AOL.com",
    "result": null
   },
   {
@@ -156685,7 +156685,7 @@
    "p": 0.568,
    "price": 0.5,
    "edge": 0.05,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: Zach Charbonnet off injury report for Week 13 - AOL.com",
    "result": null
   }
  ]
