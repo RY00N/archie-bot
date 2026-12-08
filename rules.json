@@ -276,7 +276,9 @@
       }
     },
     "close_extreme_mult": 1.1,
-    "close_extreme_pct": 0.15
+    "close_extreme_pct": 0.15,
+    "tiny_f5_mult": 0.5,
+    "tiny_f5_pct": 0.1
   },
   "dtsbook": {
     "enabled": true,

@@ -102,7 +102,7 @@ def signal(bot, c, today, now_m):
         # 10/18: read the 9:30-9:34 bars directly so a late 9:34 bar on IEX retries at 9:36 instead of missing the day
         c5 = f5[-1][5]
         _last["skip_why"] = None  # 10/23 Ryan: with skip_trade_mult set, skip days trade small instead of sitting out
-        _last["fade"] = False; _last["spy_agree"] = None
+        _last["fade"] = False; _last["spy_agree"] = None; _last["f5move"] = None
         small = c.get("skip_trade_mult")
         pd = [b for b in prev if b[0] == prev[-1][0]] if prev else []
         rng = (max(b[3] for b in pd) - min(b[4] for b in pd)) / pd[-1][5] * 100 if pd else 0
@@ -126,6 +126,7 @@ def signal(bot, c, today, now_m):
                 return "skip", f"first 5 min closed weak ({pos:.2f})", c5, 574
             _last["skip_why"] = _last["skip_why"] or f"first 5 min closed weak ({pos:.2f})"
         side = 1 if c5 > day[0][2] else -1
+        _last["f5move"] = abs(c5 / day[0][2] - 1) * 100  # 12/08 lab: tiny first-5 moves trade half size
         _last["spy_agree"] = None  # 10/20: size up when SPY's first 5 min point the same way, down when not
         if "spy_agree_mult" in c:
             try:
@@ -358,6 +359,9 @@ def step(bot, log):
     pl = _last.get("ploc"); x = c.get("close_extreme_pct", .15)
     if c.get("close_extreme_mult") and not _shares(c) and pl is not None and ((pl < x and side < 0) or (pl > 1 - x and side > 0)):
         mult *= c["close_extreme_mult"]; why += f" (yesterday closed at {pl:.0%} of its range, same way, size x{c['close_extreme_mult']})"  # 11/20 lab
+    fm = _last.get("f5move")
+    if c.get("tiny_f5_mult") and not _shares(c) and not _last.get("fade") and fm is not None and fm < c.get("tiny_f5_pct", .1):
+        mult *= c["tiny_f5_mult"]; why += f" (first 5 min moved only {fm:.2f}%, size x{c['tiny_f5_mult']})"  # 12/08 lab
     unit = 1 if _shares(c) else 100
     qty = int(c["size"] * mult // (ask * unit)) if ask > 0 else 0
     if _shares(c) and ask > 0:  # 10/23: shares mode puts the whole $1k book in each trade (backtest: +78% in 2024-25, dd 9%)
