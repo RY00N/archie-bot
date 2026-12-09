@@ -142,7 +142,8 @@ def tick(bot, log):
             up = f5[1] > f5[0]; sym = lg["up"] if up else lg["down"]
             if not sym:
                 st["skipped"][lg["sym"]] = "down open, no short in a cash account"; continue
-            usd = round(cash * lg["frac"], 2)  # dollar orders: Alpaca buys fractional shares, so a $150 leg can hold MSFT
+            fm = c.get("fomc_mult", 1) if (lg["sym"] == "QQQ" and today in c.get("fomc_days", [])) else 1  # 12/09 lab: Fed decision days half size
+            usd = round(cash * lg["frac"] * fm, 2)  # dollar orders: Alpaca buys fractional shares, so a $150 leg can hold MSFT
             if usd < 1:
                 st["skipped"][lg["sym"]] = f"book too small (${usd})"; continue
             od = bot.trade("POST", "/v2/orders", body={"symbol": sym, "notional": f"{usd:.2f}", "side": "buy", "type": "market",
