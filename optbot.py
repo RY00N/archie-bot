@@ -362,6 +362,8 @@ def step(bot, log):
     fm = _last.get("f5move")
     if c.get("tiny_f5_mult") and not _shares(c) and not _last.get("fade") and fm is not None and fm < c.get("tiny_f5_pct", .1):
         mult *= c["tiny_f5_mult"]; why += f" (first 5 min moved only {fm:.2f}%, size x{c['tiny_f5_mult']})"  # 12/08 lab
+    if c.get("fomc_mult") and not _shares(c) and today in c.get("fomc_days", []):
+        mult *= c["fomc_mult"]; why += f" (Fed decision day, size x{c['fomc_mult']})"  # 12/09 lab
     unit = 1 if _shares(c) else 100
     qty = int(c["size"] * mult // (ask * unit)) if ask > 0 else 0
     if _shares(c) and ask > 0:  # 10/23: shares mode puts the whole $1k book in each trade (backtest: +78% in 2024-25, dd 9%)

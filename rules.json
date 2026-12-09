@@ -223,7 +223,7 @@
     "lock_pct": 100000,
     "keep_pct": 2,
     "trail_pct": 10,
-    "max_hold_min": 60,
+    "max_hold_min": 105,
     "daily_goal": 100000,
     "daily_brake": 100000,
     "first_min": 574,
@@ -278,7 +278,18 @@
     "close_extreme_mult": 1.1,
     "close_extreme_pct": 0.15,
     "tiny_f5_mult": 0.5,
-    "tiny_f5_pct": 0.1
+    "tiny_f5_pct": 0.1,
+    "fomc_mult": 0.5,
+    "fomc_days": [
+      "2027-01-27",
+      "2027-03-17",
+      "2027-04-28",
+      "2027-06-09",
+      "2027-07-28",
+      "2027-09-15",
+      "2027-11-17",
+      "2028-01-26"
+    ]
   },
   "dtsbook": {
     "enabled": true,
