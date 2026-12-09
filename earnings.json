@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-08T12:07:40+00:00",
+ "updated": "2026-12-09T12:07:57+00:00",
  "window": [
-  "2026-12-08",
-  "2026-12-10"
+  "2026-12-09",
+  "2026-12-11"
  ],
  "symbols": {
   "ADBE": {
    "date": "2026-12-09",
    "hour": "amc",
    "eps_est": 6.4551,
-   "trading_days": 1
+   "trading_days": 0
   },
   "AVGO": {
    "date": "2026-12-09",
    "hour": "amc",
    "eps_est": 3.8908,
-   "trading_days": 1
+   "trading_days": 0
   },
   "COST": {
    "date": "2026-12-10",
    "hour": "amc",
    "eps_est": 5.0201,
-   "trading_days": 2
+   "trading_days": 1
   }
  }
 }
