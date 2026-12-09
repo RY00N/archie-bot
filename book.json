@@ -7748,13 +7748,10 @@
    "secs": 0.0
   },
   "props_at": "2026-12-08 19:00 PT",
-  "props_today": 105,
-  "kalshi_props_today": 73,
+  "props_today": 0,
+  "kalshi_props_today": 0,
   "kalshi_priced_today": 0,
-  "books_on_kalshi_props": {
-   "Sleeper": 73,
-   "Underdog": 73
-  },
+  "books_on_kalshi_props": {},
   "data_files": [
    "mlb.sqlite",
    "nba.sqlite",
