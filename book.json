@@ -7880,12 +7880,12 @@
    "secs": 0.0
   },
   "props_at": "2026-12-10 00:00 PT",
-  "props_today": 1428,
-  "kalshi_props_today": 680,
+  "props_today": 1429,
+  "kalshi_props_today": 686,
   "kalshi_priced_today": 22,
   "books_on_kalshi_props": {
-   "AN Consensus": 678,
-   "AN Open": 680,
+   "AN Consensus": 684,
+   "AN Open": 686,
    "BetMGM": 39,
    "BetRivers": 437,
    "Caesars": 666,
@@ -7895,10 +7895,10 @@
    "Hard Rock Bet": 26,
    "Parx": 451,
    "Pinnacle": 408,
-   "Sleeper": 674,
-   "Underdog": 680,
+   "Sleeper": 680,
+   "Underdog": 686,
    "Unibet": 22,
-   "bet365": 634
+   "bet365": 640
   },
   "data_files": [
    "mlb.sqlite",
@@ -120226,7 +120226,7 @@
    "p": 0.465,
    "price": 0.54,
    "edge": -0.092,
-   "news": "News: Jamal Murray (ankle) absent from injury report - NBC Sports GSW's G Stephen Curry is out, an easier matchup; GSW has allowed starting guards 6% fewer threes than average (likely on him: Brandin Podziemski, Will Richard); Malevy Leons can switch onto him (GSW allowed guards 14% fewer threes with him playing; he plays tonight).",
+   "news": "News: Nuggets\u2019 Jamal Murray Off Injury Report Ahead of Warriors Showdown - Yahoo Sports GSW's G Stephen Curry is out, an easier matchup; GSW has allowed starting guards 6% fewer threes than average (likely on him: Brandin Podziemski, Will Richard); Malevy Leons can switch onto him (GSW allowed guards 14% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -120241,7 +120241,7 @@
    "p": 0.475,
    "price": 0.47,
    "edge": -0.012,
-   "news": "News: Jamal Murray (ankle) absent from injury report - NBC Sports GSW's G Stephen Curry is out, an easier matchup; GSW has allowed starting guards 6% fewer threes than average (likely on him: Brandin Podziemski, Will Richard); Malevy Leons can switch onto him (GSW allowed guards 14% fewer threes with him playing; he plays tonight).",
+   "news": "News: Nuggets\u2019 Jamal Murray Off Injury Report Ahead of Warriors Showdown - Yahoo Sports GSW's G Stephen Curry is out, an easier matchup; GSW has allowed starting guards 6% fewer threes than average (likely on him: Brandin Podziemski, Will Richard); Malevy Leons can switch onto him (GSW allowed guards 14% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -120569,8 +120569,8 @@
    "line": 0.5,
    "start": "2026-12-11T00:00:00Z",
    "p": 0.415,
-   "price": 0.4,
-   "edge": -0.002,
+   "price": 0.39,
+   "edge": 0.008,
    "news": "DET has allowed starting centers 5% fewer threes than average; Jalen Duren can switch onto him (DET allowed centers 51% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -120974,8 +120974,8 @@
    "line": 1.5,
    "start": "2026-12-11T00:00:00Z",
    "p": 0.65,
-   "price": 0.52,
-   "edge": 0.113,
+   "price": 0.53,
+   "edge": 0.103,
    "news": "Johnny Furphy is out: Andrew Nembhard hit the over in 21/34 games without him vs 3/6 with him; Tyrese Haliburton is out: Andrew Nembhard hit the over in 23/37 games without him vs 1/3 with him; WSH has allowed starting guards 10% fewer threes than average (likely on him: Trae Young, Bilal Coulibaly); Tristan Vukcevic can switch onto him (WSH allowed guards 15% fewer threes with him playing; he is out tonight); Jamir Watkins can switch onto him (WSH allowed guards 14% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -120989,8 +120989,8 @@
    "line": 1.5,
    "start": "2026-12-11T00:00:00Z",
    "p": 0.35,
-   "price": 0.49,
-   "edge": -0.157,
+   "price": 0.5,
+   "edge": -0.168,
    "news": "Johnny Furphy is out: Andrew Nembhard hit the under in 13/34 games without him vs 3/6 with him; Tyrese Haliburton is out: Andrew Nembhard hit the under in 14/37 games without him vs 2/3 with him; WSH has allowed starting guards 10% fewer threes than average (likely on him: Trae Young, Bilal Coulibaly); Tristan Vukcevic can switch onto him (WSH allowed guards 15% fewer threes with him playing; he is out tonight); Jamir Watkins can switch onto him (WSH allowed guards 14% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -121034,8 +121034,8 @@
    "line": 1.5,
    "start": "2026-12-11T00:00:00Z",
    "p": 0.465,
-   "price": 0.46,
-   "edge": -0.012,
+   "price": 0.47,
+   "edge": -0.022,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -121049,8 +121049,8 @@
    "line": 1.5,
    "start": "2026-12-11T00:00:00Z",
    "p": 0.535,
-   "price": 0.55,
-   "edge": -0.032,
+   "price": 0.54,
+   "edge": -0.022,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -121769,8 +121769,8 @@
    "line": 2.5,
    "start": "2026-12-11T00:00:00Z",
    "p": 0.504,
-   "price": 0.58,
-   "edge": -0.093,
+   "price": 0.59,
+   "edge": -0.103,
    "news": "Dennis Schroder is out: Grayson Allen hit the under in 2/5 games without him vs 3/6 with him; NYK's G Jordan Clarkson is out, an easier matchup; NYK has allowed starting guards 1% fewer threes than average (likely on him: Jalen Brunson, Josh Hart); Jose Alvarado can switch onto him (NYK allowed guards 18% fewer threes with him playing; he plays tonight); Landry Shamet can switch onto him (NYK allowed guards 10% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -122024,8 +122024,8 @@
    "line": 2.5,
    "start": "2026-12-11T02:00:00Z",
    "p": 0.464,
-   "price": 0.48,
-   "edge": -0.033,
+   "price": 0.47,
+   "edge": -0.023,
    "news": "PHX has allowed starting guards 10% more threes than average (likely on him: Devin Booker, Collin Gillespie); Rasheer Fleming can switch onto him (PHX allowed guards 12% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -122054,8 +122054,8 @@
    "line": 1.5,
    "start": "2026-12-11T02:00:00Z",
    "p": 0.431,
-   "price": 0.63,
-   "edge": -0.215,
+   "price": 0.62,
+   "edge": -0.205,
    "news": "News: Shai Gilgeous-Alexander addresses Thunder\u2019s struggles after loss to Lakers - News 9 Jalen Williams is out: Shai Gilgeous-Alexander hit the over in 18/32 games without him vs 6/8 with him; Cason Wallace is out: Shai Gilgeous-Alexander hit the over in 22/37 games without him vs 2/3 with him; PHX has allowed starting guards 10% more threes than average (likely on him: Devin Booker, Collin Gillespie); Rasheer Fleming can switch onto him (PHX allowed guards 12% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -122084,8 +122084,8 @@
    "line": 2.5,
    "start": "2026-12-11T02:00:00Z",
    "p": 0.319,
-   "price": 0.37,
-   "edge": -0.067,
+   "price": 0.36,
+   "edge": -0.057,
    "news": "News: Shai Gilgeous-Alexander addresses Thunder\u2019s struggles after loss to Lakers - News 9 Jalen Williams is out: Shai Gilgeous-Alexander hit the over in 10/32 games without him vs 2/8 with him; Cason Wallace is out: Shai Gilgeous-Alexander hit the over in 11/37 games without him vs 1/3 with him; PHX has allowed starting guards 10% more threes than average (likely on him: Devin Booker, Collin Gillespie); Rasheer Fleming can switch onto him (PHX allowed guards 12% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -122309,8 +122309,8 @@
    "line": 2.5,
    "start": "2026-12-11T01:00:00Z",
    "p": 0.449,
-   "price": 0.47,
-   "edge": -0.038,
+   "price": 0.46,
+   "edge": -0.028,
    "news": "News: Mavericks\u2019 Kyrie Irving Off Injury Report After Injury Scare Against Spurs - Yahoo Sports POR's G Damian Lillard is out, an easier matchup; POR has allowed starting guards 2% more threes than average (likely on him: Sidy Cissoko, Ja Morant).",
    "result": null
   },
@@ -123376,7 +123376,7 @@
    "p": 0.511,
    "price": 0.53,
    "edge": -0.036,
-   "news": "News: Jamal Murray (ankle) absent from injury report - NBC Sports GSW's G Stephen Curry is out, an easier matchup; GSW has allowed starting guards 6% more assists than average (likely on him: Brandin Podziemski, Will Richard); Stephen Curry can switch onto him (GSW allowed guards 15% fewer assists with him playing; he is out tonight); De'Anthony Melton can switch onto him (GSW allowed guards 14% fewer assists with him playing; he plays tonight).",
+   "news": "News: Nuggets\u2019 Jamal Murray Off Injury Report Ahead of Warriors Showdown - Yahoo Sports GSW's G Stephen Curry is out, an easier matchup; GSW has allowed starting guards 6% more assists than average (likely on him: Brandin Podziemski, Will Richard); Stephen Curry can switch onto him (GSW allowed guards 15% fewer assists with him playing; he is out tonight); De'Anthony Melton can switch onto him (GSW allowed guards 14% fewer assists with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -123391,7 +123391,7 @@
    "p": 0.429,
    "price": 0.48,
    "edge": -0.068,
-   "news": "News: Jamal Murray (ankle) absent from injury report - NBC Sports GSW's G Stephen Curry is out, an easier matchup; GSW has allowed starting guards 6% more assists than average (likely on him: Brandin Podziemski, Will Richard); Stephen Curry can switch onto him (GSW allowed guards 15% fewer assists with him playing; he is out tonight); De'Anthony Melton can switch onto him (GSW allowed guards 14% fewer assists with him playing; he plays tonight).",
+   "news": "News: Nuggets\u2019 Jamal Murray Off Injury Report Ahead of Warriors Showdown - Yahoo Sports GSW's G Stephen Curry is out, an easier matchup; GSW has allowed starting guards 6% more assists than average (likely on him: Brandin Podziemski, Will Richard); Stephen Curry can switch onto him (GSW allowed guards 15% fewer assists with him playing; he is out tonight); De'Anthony Melton can switch onto him (GSW allowed guards 14% fewer assists with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -124514,8 +124514,8 @@
    "line": 34.5,
    "start": "2026-12-11T00:30:00Z",
    "p": 0.364,
-   "price": 0.5,
-   "edge": -0.154,
+   "price": 0.49,
+   "edge": -0.143,
    "news": "News: Bam Adebayo urges Heat to fix defense before hosting slumping Cavaliers - \u61c2\u7403\u5e1d CLE has allowed starting centers 0% more pra than average (likely on him: Evan Mobley, Jarrett Allen); those defenders hold shooters 3.9% below their normal FG%, among the league's stingiest.",
    "result": null
   },
@@ -124844,8 +124844,8 @@
    "line": 24.5,
    "start": "2026-12-11T00:00:00Z",
    "p": 0.536,
-   "price": 0.54,
-   "edge": -0.021,
+   "price": 0.55,
+   "edge": -0.031,
    "news": "Felix Okpara is out: Kyshawn George hit the over in 14/23 games without him vs 1/4 with him; Justin Champagnie is out: Kyshawn George hit the over in 13/23 games without him vs 11/17 with him; IND has allowed starting forwards 1% more pra than average (likely on him: Jalen Slawson, Pascal Siakam); Larry Nance Jr. can switch onto him (IND allowed forwards 18% fewer pra with him playing; he plays tonight); Kelly Oubre Jr. can switch onto him (IND allowed forwards 9% fewer pra with him playing; he plays tonight); those defenders hold shooters 2.1% below their normal FG%, among the league's stingiest.",
    "result": null
   },
@@ -126914,8 +126914,8 @@
    "line": 11.5,
    "start": "2026-12-11T00:00:00Z",
    "p": 0.55,
-   "price": 0.46,
-   "edge": 0.073,
+   "price": 0.47,
+   "edge": 0.063,
    "news": "Justin Champagnie is out: Anthony Davis hit the over in 8/17 games without him vs 1/3 with him; IND has allowed starting forwards 2% fewer rebounds than average (likely on him: Jalen Slawson, Pascal Siakam); Larry Nance Jr. can switch onto him (IND allowed forwards 8% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -127394,8 +127394,8 @@
    "line": 7.5,
    "start": "2026-12-11T00:00:00Z",
    "p": 0.474,
-   "price": 0.46,
-   "edge": -0.003,
+   "price": 0.45,
+   "edge": 0.007,
    "news": "NYK's C Andre Drummond is out, an easier matchup; NYK has allowed starting centers 11% fewer rebounds than average (likely on him: Karl-Anthony Towns, James Wiseman); Mohamed Diawara can switch onto him (NYK allowed centers 20% fewer rebounds with him playing; he plays tonight); OG Anunoby can switch onto him (NYK allowed centers 10% fewer rebounds with him playing; he is out tonight).",
    "result": null
   },
@@ -127409,8 +127409,8 @@
    "line": 7.5,
    "start": "2026-12-11T00:00:00Z",
    "p": 0.516,
-   "price": 0.55,
-   "edge": -0.051,
+   "price": 0.56,
+   "edge": -0.061,
    "news": "NYK's C Andre Drummond is out, an easier matchup; NYK has allowed starting centers 11% fewer rebounds than average (likely on him: Karl-Anthony Towns, James Wiseman); Mohamed Diawara can switch onto him (NYK allowed centers 20% fewer rebounds with him playing; he plays tonight); OG Anunoby can switch onto him (NYK allowed centers 10% fewer rebounds with him playing; he is out tonight).",
    "result": null
   },
@@ -128339,8 +128339,8 @@
    "line": 3.5,
    "start": "2026-12-11T03:00:00Z",
    "p": 0.495,
-   "price": 0.54,
-   "edge": -0.062,
+   "price": 0.52,
+   "edge": -0.042,
    "news": "LAL has allowed starting guards 10% fewer rebounds than average (likely on him: Austin Reaves, Quentin Grimes).",
    "result": null
   },
