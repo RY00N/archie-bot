@@ -7879,7 +7879,7 @@
    "at": "2026-10-28T03:37:43+00:00",
    "secs": 0.0
   },
-  "props_at": "2026-12-10 18:00 PT",
+  "props_at": "2026-12-10 19:00 PT",
   "props_today": 564,
   "kalshi_props_today": 329,
   "kalshi_priced_today": 10,
@@ -7894,7 +7894,7 @@
    "Fanatics": 270,
    "Parx": 272,
    "Pinnacle": 157,
-   "Sleeper": 284,
+   "Sleeper": 287,
    "Underdog": 329,
    "Unibet": 39,
    "bet365": 328
@@ -7905,7 +7905,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 13
+  "kalshi_legs_today": 8
  },
  "shadow": [
   {
@@ -123883,8 +123883,8 @@
    "line": 1.5,
    "start": "2026-12-11T03:00:00Z",
    "p": 0.57,
-   "price": 0.6,
-   "edge": -0.047,
+   "price": 0.59,
+   "edge": -0.037,
    "news": "UTA's G Svi Mykhailiuk is out, an easier matchup; UTA's G Josh Green is out, an easier matchup.",
    "result": null
   },
@@ -124618,8 +124618,8 @@
    "line": 5.5,
    "start": "2026-12-11T03:30:00Z",
    "p": 0.544,
-   "price": 0.6,
-   "edge": -0.073,
+   "price": 0.59,
+   "edge": -0.063,
    "news": "Injury report: Day-To-Day: VanVleet (rest) is out for Tuesday's game against Toronto.",
    "result": null
   },
@@ -124813,8 +124813,8 @@
    "line": 3.5,
    "start": "2026-12-11T03:00:00Z",
    "p": 0.436,
-   "price": 0.42,
-   "edge": -0.001,
+   "price": 0.43,
+   "edge": -0.011,
    "news": "SAC has allowed starting forwards 6% more assists than average (likely on him: Leaky Black, De'Andre Hunter); Darius Acuff Jr. can switch onto him (SAC allowed forwards 14% fewer assists with him playing; he plays tonight); De'Andre Hunter can switch onto him (SAC allowed forwards 14% fewer assists with him playing; he plays tonight).",
    "result": null
   },
@@ -124828,8 +124828,8 @@
    "line": 3.5,
    "start": "2026-12-11T03:00:00Z",
    "p": 0.564,
-   "price": 0.59,
-   "edge": -0.043,
+   "price": 0.58,
+   "edge": -0.033,
    "news": "SAC has allowed starting forwards 6% more assists than average (likely on him: Leaky Black, De'Andre Hunter); Darius Acuff Jr. can switch onto him (SAC allowed forwards 14% fewer assists with him playing; he plays tonight); De'Andre Hunter can switch onto him (SAC allowed forwards 14% fewer assists with him playing; he plays tonight).",
    "result": null
   },
