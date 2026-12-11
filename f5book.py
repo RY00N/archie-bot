@@ -7,7 +7,7 @@ Exit: stop "stop" % under the entry, trailing "trail" % under the best price sin
 Backtest (QQQ/MSFT/GOOGL/NFLX 1-min, intrabar stops, 2024-02..2026-11): 2024-25 x1.52 dd18%, 2026 x1.38 dd12%, last 10 wks x1.16.
 optbot.step starts this file's thread and reloads the module, so new code needs no restart."""
 import json, math, os, threading, time, traceback
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ET = ZoneInfo("America/New_York")
@@ -56,6 +56,21 @@ def _first5(bot, sym, today):
         if m == 574:
             c5 = b["c"]
     return (o, c5) if o and c5 else None
+
+
+def _prior_selloff(bot, sym, today, c):
+    """True if the last full session fell selloff_drop%+ and closed in the bottom selloff_loc of its range (12/10 lab)."""
+    try:
+        start = (date.fromisoformat(today) - timedelta(days=12)).isoformat()
+        d = bot.api("GET", bot.DATA_API, "/v2/stocks/bars", {"symbols": sym, "timeframe": "1Day", "feed": "iex", "start": start, "limit": 30})
+        bs = [b for b in (d.get("bars") or {}).get(sym, []) if b["t"][:10] < today]
+        if len(bs) < 2:
+            return False
+        p, y = bs[-2], bs[-1]
+        rng = y["h"] - y["l"]
+        return y["c"] / p["c"] - 1 <= -c.get("selloff_drop", 2.0) / 100 and rng > 0 and (y["c"] - y["l"]) / rng <= c.get("selloff_loc", 0.15)
+    except Exception:
+        return False
 
 
 def _book(st, leg, px, why, log):
@@ -145,6 +160,8 @@ def tick(bot, log):
             if not sym:
                 st["skipped"][lg["sym"]] = "down open, no short in a cash account"; continue
             fm = c.get("fomc_mult", 1) if (lg["sym"] == "QQQ" and today in c.get("fomc_days", [])) else 1  # 12/09 lab: Fed decision days half size
+            if lg["sym"] == "QQQ" and c.get("selloff_mult") and _prior_selloff(bot, "QQQ", today, c):
+                fm *= c["selloff_mult"]  # 12/10 lab: day after a 2%+ drop that closed at the lows, half size
             usd = round(cash * lg["frac"] * fm, 2)  # dollar orders: Alpaca buys fractional shares, so a $150 leg can hold MSFT
             if usd < 1:
                 st["skipped"][lg["sym"]] = f"book too small (${usd})"; continue

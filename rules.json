@@ -320,6 +320,9 @@
       "2026-11-27": 775,
       "2026-12-24": 775
     },
+    "selloff_mult": 0.5,
+    "selloff_drop": 2.0,
+    "selloff_loc": 0.15,
     "fomc_mult": 0.5,
     "fomc_days": [
       "2027-01-27",
