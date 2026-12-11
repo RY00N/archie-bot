@@ -153,3 +153,4 @@ Moves to an Interactive Brokers paper account once Ryan opens one.
 - 12/09 f5book: QQQ leg half size on Fed decision days (fomc_mult 0.5; same fomc_days list). QQQx3 proxy: 24-25 $795 vs $785, 2026 $671 vs $657, last 10 wk $235 vs $224, dd no worse (Fed days n23, -$48 total).
 - 12/10 f5book: QQQ leg (TQQQ/SQQQ) moves its stop to breakeven once up 2.4% (= QQQ +0.8%). QQQx3 proxy: 24-25 $838 vs $785 (dd 237 same), 2026 $683 vs $657 (dd 164 vs 174), last 10 wk $241 vs $224 (dd 89 vs 104).
 - 2026-12-10 (lab): f5book QQQ leg half size the day after QQQ falls 2%+ and closes in the bottom 15% of its range (24-25 894 vs 860, 2026 753 vs 683, last 50 252 vs 234, dd no worse; neighbors agree; flip test worse). rules.json f5book selloff_mult/selloff_drop/selloff_loc.
+- 2026-12-11 (lab): f5book selloff_mult 0.5 -> 0.25 (24-25 911 vs 894, 2026 788 vs 753, last 50 261 vs 252, dd better; n=26 days; skip not used per no-skip rule).
