@@ -7880,8 +7880,8 @@
    "secs": 0.0
   },
   "props_at": "2026-12-10 19:00 PT",
-  "props_today": 564,
-  "kalshi_props_today": 332,
+  "props_today": 448,
+  "kalshi_props_today": 263,
   "kalshi_priced_today": 8,
   "books_on_kalshi_props": {
    "AN Consensus": 262,
@@ -7894,8 +7894,8 @@
    "Fanatics": 214,
    "Parx": 215,
    "Pinnacle": 153,
-   "Sleeper": 324,
-   "Underdog": 332,
+   "Sleeper": 254,
+   "Underdog": 263,
    "Unibet": 40,
    "bet365": 263
   },
@@ -121093,8 +121093,8 @@
    "line": 1.5,
    "start": "2026-12-11T03:30:00Z",
    "p": 0.476,
-   "price": 0.51,
-   "edge": -0.051,
+   "price": 0.48,
+   "edge": -0.021,
    "news": "HOU has allowed starting forwards 22% fewer threes than average (likely on him: Kevin Durant, Jabari Smith Jr.); Bogdan Bogdanovic can switch onto him (HOU allowed forwards 29% fewer threes with him playing; he plays tonight); Marcus Smart can switch onto him (HOU allowed forwards 25% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -121108,8 +121108,8 @@
    "line": 1.5,
    "start": "2026-12-11T03:30:00Z",
    "p": 0.524,
-   "price": 0.5,
-   "edge": 0.007,
+   "price": 0.53,
+   "edge": -0.023,
    "news": "HOU has allowed starting forwards 22% fewer threes than average (likely on him: Kevin Durant, Jabari Smith Jr.); Bogdan Bogdanovic can switch onto him (HOU allowed forwards 29% fewer threes with him playing; he plays tonight); Marcus Smart can switch onto him (HOU allowed forwards 25% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -123913,8 +123913,8 @@
    "line": 1.5,
    "start": "2026-12-11T03:00:00Z",
    "p": 0.338,
-   "price": 0.41,
-   "edge": -0.089,
+   "price": 0.39,
+   "edge": -0.069,
    "news": "UTA has allowed bench forwards 9% fewer threes than average.",
    "result": null
   },
@@ -123928,8 +123928,8 @@
    "line": 1.5,
    "start": "2026-12-11T03:00:00Z",
    "p": 0.662,
-   "price": 0.66,
-   "edge": -0.014,
+   "price": 0.64,
+   "edge": 0.006,
    "news": "UTA has allowed bench forwards 9% fewer threes than average.",
    "result": null
   },
