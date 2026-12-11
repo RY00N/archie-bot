@@ -7879,8 +7879,8 @@
    "at": "2026-10-28T03:37:43+00:00",
    "secs": 0.0
   },
-  "props_at": "2026-12-10 16:00 PT",
-  "props_today": 1667,
+  "props_at": "2026-12-10 17:00 PT",
+  "props_today": 1666,
   "kalshi_props_today": 896,
   "kalshi_priced_today": 32,
   "books_on_kalshi_props": {
@@ -7895,7 +7895,7 @@
    "Hard Rock Bet": 30,
    "Parx": 739,
    "Pinnacle": 548,
-   "Sleeper": 852,
+   "Sleeper": 853,
    "Underdog": 896,
    "Unibet": 116,
    "bet365": 893
@@ -7906,7 +7906,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 45
+  "kalshi_legs_today": 38
  },
  "shadow": [
   {
@@ -121139,8 +121139,8 @@
    "line": 1.5,
    "start": "2026-12-11T03:30:00Z",
    "p": 0.63,
-   "price": 0.61,
-   "edge": 0.003,
+   "price": 0.62,
+   "edge": -0.006,
    "news": "HOU has allowed starting centers 5% fewer threes than average (likely on him: Alperen Sengun, Clint Capela); Clint Capela can switch onto him (HOU allowed centers 50% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -121934,8 +121934,8 @@
    "line": 1.5,
    "start": "2026-12-11T00:30:00Z",
    "p": 0.451,
-   "price": 0.52,
-   "edge": -0.086,
+   "price": 0.51,
+   "edge": -0.076,
    "news": "NOP has allowed starting forwards 15% fewer threes than average.",
    "result": null
   },
@@ -121949,8 +121949,8 @@
    "line": 1.5,
    "start": "2026-12-11T00:30:00Z",
    "p": 0.549,
-   "price": 0.49,
-   "edge": 0.042,
+   "price": 0.5,
+   "edge": 0.032,
    "news": "NOP has allowed starting forwards 15% fewer threes than average.",
    "result": null
   },
@@ -121964,8 +121964,8 @@
    "line": 1.5,
    "start": "2026-12-11T00:30:00Z",
    "p": 0.527,
-   "price": 0.53,
-   "edge": -0.02,
+   "price": 0.54,
+   "edge": -0.03,
    "news": "NOP has allowed starting forwards 15% fewer threes than average.",
    "result": null
   },
@@ -122144,8 +122144,8 @@
    "line": 1.5,
    "start": "2026-12-11T00:30:00Z",
    "p": 0.422,
-   "price": 0.4,
-   "edge": 0.005,
+   "price": 0.39,
+   "edge": 0.015,
    "news": "BKN has allowed starting guards 7% more threes than average (likely on him: Mikel Brown Jr., Keon Ellis); Chaney Johnson can switch onto him (BKN allowed guards 19% fewer threes with him playing; he is out tonight); Josh Minott can switch onto him (BKN allowed guards 17% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -122159,8 +122159,8 @@
    "line": 1.5,
    "start": "2026-12-11T00:30:00Z",
    "p": 0.578,
-   "price": 0.61,
-   "edge": -0.049,
+   "price": 0.62,
+   "edge": -0.058,
    "news": "BKN has allowed starting guards 7% more threes than average (likely on him: Mikel Brown Jr., Keon Ellis); Chaney Johnson can switch onto him (BKN allowed guards 19% fewer threes with him playing; he is out tonight); Josh Minott can switch onto him (BKN allowed guards 17% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -122189,8 +122189,8 @@
    "line": 1.5,
    "start": "2026-12-11T00:30:00Z",
    "p": 0.548,
-   "price": 0.56,
-   "edge": -0.029,
+   "price": 0.57,
+   "edge": -0.039,
    "news": "BKN has allowed starting guards 7% more threes than average (likely on him: Mikel Brown Jr., Keon Ellis); Chaney Johnson can switch onto him (BKN allowed guards 19% fewer threes with him playing; he is out tonight); Josh Minott can switch onto him (BKN allowed guards 17% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -122714,8 +122714,8 @@
    "line": 1.5,
    "start": "2026-12-11T02:00:00Z",
    "p": 0.484,
-   "price": 0.63,
-   "edge": -0.162,
+   "price": 0.62,
+   "edge": -0.152,
    "news": "Jalen Williams is out: Shai Gilgeous-Alexander hit the over in 18/32 games without him vs 6/8 with him; Cason Wallace is out: Shai Gilgeous-Alexander hit the over in 22/37 games without him vs 2/3 with him; PHX has allowed starting guards 10% more threes than average (likely on him: Devin Booker, Collin Gillespie); Rasheer Fleming can switch onto him (PHX allowed guards 12% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -122984,8 +122984,8 @@
    "line": 1.5,
    "start": "2026-12-11T01:00:00Z",
    "p": 0.544,
-   "price": 0.61,
-   "edge": -0.083,
+   "price": 0.59,
+   "edge": -0.063,
    "news": "News: Is PJ Washington playing tonight? Mavericks vs. Blazers injury report - Yahoo Sports",
    "result": null
   },
@@ -122999,8 +122999,8 @@
    "line": 1.5,
    "start": "2026-12-11T01:00:00Z",
    "p": 0.406,
-   "price": 0.41,
-   "edge": -0.021,
+   "price": 0.42,
+   "edge": -0.031,
    "news": "News: Is PJ Washington playing tonight? Mavericks vs. Blazers injury report - Yahoo Sports",
    "result": null
   },
@@ -123376,7 +123376,7 @@
    "p": 0.329,
    "price": 0.34,
    "edge": -0.027,
-   "news": "Myles Turner is out: Kel'el Ware hit the over in 1/2 games without him vs 5/19 with him; TOR has allowed bench centers 28% fewer threes than average (likely on him: Jakob Poeltl, Nate Bittle); RJ Barrett can switch onto him (TOR allowed centers 34% fewer threes with him playing; he plays tonight).",
+   "news": "Myles Turner is out: Kel'el Ware hit the over in 1/2 games without him vs 5/19 with him; TOR has allowed bench centers 27% fewer threes than average (likely on him: Jakob Poeltl, Nate Bittle); RJ Barrett can switch onto him (TOR allowed centers 34% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -123391,7 +123391,7 @@
    "p": 0.671,
    "price": 0.67,
    "edge": -0.014,
-   "news": "Myles Turner is out: Kel'el Ware hit the under in 1/2 games without him vs 14/19 with him; TOR has allowed bench centers 28% fewer threes than average (likely on him: Jakob Poeltl, Nate Bittle); RJ Barrett can switch onto him (TOR allowed centers 34% fewer threes with him playing; he plays tonight).",
+   "news": "Myles Turner is out: Kel'el Ware hit the under in 1/2 games without him vs 14/19 with him; TOR has allowed bench centers 27% fewer threes than average (likely on him: Jakob Poeltl, Nate Bittle); RJ Barrett can switch onto him (TOR allowed centers 34% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -123554,8 +123554,8 @@
    "line": 2.5,
    "start": "2026-12-11T01:00:00Z",
    "p": 0.367,
-   "price": 0.4,
-   "edge": -0.05,
+   "price": 0.41,
+   "edge": -0.06,
    "news": "MIL has allowed starting guards 6% more threes than average (likely on him: Tyler Herro, Ryan Rollins); Jaime Jaquez Jr. can switch onto him (MIL allowed guards 11% fewer threes with him playing; he plays tonight); Kasparas Jakucionis can switch onto him (MIL allowed guards 11% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -123569,8 +123569,8 @@
    "line": 2.5,
    "start": "2026-12-11T01:00:00Z",
    "p": 0.633,
-   "price": 0.61,
-   "edge": 0.006,
+   "price": 0.6,
+   "edge": 0.016,
    "news": "MIL has allowed starting guards 6% more threes than average (likely on him: Tyler Herro, Ryan Rollins); Jaime Jaquez Jr. can switch onto him (MIL allowed guards 11% fewer threes with him playing; he plays tonight); Kasparas Jakucionis can switch onto him (MIL allowed guards 11% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -123824,8 +123824,8 @@
    "line": 1.5,
    "start": "2026-12-11T03:00:00Z",
    "p": 0.568,
-   "price": 0.59,
-   "edge": -0.039,
+   "price": 0.6,
+   "edge": -0.049,
    "news": "UTA's G Svi Mykhailiuk is out, an easier matchup; UTA's G Josh Green is out, an easier matchup.",
    "result": null
   },
@@ -123944,8 +123944,8 @@
    "line": 1.5,
    "start": "2026-12-11T03:00:00Z",
    "p": 0.498,
-   "price": 0.56,
-   "edge": -0.079,
+   "price": 0.55,
+   "edge": -0.069,
    "news": "LAL has allowed starting guards 8% fewer threes than average (likely on him: Austin Reaves, Quentin Grimes).",
    "result": null
   },
@@ -124154,8 +124154,8 @@
    "line": 3.5,
    "start": "2026-12-11T00:30:00Z",
    "p": 0.445,
-   "price": 0.48,
-   "edge": -0.052,
+   "price": 0.49,
+   "edge": -0.062,
    "news": "News: \u2018It\u2019s Bad, Ain\u2019t It?\u2019 \u2018We\u2019re Not Communicating Enough\u2019 \u2014 Bam Adebayo Gives Blunt Assessment of Heat\u2019s Defensive Struggles - AOL.com CLE has allowed starting centers 8% fewer assists than average (likely on him: Evan Mobley, Jarrett Allen); Mario Hezonja can switch onto him (CLE allowed centers 9% fewer assists with him playing; he plays tonight).",
    "result": null
   },
@@ -125653,9 +125653,9 @@
    "side": "over",
    "line": 1.5,
    "start": "2026-12-11T01:00:00Z",
-   "p": 0.449,
+   "p": 0.448,
    "price": 0.41,
-   "edge": 0.022,
+   "edge": 0.021,
    "news": "Myles Turner is out: Kel'el Ware hit the over in 1/2 games without him vs 8/19 with him; TOR has allowed bench centers 0% more blocks than average (likely on him: Jakob Poeltl, Nate Bittle); Scottie Barnes can switch onto him (TOR allowed centers 23% fewer blocks with him playing; he plays tonight); Trayce Jackson-Davis can switch onto him (TOR allowed centers 17% fewer blocks with him playing; he is out tonight).",
    "result": null
   },
@@ -125668,9 +125668,9 @@
    "side": "under",
    "line": 1.5,
    "start": "2026-12-11T01:00:00Z",
-   "p": 0.551,
+   "p": 0.552,
    "price": 0.6,
-   "edge": -0.066,
+   "edge": -0.065,
    "news": "Myles Turner is out: Kel'el Ware hit the under in 1/2 games without him vs 11/19 with him; TOR has allowed bench centers 0% more blocks than average (likely on him: Jakob Poeltl, Nate Bittle); Scottie Barnes can switch onto him (TOR allowed centers 23% fewer blocks with him playing; he plays tonight); Trayce Jackson-Davis can switch onto him (TOR allowed centers 17% fewer blocks with him playing; he is out tonight).",
    "result": null
   },
@@ -125804,8 +125804,8 @@
    "line": 34.5,
    "start": "2026-12-11T00:30:00Z",
    "p": 0.543,
-   "price": 0.53,
-   "edge": -0.004,
+   "price": 0.52,
+   "edge": 0.006,
    "news": "MIA has allowed starting guards 1% fewer pra than average (likely on him: Davion Mitchell, Pelle Larsson); Ryan Conwell can switch onto him (MIA allowed guards 13% fewer pra with him playing; he plays tonight); Klay Thompson can switch onto him (MIA allowed guards 9% fewer pra with him playing; he plays tonight).",
    "result": null
   },
@@ -125864,8 +125864,8 @@
    "line": 14.5,
    "start": "2026-12-11T00:30:00Z",
    "p": 0.398,
-   "price": 0.47,
-   "edge": -0.089,
+   "price": 0.46,
+   "edge": -0.079,
    "news": "News: Cavaliers at 10-13 after 23 games: Sam Merrill hits 39% from three, Jaylon Tyson struggles - \u61c2\u7403\u5e1d MIA has allowed starting guards 1% fewer pra than average (likely on him: Davion Mitchell, Pelle Larsson); Ryan Conwell can switch onto him (MIA allowed guards 13% fewer pra with him playing; he plays tonight); Klay Thompson can switch onto him (MIA allowed guards 9% fewer pra with him playing; he plays tonight); minutes trending up (we project 26, his last 5 avg 27 vs 24 over 15).",
    "result": null
   },
@@ -126583,9 +126583,9 @@
    "side": "over",
    "line": 24.5,
    "start": "2026-12-11T00:30:00Z",
-   "p": 0.461,
+   "p": 0.462,
    "price": 0.5,
-   "edge": -0.056,
+   "edge": -0.055,
    "news": "NOP has allowed starting centers 8% more pra than average.",
    "result": null
   },
@@ -126598,9 +126598,9 @@
    "side": "under",
    "line": 24.5,
    "start": "2026-12-11T00:30:00Z",
-   "p": 0.539,
+   "p": 0.538,
    "price": 0.51,
-   "edge": 0.012,
+   "edge": 0.011,
    "news": "NOP has allowed starting centers 8% more pra than average.",
    "result": null
   },
@@ -126644,8 +126644,8 @@
    "line": 14.5,
    "start": "2026-12-11T00:30:00Z",
    "p": 0.536,
-   "price": 0.53,
-   "edge": -0.011,
+   "price": 0.54,
+   "edge": -0.021,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -126719,8 +126719,8 @@
    "line": 19.5,
    "start": "2026-12-11T00:30:00Z",
    "p": 0.562,
-   "price": 0.57,
-   "edge": -0.025,
+   "price": 0.58,
+   "edge": -0.035,
    "news": "BKN has allowed starting forwards 3% more pra than average (likely on him: Noah Clowney, Julius Randle); Keon Ellis can switch onto him (BKN allowed forwards 12% fewer pra with him playing; he plays tonight); Danny Wolf can switch onto him (BKN allowed forwards 11% fewer pra with him playing; he plays tonight); minutes trending down (we project 30, his last 5 avg 29 vs 32 over 15).",
    "result": null
   },
@@ -127244,8 +127244,8 @@
    "line": 24.5,
    "start": "2026-12-11T03:00:00Z",
    "p": 0.474,
-   "price": 0.47,
-   "edge": -0.013,
+   "price": 0.46,
+   "edge": -0.003,
    "news": "Injury report: Questionable: Injury/Illness - Right Hand Fracture (official NBA report) LAL has allowed starting forwards 8% fewer pra than average (likely on him: Jake LaRavia, Ziaire Williams).",
    "result": null
   },
@@ -127334,8 +127334,8 @@
    "line": 19.5,
    "start": "2026-12-11T00:30:00Z",
    "p": 0.415,
-   "price": 0.49,
-   "edge": -0.092,
+   "price": 0.47,
+   "edge": -0.072,
    "news": "News: \u2018It\u2019s Bad, Ain\u2019t It?\u2019 \u2018We\u2019re Not Communicating Enough\u2019 \u2014 Bam Adebayo Gives Blunt Assessment of Heat\u2019s Defensive Struggles - AOL.com CLE has allowed starting centers 1% fewer points than average (likely on him: Evan Mobley, Jarrett Allen); Evan Mobley can switch onto him (CLE allowed centers 14% fewer points with him playing; he plays tonight); Mario Hezonja can switch onto him (CLE allowed centers 8% fewer points with him playing; he plays tonight); those defenders hold shooters 3.9% below their normal FG%, among the league's stingiest.",
    "result": null
   },
@@ -127349,8 +127349,8 @@
    "line": 19.5,
    "start": "2026-12-11T00:30:00Z",
    "p": 0.535,
-   "price": 0.52,
-   "edge": -0.002,
+   "price": 0.54,
+   "edge": -0.022,
    "news": "News: \u2018It\u2019s Bad, Ain\u2019t It?\u2019 \u2018We\u2019re Not Communicating Enough\u2019 \u2014 Bam Adebayo Gives Blunt Assessment of Heat\u2019s Defensive Struggles - AOL.com CLE has allowed starting centers 1% fewer points than average (likely on him: Evan Mobley, Jarrett Allen); Evan Mobley can switch onto him (CLE allowed centers 14% fewer points with him playing; he plays tonight); Mario Hezonja can switch onto him (CLE allowed centers 8% fewer points with him playing; he plays tonight); those defenders hold shooters 3.9% below their normal FG%, among the league's stingiest.",
    "result": null
   },
@@ -127379,8 +127379,8 @@
    "line": 14.5,
    "start": "2026-12-11T00:30:00Z",
    "p": 0.481,
-   "price": 0.54,
-   "edge": -0.076,
+   "price": 0.55,
+   "edge": -0.086,
    "news": "CLE has allowed starting guards 4% more points than average (likely on him: James Harden, Donovan Mitchell).",
    "result": null
   },
@@ -127484,8 +127484,8 @@
    "line": 4.5,
    "start": "2026-12-11T03:00:00Z",
    "p": 0.562,
-   "price": 0.55,
-   "edge": -0.005,
+   "price": 0.54,
+   "edge": 0.005,
    "news": "DEN's F Spencer Jones is out, an easier matchup; DEN has allowed starting forwards 17% more points than average (likely on him: Trevon Brazile, Cameron Johnson); Marvin Bagley III can switch onto him (DEN allowed forwards 12% fewer points with him playing; he plays tonight); Tyus Jones can switch onto him (DEN allowed forwards 12% fewer points with him playing; he plays tonight).",
    "result": null
   },
@@ -127499,8 +127499,8 @@
    "line": 4.5,
    "start": "2026-12-11T03:00:00Z",
    "p": 0.428,
-   "price": 0.46,
-   "edge": -0.049,
+   "price": 0.47,
+   "edge": -0.059,
    "news": "DEN's F Spencer Jones is out, an easier matchup; DEN has allowed starting forwards 17% more points than average (likely on him: Trevon Brazile, Cameron Johnson); Marvin Bagley III can switch onto him (DEN allowed forwards 12% fewer points with him playing; he plays tonight); Tyus Jones can switch onto him (DEN allowed forwards 12% fewer points with him playing; he plays tonight).",
    "result": null
   },
@@ -127723,9 +127723,9 @@
    "side": "over",
    "line": 9.5,
    "start": "2026-12-11T03:00:00Z",
-   "p": 0.484,
+   "p": 0.485,
    "price": 0.57,
-   "edge": -0.103,
+   "edge": -0.102,
    "news": "SAC has allowed starting centers 4% more points than average (likely on him: Dylan Cardwell); Dylan Cardwell can switch onto him (SAC allowed centers 9% fewer points with him playing; he plays tonight); those defenders hold shooters 4.0% below their normal FG%, among the league's stingiest.",
    "result": null
   },
@@ -127738,9 +127738,9 @@
    "side": "under",
    "line": 9.5,
    "start": "2026-12-11T03:00:00Z",
-   "p": 0.516,
+   "p": 0.515,
    "price": 0.44,
-   "edge": 0.059,
+   "edge": 0.058,
    "news": "SAC has allowed starting centers 4% more points than average (likely on him: Dylan Cardwell); Dylan Cardwell can switch onto him (SAC allowed centers 9% fewer points with him playing; he plays tonight); those defenders hold shooters 4.0% below their normal FG%, among the league's stingiest.",
    "result": null
   },
@@ -127904,8 +127904,8 @@
    "line": 9.5,
    "start": "2026-12-11T00:30:00Z",
    "p": 0.468,
-   "price": 0.47,
-   "edge": -0.019,
+   "price": 0.48,
+   "edge": -0.029,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -127919,8 +127919,8 @@
    "line": 9.5,
    "start": "2026-12-11T00:30:00Z",
    "p": 0.532,
-   "price": 0.54,
-   "edge": -0.025,
+   "price": 0.53,
+   "edge": -0.015,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -127936,7 +127936,7 @@
    "p": 0.474,
    "price": 0.44,
    "edge": 0.017,
-   "news": "BKN has allowed bench centers 17% more points than average; Chaney Johnson can switch onto him (BKN allowed centers 11% fewer points with him playing; he is out tonight).",
+   "news": "BKN has allowed bench centers 15% more points than average; Chaney Johnson can switch onto him (BKN allowed centers 11% fewer points with him playing; he is out tonight).",
    "result": null
   },
   {
@@ -127951,7 +127951,7 @@
    "p": 0.526,
    "price": 0.57,
    "edge": -0.061,
-   "news": "BKN has allowed bench centers 17% more points than average; Chaney Johnson can switch onto him (BKN allowed centers 11% fewer points with him playing; he is out tonight).",
+   "news": "BKN has allowed bench centers 15% more points than average; Chaney Johnson can switch onto him (BKN allowed centers 11% fewer points with him playing; he is out tonight).",
    "result": null
   },
   {
@@ -128084,8 +128084,8 @@
    "line": 9.5,
    "start": "2026-12-11T02:00:00Z",
    "p": 0.552,
-   "price": 0.45,
-   "edge": 0.085,
+   "price": 0.46,
+   "edge": 0.075,
    "news": "Jalen Williams is out: Alex Caruso hit the over in 14/31 games without him vs 3/9 with him; Cason Wallace is out: Alex Caruso hit the over in 13/29 games without him vs 4/11 with him; PHX has allowed bench guards 9% fewer points than average (likely on him: Collin Gillespie, Jordan Goodwin); Rasheer Fleming can switch onto him (PHX allowed guards 12% fewer points with him playing; he plays tonight); Ryan Dunn can switch onto him (PHX allowed guards 9% fewer points with him playing; he plays tonight); minutes trending up (we project 24, his last 5 avg 26 vs 21 over 15).",
    "result": null
   },
@@ -128099,8 +128099,8 @@
    "line": 9.5,
    "start": "2026-12-11T02:00:00Z",
    "p": 0.448,
-   "price": 0.56,
-   "edge": -0.129,
+   "price": 0.55,
+   "edge": -0.119,
    "news": "Jalen Williams is out: Alex Caruso hit the under in 17/31 games without him vs 6/9 with him; Cason Wallace is out: Alex Caruso hit the under in 16/29 games without him vs 7/11 with him; PHX has allowed bench guards 9% fewer points than average (likely on him: Collin Gillespie, Jordan Goodwin); Rasheer Fleming can switch onto him (PHX allowed guards 12% fewer points with him playing; he plays tonight); Ryan Dunn can switch onto him (PHX allowed guards 9% fewer points with him playing; he plays tonight); minutes trending up (we project 24, his last 5 avg 26 vs 21 over 15).",
    "result": null
   },
@@ -128309,8 +128309,8 @@
    "line": 14.5,
    "start": "2026-12-11T01:00:00Z",
    "p": 0.431,
-   "price": 0.47,
-   "edge": -0.056,
+   "price": 0.48,
+   "edge": -0.066,
    "news": "Damian Lillard is out: Scoot Henderson hit the under in 3/8 games without him vs 8/11 with him; Vit Krejci is out: Scoot Henderson hit the under in 16/24 games without him vs 8/16 with him; DAL's G Marcus Sasser is out, an easier matchup; DAL has allowed bench guards 4% fewer points than average (likely on him: Walter Clayton Jr., Max Christie); Kyrie Irving can switch onto him (DAL allowed guards 17% fewer points with him playing; he plays tonight); Morez Johnson Jr. can switch onto him (DAL allowed guards 12% fewer points with him playing; he plays tonight); minutes trending up (we project 29, his last 5 avg 32 vs 27 over 15).",
    "result": null
   },
@@ -128489,8 +128489,8 @@
    "line": 9.5,
    "start": "2026-12-11T03:00:00Z",
    "p": 0.552,
-   "price": 0.53,
-   "edge": 0.005,
+   "price": 0.54,
+   "edge": -0.005,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -129464,8 +129464,8 @@
    "line": 5.5,
    "start": "2026-12-11T03:30:00Z",
    "p": 0.443,
-   "price": 0.39,
-   "edge": 0.036,
+   "price": 0.38,
+   "edge": 0.047,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -129569,8 +129569,8 @@
    "line": 3.5,
    "start": "2026-12-11T03:30:00Z",
    "p": 0.501,
-   "price": 0.51,
-   "edge": -0.026,
+   "price": 0.5,
+   "edge": -0.017,
    "news": "HOU has allowed starting forwards 1% more rebounds than average (likely on him: Kevin Durant, Jabari Smith Jr.).",
    "result": null
   },
@@ -130033,9 +130033,9 @@
    "side": "over",
    "line": 9.5,
    "start": "2026-12-11T03:00:00Z",
-   "p": 0.522,
+   "p": 0.523,
    "price": 0.58,
-   "edge": -0.075,
+   "edge": -0.074,
    "news": "SAC has allowed starting centers 2% fewer rebounds than average (likely on him: Dylan Cardwell).",
    "result": null
   },
@@ -130048,9 +130048,9 @@
    "side": "under",
    "line": 9.5,
    "start": "2026-12-11T03:00:00Z",
-   "p": 0.478,
+   "p": 0.477,
    "price": 0.43,
-   "edge": 0.031,
+   "edge": 0.03,
    "news": "SAC has allowed starting centers 2% fewer rebounds than average (likely on him: Dylan Cardwell).",
    "result": null
   },
@@ -130333,10 +130333,10 @@
    "side": "over",
    "line": 5.5,
    "start": "2026-12-11T00:30:00Z",
-   "p": 0.54,
+   "p": 0.542,
    "price": 0.52,
-   "edge": 0.003,
-   "news": "BKN has allowed bench centers 5% more rebounds than average; Moritz Wagner can switch onto him (BKN allowed centers 22% fewer rebounds with him playing; he is out tonight); Noah Clowney can switch onto him (BKN allowed centers 16% fewer rebounds with him playing; he plays tonight).",
+   "edge": 0.005,
+   "news": "BKN has allowed bench centers 6% more rebounds than average; Moritz Wagner can switch onto him (BKN allowed centers 22% fewer rebounds with him playing; he is out tonight); Noah Clowney can switch onto him (BKN allowed centers 16% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -130348,10 +130348,10 @@
    "side": "under",
    "line": 5.5,
    "start": "2026-12-11T00:30:00Z",
-   "p": 0.46,
+   "p": 0.458,
    "price": 0.49,
-   "edge": -0.047,
-   "news": "BKN has allowed bench centers 5% more rebounds than average; Moritz Wagner can switch onto him (BKN allowed centers 22% fewer rebounds with him playing; he is out tonight); Noah Clowney can switch onto him (BKN allowed centers 16% fewer rebounds with him playing; he plays tonight).",
+   "edge": -0.049,
+   "news": "BKN has allowed bench centers 6% more rebounds than average; Moritz Wagner can switch onto him (BKN allowed centers 22% fewer rebounds with him playing; he is out tonight); Noah Clowney can switch onto him (BKN allowed centers 16% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -130394,8 +130394,8 @@
    "line": 3.5,
    "start": "2026-12-11T00:30:00Z",
    "p": 0.517,
-   "price": 0.54,
-   "edge": -0.04,
+   "price": 0.55,
+   "edge": -0.05,
    "news": "BKN has allowed starting forwards 1% more rebounds than average (likely on him: Noah Clowney, Julius Randle); Michael Porter Jr. can switch onto him (BKN allowed forwards 19% fewer rebounds with him playing; he plays tonight); Julius Randle can switch onto him (BKN allowed forwards 16% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -130843,9 +130843,9 @@
    "side": "over",
    "line": 11.5,
    "start": "2026-12-11T02:00:00Z",
-   "p": 0.556,
+   "p": 0.557,
    "price": 0.47,
-   "edge": 0.069,
+   "edge": 0.07,
    "news": "Chet Holmgren is out: Isaiah Hartenstein hit the over in 11/22 games without him vs 5/18 with him; PHX has allowed starting centers 10% more rebounds than average (likely on him: Khaman Maluach); Rasheer Fleming can switch onto him (PHX allowed centers 17% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -130858,9 +130858,9 @@
    "side": "under",
    "line": 11.5,
    "start": "2026-12-11T02:00:00Z",
-   "p": 0.444,
+   "p": 0.443,
    "price": 0.54,
-   "edge": -0.113,
+   "edge": -0.114,
    "news": "Chet Holmgren is out: Isaiah Hartenstein hit the under in 11/22 games without him vs 13/18 with him; PHX has allowed starting centers 10% more rebounds than average (likely on him: Khaman Maluach); Rasheer Fleming can switch onto him (PHX allowed centers 17% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -130889,8 +130889,8 @@
    "line": 3.5,
    "start": "2026-12-11T02:00:00Z",
    "p": 0.571,
-   "price": 0.61,
-   "edge": -0.056,
+   "price": 0.6,
+   "edge": -0.046,
    "news": "PHX has allowed starting guards 9% more rebounds than average (likely on him: Devin Booker, Collin Gillespie); Rasheer Fleming can switch onto him (PHX allowed guards 12% fewer rebounds with him playing; he plays tonight); Ryan Dunn can switch onto him (PHX allowed guards 9% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -130904,8 +130904,8 @@
    "line": 3.5,
    "start": "2026-12-11T02:00:00Z",
    "p": 0.451,
-   "price": 0.6,
-   "edge": -0.166,
+   "price": 0.59,
+   "edge": -0.156,
    "news": "Jalen Williams is out: Kenrich Williams hit the over in 15/20 games without him vs 6/7 with him; Cason Wallace is out: Kenrich Williams hit the over in 10/14 games without him vs 4/4 with him; PHX has allowed bench guards 1% fewer rebounds than average (likely on him: Collin Gillespie, Jordan Goodwin); Rasheer Fleming can switch onto him (PHX allowed guards 12% fewer rebounds with him playing; he plays tonight); Ryan Dunn can switch onto him (PHX allowed guards 9% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -131026,7 +131026,7 @@
    "p": 0.402,
    "price": 0.47,
    "edge": -0.085,
-   "news": "OKC has allowed bench centers 0% fewer rebounds than average (likely on him: Aday Mara); Chet Holmgren can switch onto him (OKC allowed centers 37% fewer rebounds with him playing; he is out tonight); Jaylin Williams can switch onto him (OKC allowed centers 20% fewer rebounds with him playing; he is out tonight).",
+   "news": "OKC has allowed bench centers 2% more rebounds than average (likely on him: Aday Mara); Chet Holmgren can switch onto him (OKC allowed centers 37% fewer rebounds with him playing; he is out tonight); Jaylin Williams can switch onto him (OKC allowed centers 20% fewer rebounds with him playing; he is out tonight).",
    "result": null
   },
   {
@@ -131041,7 +131041,7 @@
    "p": 0.598,
    "price": 0.55,
    "edge": 0.031,
-   "news": "OKC has allowed bench centers 0% fewer rebounds than average (likely on him: Aday Mara); Chet Holmgren can switch onto him (OKC allowed centers 37% fewer rebounds with him playing; he is out tonight); Jaylin Williams can switch onto him (OKC allowed centers 20% fewer rebounds with him playing; he is out tonight).",
+   "news": "OKC has allowed bench centers 2% more rebounds than average (likely on him: Aday Mara); Chet Holmgren can switch onto him (OKC allowed centers 37% fewer rebounds with him playing; he is out tonight); Jaylin Williams can switch onto him (OKC allowed centers 20% fewer rebounds with him playing; he is out tonight).",
    "result": null
   },
   {
@@ -131249,8 +131249,8 @@
    "line": 3.5,
    "start": "2026-12-11T01:00:00Z",
    "p": 0.54,
-   "price": 0.59,
-   "edge": -0.067,
+   "price": 0.6,
+   "edge": -0.077,
    "news": "Chris Youngblood is out: Ja Morant hit the under in 5/7 games without him vs 3/3 with him; Damian Lillard is out: Ja Morant hit the under in 3/5 games without him vs 4/4 with him; Vit Krejci is out: Ja Morant hit the under in 6/7 games without him vs 2/3 with him; DAL's G Marcus Sasser is out, an easier matchup; DAL has allowed starting guards 8% fewer rebounds than average (likely on him: Kyrie Irving, Max Christie); Walter Clayton Jr. can switch onto him (DAL allowed guards 14% fewer rebounds with him playing; he plays tonight); Zaccharie Risacher can switch onto him (DAL allowed guards 14% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -131669,8 +131669,8 @@
    "line": 3.5,
    "start": "2026-12-11T03:00:00Z",
    "p": 0.484,
-   "price": 0.48,
-   "edge": -0.013,
+   "price": 0.47,
+   "edge": -0.003,
    "news": "UTA's G Svi Mykhailiuk is out, an easier matchup; UTA's G Josh Green is out, an easier matchup.",
    "result": null
   },
@@ -131729,8 +131729,8 @@
    "line": 5.5,
    "start": "2026-12-11T03:00:00Z",
    "p": 0.558,
-   "price": 0.57,
-   "edge": -0.029,
+   "price": 0.58,
+   "edge": -0.039,
    "news": "LAL has allowed starting guards 10% fewer rebounds than average (likely on him: Austin Reaves, Quentin Grimes).",
    "result": null
   },
@@ -131773,9 +131773,9 @@
    "side": "over",
    "line": 5.5,
    "start": "2026-12-11T03:00:00Z",
-   "p": 0.548,
+   "p": 0.549,
    "price": 0.55,
-   "edge": -0.019,
+   "edge": -0.018,
    "news": "LAL has allowed bench centers 4% more rebounds than average (likely on him: Carson Cooper); Walker Kessler can switch onto him (LAL allowed centers 19% fewer rebounds with him playing; he plays tonight); Sandro Mamukelashvili can switch onto him (LAL allowed centers 18% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -131788,9 +131788,9 @@
    "side": "under",
    "line": 5.5,
    "start": "2026-12-11T03:00:00Z",
-   "p": 0.452,
+   "p": 0.451,
    "price": 0.46,
-   "edge": -0.025,
+   "edge": -0.026,
    "news": "LAL has allowed bench centers 4% more rebounds than average (likely on him: Carson Cooper); Walker Kessler can switch onto him (LAL allowed centers 19% fewer rebounds with him playing; he plays tonight); Sandro Mamukelashvili can switch onto him (LAL allowed centers 18% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -131953,10 +131953,10 @@
    "side": "over",
    "line": 1.5,
    "start": "2026-12-11T00:30:00Z",
-   "p": 0.435,
+   "p": 0.436,
    "price": 0.43,
-   "edge": -0.012,
-   "news": "News: \u2018It\u2019s Bad, Ain\u2019t It?\u2019 \u2018We\u2019re Not Communicating Enough\u2019 \u2014 Bam Adebayo Gives Blunt Assessment of Heat\u2019s Defensive Struggles - AOL.com CLE has allowed starting centers 10% more steals than average (likely on him: Evan Mobley, Jarrett Allen).",
+   "edge": -0.011,
+   "news": "News: \u2018It\u2019s Bad, Ain\u2019t It?\u2019 \u2018We\u2019re Not Communicating Enough\u2019 \u2014 Bam Adebayo Gives Blunt Assessment of Heat\u2019s Defensive Struggles - AOL.com CLE has allowed starting centers 11% more steals than average (likely on him: Evan Mobley, Jarrett Allen).",
    "result": null
   },
   {
@@ -131968,10 +131968,10 @@
    "side": "under",
    "line": 1.5,
    "start": "2026-12-11T00:30:00Z",
-   "p": 0.515,
+   "p": 0.514,
    "price": 0.58,
-   "edge": -0.082,
-   "news": "News: \u2018It\u2019s Bad, Ain\u2019t It?\u2019 \u2018We\u2019re Not Communicating Enough\u2019 \u2014 Bam Adebayo Gives Blunt Assessment of Heat\u2019s Defensive Struggles - AOL.com CLE has allowed starting centers 10% more steals than average (likely on him: Evan Mobley, Jarrett Allen).",
+   "edge": -0.083,
+   "news": "News: \u2018It\u2019s Bad, Ain\u2019t It?\u2019 \u2018We\u2019re Not Communicating Enough\u2019 \u2014 Bam Adebayo Gives Blunt Assessment of Heat\u2019s Defensive Struggles - AOL.com CLE has allowed starting centers 11% more steals than average (likely on him: Evan Mobley, Jarrett Allen).",
    "result": null
   },
   {
@@ -132209,8 +132209,8 @@
    "line": 1.5,
    "start": "2026-12-11T00:30:00Z",
    "p": 0.615,
-   "price": 0.58,
-   "edge": 0.018,
+   "price": 0.6,
+   "edge": -0.002,
    "news": "BKN has allowed starting guards 4% more steals than average (likely on him: Mikel Brown Jr., Keon Ellis); Keon Ellis can switch onto him (BKN allowed guards 22% fewer steals with him playing; he plays tonight).",
    "result": null
   },
@@ -132914,8 +132914,8 @@
    "line": 0.5,
    "start": "2026-12-11T01:15:00Z",
    "p": 0.523,
-   "price": 0.6,
-   "edge": -0.094,
+   "price": 0.59,
+   "edge": -0.084,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
