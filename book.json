@@ -7881,9 +7881,17 @@
   },
   "props_at": "2026-12-11 08:00 PT",
   "props_today": 115,
-  "kalshi_props_today": 0,
+  "kalshi_props_today": 1,
   "kalshi_priced_today": 0,
-  "books_on_kalshi_props": {},
+  "books_on_kalshi_props": {
+   "AN Consensus": 1,
+   "AN Open": 1,
+   "DraftKings": 1,
+   "FanDuel": 1,
+   "Sleeper": 1,
+   "Underdog": 1,
+   "bet365": 1
+  },
   "data_files": [
    "mlb.sqlite",
    "nba.sqlite",
