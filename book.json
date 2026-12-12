@@ -8177,23 +8177,23 @@
    "secs": 0.0
   },
   "props_at": "2026-12-12 13:00 PT",
-  "props_today": 889,
-  "kalshi_props_today": 536,
+  "props_today": 888,
+  "kalshi_props_today": 535,
   "kalshi_priced_today": 22,
   "books_on_kalshi_props": {
-   "AN Consensus": 535,
-   "AN Open": 536,
+   "AN Consensus": 534,
+   "AN Open": 535,
    "BetMGM": 318,
    "BetRivers": 423,
    "Caesars": 429,
-   "DraftKings": 463,
-   "Fanatics": 413,
+   "DraftKings": 462,
+   "Fanatics": 412,
    "Parx": 424,
    "Pinnacle": 307,
-   "Sleeper": 525,
-   "Underdog": 536,
+   "Sleeper": 524,
+   "Underdog": 535,
    "Unibet": 66,
-   "bet365": 535
+   "bet365": 534
   },
   "data_files": [
    "mlb.sqlite",
@@ -119244,8 +119244,8 @@
    "line": 2.5,
    "start": "2026-12-13T00:00:00Z",
    "p": 0.465,
-   "price": 0.46,
-   "edge": -0.012,
+   "price": 0.47,
+   "edge": -0.022,
    "news": "WSH has allowed starting guards 10% fewer threes than average (likely on him: Trae Young, Bilal Coulibaly); Jamir Watkins can switch onto him (WSH allowed guards 12% fewer threes with him playing; he is out tonight); Tristan Vukcevic can switch onto him (WSH allowed guards 12% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -120114,8 +120114,8 @@
    "line": 2.5,
    "start": "2026-12-12T22:00:00Z",
    "p": 0.474,
-   "price": 0.55,
-   "edge": -0.093,
+   "price": 0.56,
+   "edge": -0.103,
    "news": "Cameron Boozer is out: Cedric Coward hit the under in 6/9 games without him vs 10/17 with him; Jerami Grant is out: Cedric Coward hit the under in 7/12 games without him vs 9/14 with him; GG Jackson is out: Cedric Coward hit the under in 20/29 games without him vs 9/11 with him; MIL has allowed starting forwards 22% more threes than average (likely on him: Pete Nance, Jaime Jaquez Jr.); Myles Turner can switch onto him (MIL allowed forwards 17% fewer threes with him playing; he is out tonight); AJ Green can switch onto him (MIL allowed forwards 13% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -120189,8 +120189,8 @@
    "line": 1.5,
    "start": "2026-12-12T22:00:00Z",
    "p": 0.539,
-   "price": 0.56,
-   "edge": -0.038,
+   "price": 0.57,
+   "edge": -0.048,
    "news": "Cameron Boozer is out: Jaylen Wells hit the over in 5/9 games without him vs 10/17 with him; Jerami Grant is out: Jaylen Wells hit the over in 6/11 games without him vs 9/15 with him; GG Jackson is out: Jaylen Wells hit the over in 20/30 games without him vs 7/10 with him; MIL has allowed starting forwards 22% more threes than average (likely on him: Pete Nance, Jaime Jaquez Jr.); Myles Turner can switch onto him (MIL allowed forwards 17% fewer threes with him playing; he is out tonight); AJ Green can switch onto him (MIL allowed forwards 13% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -122889,8 +122889,8 @@
    "line": 24.5,
    "start": "2026-12-13T03:00:00Z",
    "p": 0.601,
-   "price": 0.53,
-   "edge": 0.054,
+   "price": 0.52,
+   "edge": 0.064,
    "news": "CJ McCollum is out: Dyson Daniels hit the over in 9/16 games without him vs 10/24 with him; POR's G Damian Lillard is out, an easier matchup; POR has allowed starting guards 0% more pra than average (likely on him: Sidy Cissoko, Ja Morant).",
    "result": null
   },
@@ -122904,8 +122904,8 @@
    "line": 24.5,
    "start": "2026-12-13T03:00:00Z",
    "p": 0.389,
-   "price": 0.48,
-   "edge": -0.108,
+   "price": 0.49,
+   "edge": -0.118,
    "news": "CJ McCollum is out: Dyson Daniels hit the under in 7/16 games without him vs 14/24 with him; POR's G Damian Lillard is out, an easier matchup; POR has allowed starting guards 0% more pra than average (likely on him: Sidy Cissoko, Ja Morant).",
    "result": null
   },
@@ -123609,8 +123609,8 @@
    "line": 24.5,
    "start": "2026-12-13T02:00:00Z",
    "p": 0.43,
-   "price": 0.46,
-   "edge": -0.047,
+   "price": 0.45,
+   "edge": -0.037,
    "news": "PHX has allowed starting centers 9% more pra than average (likely on him: Khaman Maluach); Rasheer Fleming can switch onto him (PHX allowed centers 22% fewer pra with him playing; he plays tonight); those defenders hold shooters 4.7% below their normal FG%, among the league's stingiest; minutes trending up (we project 31, his last 5 avg 32 vs 30 over 15).",
    "result": null
   },
@@ -125649,8 +125649,8 @@
    "line": 7.5,
    "start": "2026-12-12T22:00:00Z",
    "p": 0.423,
-   "price": 0.5,
-   "edge": -0.095,
+   "price": 0.51,
+   "edge": -0.104,
    "news": "Injury report: Day-To-Day: Edey (ankle) has been ruled out for Tuesday's game against the 76ers. MIL's C Myles Turner is out, an easier matchup; MIL has allowed starting centers 1% more rebounds than average (likely on him: Kel'el Ware, Jericho Sims); Pete Nance can switch onto him (MIL allowed centers 15% fewer rebounds with him playing; he plays tonight); Jericho Sims can switch onto him (MIL allowed centers 12% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -127809,8 +127809,8 @@
    "line": 0.5,
    "start": "2026-12-13T18:00:00Z",
    "p": 0.49,
-   "price": 0.5,
-   "edge": -0.028,
+   "price": 0.51,
+   "edge": -0.037,
    "news": "News: Shedeur Sanders faces the coaches who benched him - Cleveland.com",
    "result": null
   },
@@ -130568,10 +130568,10 @@
    "side": "over",
    "line": 2.5,
    "start": "2026-12-13T18:00:00Z",
-   "p": 0.439,
+   "p": 0.489,
    "price": 0.49,
-   "edge": -0.068,
-   "news": "News: Viral Theory Linking Marvin Harrison Jr.\u2019s Struggles With Colorblindness Doesn\u2019t Seem To Be Supported By The Stats - BroBible",
+   "edge": -0.018,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -130586,7 +130586,7 @@
    "p": 0.511,
    "price": 0.52,
    "edge": -0.026,
-   "news": "News: Viral Theory Linking Marvin Harrison Jr.\u2019s Struggles With Colorblindness Doesn\u2019t Seem To Be Supported By The Stats - BroBible",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -130661,7 +130661,7 @@
    "p": 0.339,
    "price": 0.44,
    "edge": -0.118,
-   "news": "News: Montgomery's injury puts fantasy focus on Marks - NBC Sports",
+   "news": "News: Latest on Texans' Marvin Harrison Jr., Woody Marks on Wednesday's injury report - Fort Worth Star-Telegram",
    "result": null
   },
   {
@@ -130676,7 +130676,7 @@
    "p": 0.611,
    "price": 0.57,
    "edge": 0.024,
-   "news": "News: Montgomery's injury puts fantasy focus on Marks - NBC Sports",
+   "news": "News: Latest on Texans' Marvin Harrison Jr., Woody Marks on Wednesday's injury report - Fort Worth Star-Telegram",
    "result": null
   },
   {
@@ -134109,8 +134109,8 @@
    "line": 9.5,
    "start": "2026-12-13T18:00:00Z",
    "p": 0.412,
-   "price": 0.48,
-   "edge": -0.085,
+   "price": 0.47,
+   "edge": -0.075,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -135759,8 +135759,8 @@
    "line": 8.5,
    "start": "2026-12-13T18:00:00Z",
    "p": 0.597,
-   "price": 0.47,
-   "edge": 0.11,
+   "price": 0.48,
+   "edge": 0.1,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -136721,7 +136721,7 @@
    "p": 0.429,
    "price": 0.49,
    "edge": -0.078,
-   "news": "News: Montgomery's injury puts fantasy focus on Marks - NBC Sports",
+   "news": "News: Latest on Texans' Marvin Harrison Jr., Woody Marks on Wednesday's injury report - Fort Worth Star-Telegram",
    "result": null
   },
   {
@@ -136736,7 +136736,7 @@
    "p": 0.521,
    "price": 0.52,
    "edge": -0.016,
-   "news": "News: Montgomery's injury puts fantasy focus on Marks - NBC Sports",
+   "news": "News: Latest on Texans' Marvin Harrison Jr., Woody Marks on Wednesday's injury report - Fort Worth Star-Telegram",
    "result": null
   },
   {
