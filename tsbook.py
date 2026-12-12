@@ -11,7 +11,7 @@ winning days (>= $150) of up to 50% of profit, capped at $5,000, trader keeps 90
 at $50,000. A blown funded account or failed Combine buys a new Combine. Paper fees: $109 per 20 Combine days, $149 activation.
 Backtest of the whole cycle, 2 micros both stages: net after fees +$1.8k (2024), +$0.4k (2025), +$1.3k (2026), ~10 Combines a year."""
 import json, os, threading, time, traceback
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ET = ZoneInfo("America/New_York")
@@ -59,6 +59,18 @@ def _first5(bot, today):
         if m == 570: o = b["o"]
         if m == 574: c5 = b["c"]
     return (o, c5) if o and c5 else None
+
+
+def _prior_range(bot, today):
+    """Prior day's high-low range as a fraction of its open (12/12 lab: calm prior day -> 3 micros)."""
+    try:
+        start = (date.fromisoformat(today) - timedelta(days=12)).isoformat()
+        d = bot.api("GET", bot.DATA_API, "/v2/stocks/bars", {"symbols": "QQQ", "timeframe": "1Day", "feed": "iex", "start": start, "limit": 30})
+        bs = [b for b in (d.get("bars") or {}).get("QQQ", []) if b["t"][:10] < today]
+        y = bs[-1]
+        return (y["h"] - y["l"]) / y["o"]
+    except Exception:
+        return None
 
 
 def _close(st, c, px, why, log):
@@ -112,6 +124,9 @@ def tick(bot, log):
             n = c["micros"]  # 11/06 study: 3 micros on a funded account once it has paid out and has $1,000+ profit
             if cb["kind"] == "funded" and cb.get("paid") and cb["balance"] - c["start"] > 1000:
                 n = c.get("micros_paid", 3)
+            pr = _prior_range(bot, today) if c.get("calm_micros") else None
+            if pr is not None and pr <= c.get("calm_range", 0.01):
+                n = max(n, c["calm_micros"])  # 12/12 lab: 3 micros after a calm prior day (range <= 1.0% of open)
             st["pos"] = {"side": side, "entry": e, "micros": n, "at": now.isoformat()[:16], "first5": f"{f5[0]} -> {f5[1]}"}
             st["entered"] = True; cb["days"] += 1
             if cb["kind"] == "combine" and cb["days"] % 20 == 0:
