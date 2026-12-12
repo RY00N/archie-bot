@@ -602,7 +602,7 @@ Note: v2 files are H.264 10-bit HLG in archie-bot larp-media/ (same raw URL patt
 | hourly | r489-red-ferrari.mp4 | consistent #ferrari #bmwm4 #carsofinstagram #nightlife #latenight | POSTED 12/11 2:38pm PST trial https://www.instagram.com/reel/Dg00Z__hcpz/ |
 | hourly | r490-no-friday.mp4 | why wait #vegas #hotel #mclaren #nightlife #latenight | POSTED 12/11 3:38pm PST trial https://www.instagram.com/reel/Dg07RMROg72/ |
 | hourly | r491-friday-roof.mp4 | set the tone #bmwm4 #rooftop #carsofinstagram #nightlife #latenight | POSTED 12/12 8:39am PST trial https://www.instagram.com/reel/Dg2wFvDhkh5/ |
-| hourly | r492-friday-tipoff.mp4 | had it early #lakers #nba #courtside #nightlife #latenight | queued (steady clips) |
+| hourly | r492-friday-tipoff.mp4 | had it early #lakers #nba #courtside #nightlife #latenight | POSTED 12/12 9:38am PST trial https://www.instagram.com/reel/Dg224KGRP9J/ |
 | hourly | r493-no-rush.mp4 | no rush #dinner #sushi #finedining #nightlife #latenight | queued (steady clips) |
 | hourly | r494-good-week.mp4 | good week #ferrari #bmwm4 #carsofinstagram #nightlife #latenight | queued (steady clips) |
 | hourly | r495-garage-pick.mp4 | pick one #amg #bmwm4 #carsofinstagram #nightlife #latenight | queued (steady clips) |
