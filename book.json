@@ -8176,7 +8176,7 @@
    "at": "2026-10-28T03:37:43+00:00",
    "secs": 0.0
   },
-  "props_at": "2026-12-12 19:00 PT",
+  "props_at": "2026-12-12 20:00 PT",
   "props_today": 127,
   "kalshi_props_today": 83,
   "kalshi_priced_today": 4,
@@ -8201,7 +8201,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 3
+  "kalshi_legs_today": 0
  },
  "shadow": [
   {
@@ -127358,10 +127358,10 @@
    "side": "over",
    "line": 35.5,
    "start": "2026-12-14T01:20:00Z",
-   "p": 0.423,
+   "p": 0.473,
    "price": 0.47,
-   "edge": -0.064,
-   "news": "News: Jordan Love gave 8 kids $400 each for a Christmas shopping spree; when one boy's bill hit $688, Love paid the rest - Athlon Sports",
+   "edge": -0.014,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -127376,7 +127376,7 @@
    "p": 0.527,
    "price": 0.54,
    "edge": -0.03,
-   "news": "News: Jordan Love gave 8 kids $400 each for a Christmas shopping spree; when one boy's bill hit $688, Love paid the rest - Athlon Sports",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -127509,8 +127509,8 @@
    "line": 27.5,
    "start": "2026-12-13T18:00:00Z",
    "p": 0.441,
-   "price": 0.48,
-   "edge": -0.056,
+   "price": 0.49,
+   "edge": -0.066,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -127628,10 +127628,10 @@
    "side": "over",
    "line": 28.5,
    "start": "2026-12-13T21:05:00Z",
-   "p": 0.499,
+   "p": 0.449,
    "price": 0.5,
-   "edge": -0.019,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.068,
+   "news": "News: Kurt Warner Sees Eli Manning's Rocky Rookie Start in Raiders QB Fernando Mendoza's Struggles - Pro Football Network",
    "result": null
   },
   {
@@ -127646,7 +127646,7 @@
    "p": 0.501,
    "price": 0.51,
    "edge": -0.026,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: Kurt Warner Sees Eli Manning's Rocky Rookie Start in Raiders QB Fernando Mendoza's Struggles - Pro Football Network",
    "result": null
   },
   {
@@ -127958,10 +127958,10 @@
    "side": "over",
    "line": 21.5,
    "start": "2026-12-14T01:20:00Z",
-   "p": 0.47,
+   "p": 0.52,
    "price": 0.54,
-   "edge": -0.087,
-   "news": "News: Jordan Love gave 8 kids $400 each for a Christmas shopping spree; when one boy's bill hit $688, Love paid the rest - Athlon Sports",
+   "edge": -0.037,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -127976,7 +127976,7 @@
    "p": 0.48,
    "price": 0.47,
    "edge": -0.007,
-   "news": "News: Jordan Love gave 8 kids $400 each for a Christmas shopping spree; when one boy's bill hit $688, Love paid the rest - Athlon Sports",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -128648,10 +128648,10 @@
    "side": "over",
    "line": 0.5,
    "start": "2026-12-14T01:20:00Z",
-   "p": 0.492,
+   "p": 0.542,
    "price": 0.55,
-   "edge": -0.075,
-   "news": "News: Jordan Love gave 8 kids $400 each for a Christmas shopping spree; when one boy's bill hit $688, Love paid the rest - Athlon Sports",
+   "edge": -0.025,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -128666,7 +128666,7 @@
    "p": 0.458,
    "price": 0.46,
    "edge": -0.019,
-   "news": "News: Jordan Love gave 8 kids $400 each for a Christmas shopping spree; when one boy's bill hit $688, Love paid the rest - Athlon Sports",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -129038,10 +129038,10 @@
    "side": "over",
    "line": 0.5,
    "start": "2026-12-13T21:05:00Z",
-   "p": 0.45,
+   "p": 0.4,
    "price": 0.46,
-   "edge": -0.027,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.077,
+   "news": "News: Kurt Warner Sees Eli Manning's Rocky Rookie Start in Raiders QB Fernando Mendoza's Struggles - Pro Football Network",
    "result": null
   },
   {
@@ -129056,7 +129056,7 @@
    "p": 0.55,
    "price": 0.55,
    "edge": -0.017,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: Kurt Warner Sees Eli Manning's Rocky Rookie Start in Raiders QB Fernando Mendoza's Struggles - Pro Football Network",
    "result": null
   },
   {
@@ -129488,10 +129488,10 @@
    "side": "over",
    "line": 1.5,
    "start": "2026-12-14T01:20:00Z",
-   "p": 0.55,
+   "p": 0.6,
    "price": 0.6,
-   "edge": -0.067,
-   "news": "News: Jordan Love gave 8 kids $400 each for a Christmas shopping spree; when one boy's bill hit $688, Love paid the rest - Athlon Sports",
+   "edge": -0.017,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -129506,7 +129506,7 @@
    "p": 0.4,
    "price": 0.41,
    "edge": -0.027,
-   "news": "News: Jordan Love gave 8 kids $400 each for a Christmas shopping spree; when one boy's bill hit $688, Love paid the rest - Athlon Sports",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -129848,10 +129848,10 @@
    "side": "over",
    "line": 1.5,
    "start": "2026-12-13T21:05:00Z",
-   "p": 0.452,
+   "p": 0.402,
    "price": 0.45,
-   "edge": -0.015,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.065,
+   "news": "News: Kurt Warner Sees Eli Manning's Rocky Rookie Start in Raiders QB Fernando Mendoza's Struggles - Pro Football Network",
    "result": null
   },
   {
@@ -129866,7 +129866,7 @@
    "p": 0.548,
    "price": 0.56,
    "edge": -0.029,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: Kurt Warner Sees Eli Manning's Rocky Rookie Start in Raiders QB Fernando Mendoza's Struggles - Pro Football Network",
    "result": null
   },
   {
@@ -132279,8 +132279,8 @@
    "line": 3.5,
    "start": "2026-12-13T18:00:00Z",
    "p": 0.406,
-   "price": 0.46,
-   "edge": -0.071,
+   "price": 0.45,
+   "edge": -0.061,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -132369,8 +132369,8 @@
    "line": 3.5,
    "start": "2026-12-13T18:00:00Z",
    "p": 0.488,
-   "price": 0.49,
-   "edge": -0.019,
+   "price": 0.48,
+   "edge": -0.009,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -134754,8 +134754,8 @@
    "line": 1.5,
    "start": "2026-12-13T18:00:00Z",
    "p": 0.55,
-   "price": 0.61,
-   "edge": -0.077,
+   "price": 0.6,
+   "edge": -0.067,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -136539,8 +136539,8 @@
    "line": 9.5,
    "start": "2026-12-13T18:00:00Z",
    "p": 0.482,
-   "price": 0.51,
-   "edge": -0.045,
+   "price": 0.52,
+   "edge": -0.055,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -137618,10 +137618,10 @@
    "side": "over",
    "line": 4.5,
    "start": "2026-12-13T21:05:00Z",
-   "p": 0.542,
+   "p": 0.492,
    "price": 0.54,
-   "edge": -0.015,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.065,
+   "news": "News: Kurt Warner Sees Eli Manning's Rocky Rookie Start in Raiders QB Fernando Mendoza's Struggles - Pro Football Network",
    "result": null
   },
   {
@@ -137636,7 +137636,7 @@
    "p": 0.458,
    "price": 0.47,
    "edge": -0.029,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: Kurt Warner Sees Eli Manning's Rocky Rookie Start in Raiders QB Fernando Mendoza's Struggles - Pro Football Network",
    "result": null
   },
   {
@@ -138894,8 +138894,8 @@
    "line": 24.5,
    "start": "2026-12-13T21:25:00Z",
    "p": 0.498,
-   "price": 0.5,
-   "edge": -0.02,
+   "price": 0.51,
+   "edge": -0.029,
    "news": "News: Emanuel Wilson (shoulder) off injury report for Week 14 - FantasyPros",
    "result": null
   },
