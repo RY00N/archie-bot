@@ -8210,23 +8210,23 @@
    "secs": 0.0
   },
   "props_at": "2026-12-13 16:00 PT",
-  "props_today": 445,
-  "kalshi_props_today": 152,
+  "props_today": 448,
+  "kalshi_props_today": 154,
   "kalshi_priced_today": 13,
   "books_on_kalshi_props": {
-   "AN Consensus": 151,
-   "AN Open": 152,
-   "BetMGM": 117,
-   "BetRivers": 108,
-   "Caesars": 135,
-   "DraftKings": 145,
+   "AN Consensus": 153,
+   "AN Open": 154,
+   "BetMGM": 118,
+   "BetRivers": 110,
+   "Caesars": 137,
+   "DraftKings": 147,
    "FanDuel": 43,
-   "Fanatics": 133,
+   "Fanatics": 135,
    "Hard Rock Bet": 24,
-   "Parx": 122,
-   "Pinnacle": 109,
-   "Sleeper": 96,
-   "Underdog": 152,
+   "Parx": 124,
+   "Pinnacle": 110,
+   "Sleeper": 127,
+   "Underdog": 154,
    "Unibet": 41,
    "bet365": 150
   },
@@ -124094,8 +124094,8 @@
    "line": 1.5,
    "start": "2026-12-14T00:00:00Z",
    "p": 0.46,
-   "price": 0.5,
-   "edge": -0.057,
+   "price": 0.48,
+   "edge": -0.037,
    "news": "News: Max Strus reveals he enjoys watching the Cavaliers struggle this season - BasketNews.com SAS has allowed bench guards 7% fewer threes than average (likely on him: Dylan Harper, Jordan McLaughlin); Carter Bryant can switch onto him (SAS allowed guards 15% fewer threes with him playing; he plays tonight); Dylan Harper can switch onto him (SAS allowed guards 11% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -124109,8 +124109,8 @@
    "line": 1.5,
    "start": "2026-12-14T00:00:00Z",
    "p": 0.49,
-   "price": 0.51,
-   "edge": -0.037,
+   "price": 0.53,
+   "edge": -0.057,
    "news": "News: Max Strus reveals he enjoys watching the Cavaliers struggle this season - BasketNews.com SAS has allowed bench guards 7% fewer threes than average (likely on him: Dylan Harper, Jordan McLaughlin); Carter Bryant can switch onto him (SAS allowed guards 15% fewer threes with him playing; he plays tonight); Dylan Harper can switch onto him (SAS allowed guards 11% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -124214,8 +124214,8 @@
    "line": 2.5,
    "start": "2026-12-14T00:00:00Z",
    "p": 0.262,
-   "price": 0.39,
-   "edge": -0.145,
+   "price": 0.4,
+   "edge": -0.155,
    "news": "News: Spurs' Devin Vassell Doesn't Hold Back On Slumps Before Celtics - Yardbarker Stephon Castle is out: Devin Vassell hit the over in 0/2 games without him vs 16/38 with him.",
    "result": null
   },
@@ -124259,8 +124259,8 @@
    "line": 2.5,
    "start": "2026-12-14T00:00:00Z",
    "p": 0.434,
-   "price": 0.46,
-   "edge": -0.043,
+   "price": 0.47,
+   "edge": -0.053,
    "news": "Injury report: Day-To-Day: Champagnie is questionable for Wednesday's game against the Raptors due to left hamstring tightness.",
    "result": null
   },
@@ -124289,8 +124289,8 @@
    "line": 2.5,
    "start": "2026-12-14T00:00:00Z",
    "p": 0.56,
-   "price": 0.6,
-   "edge": -0.057,
+   "price": 0.59,
+   "edge": -0.047,
    "news": "Injury report: Questionable: Injury/Illness - Left Hip Contusion (official NBA report)",
    "result": null
   },
@@ -125354,8 +125354,8 @@
    "line": 3.5,
    "start": "2026-12-14T00:00:00Z",
    "p": 0.383,
-   "price": 0.48,
-   "edge": -0.114,
+   "price": 0.49,
+   "edge": -0.124,
    "news": "News: Spurs' Devin Vassell Doesn't Hold Back On Slumps Before Celtics - Yardbarker Stephon Castle is out: Devin Vassell hit the over in 0/2 games without him vs 11/38 with him.",
    "result": null
   },
@@ -125369,8 +125369,8 @@
    "line": 3.5,
    "start": "2026-12-14T00:00:00Z",
    "p": 0.567,
-   "price": 0.53,
-   "edge": 0.02,
+   "price": 0.52,
+   "edge": 0.03,
    "news": "News: Spurs' Devin Vassell Doesn't Hold Back On Slumps Before Celtics - Yardbarker Stephon Castle is out: Devin Vassell hit the under in 2/2 games without him vs 27/38 with him.",
    "result": null
   },
@@ -125384,8 +125384,8 @@
    "line": 3.5,
    "start": "2026-12-14T00:00:00Z",
    "p": 0.325,
-   "price": 0.4,
-   "edge": -0.092,
+   "price": 0.43,
+   "edge": -0.122,
    "news": "Injury report: Questionable: Injury/Illness - Left Hip Contusion (official NBA report)",
    "result": null
   },
@@ -125399,8 +125399,8 @@
    "line": 3.5,
    "start": "2026-12-14T00:00:00Z",
    "p": 0.595,
-   "price": 0.63,
-   "edge": -0.051,
+   "price": 0.62,
+   "edge": -0.041,
    "news": "Injury report: Questionable: Injury/Illness - Left Hip Contusion (official NBA report)",
    "result": null
   },
@@ -128653,10 +128653,10 @@
    "side": "over",
    "line": 29.5,
    "start": "2026-12-14T01:20:00Z",
-   "p": 0.501,
+   "p": 0.451,
    "price": 0.51,
-   "edge": -0.026,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.076,
+   "news": "News: Inside Josh Allen\u2019s stunning struggles \u2014 and how he can be fixed - New York Post",
    "result": null
   },
   {
@@ -128671,7 +128671,7 @@
    "p": 0.499,
    "price": 0.5,
    "edge": -0.019,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: Inside Josh Allen\u2019s stunning struggles \u2014 and how he can be fixed - New York Post",
    "result": null
   },
   {
@@ -129283,10 +129283,10 @@
    "side": "over",
    "line": 19.5,
    "start": "2026-12-14T01:20:00Z",
-   "p": 0.543,
+   "p": 0.493,
    "price": 0.54,
-   "edge": -0.014,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.064,
+   "news": "News: Inside Josh Allen\u2019s stunning struggles \u2014 and how he can be fixed - New York Post",
    "result": null
   },
   {
@@ -129301,7 +129301,7 @@
    "p": 0.457,
    "price": 0.47,
    "edge": -0.03,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: Inside Josh Allen\u2019s stunning struggles \u2014 and how he can be fixed - New York Post",
    "result": null
   },
   {
@@ -129973,10 +129973,10 @@
    "side": "over",
    "line": 0.5,
    "start": "2026-12-14T01:20:00Z",
-   "p": 0.475,
+   "p": 0.425,
    "price": 0.53,
-   "edge": -0.072,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.122,
+   "news": "News: Inside Josh Allen\u2019s stunning struggles \u2014 and how he can be fixed - New York Post",
    "result": null
   },
   {
@@ -129991,7 +129991,7 @@
    "p": 0.525,
    "price": 0.48,
    "edge": 0.028,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: Inside Josh Allen\u2019s stunning struggles \u2014 and how he can be fixed - New York Post",
    "result": null
   },
   {
@@ -130813,10 +130813,10 @@
    "side": "over",
    "line": 1.5,
    "start": "2026-12-14T01:20:00Z",
-   "p": 0.44,
+   "p": 0.39,
    "price": 0.44,
-   "edge": -0.017,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.067,
+   "news": "News: Inside Josh Allen\u2019s stunning struggles \u2014 and how he can be fixed - New York Post",
    "result": null
   },
   {
@@ -130831,7 +130831,7 @@
    "p": 0.56,
    "price": 0.57,
    "edge": -0.027,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: Inside Josh Allen\u2019s stunning struggles \u2014 and how he can be fixed - New York Post",
    "result": null
   },
   {
@@ -139903,10 +139903,10 @@
    "side": "over",
    "line": 6.5,
    "start": "2026-12-14T01:20:00Z",
-   "p": 0.574,
-   "price": 0.52,
-   "edge": 0.037,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "p": 0.524,
+   "price": 0.53,
+   "edge": -0.023,
+   "news": "News: Inside Josh Allen\u2019s stunning struggles \u2014 and how he can be fixed - New York Post",
    "result": null
   },
   {
@@ -139919,9 +139919,9 @@
    "line": 6.5,
    "start": "2026-12-14T01:20:00Z",
    "p": 0.426,
-   "price": 0.49,
-   "edge": -0.081,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "price": 0.48,
+   "edge": -0.071,
+   "news": "News: Inside Josh Allen\u2019s stunning struggles \u2014 and how he can be fixed - New York Post",
    "result": null
   },
   {
@@ -142859,8 +142859,8 @@
    "line": 2.5,
    "start": "2026-12-15T01:15:00Z",
    "p": 0.505,
-   "price": 0.57,
-   "edge": -0.082,
+   "price": 0.56,
+   "edge": -0.072,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
