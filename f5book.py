@@ -58,6 +58,18 @@ def _first5(bot, sym, today):
     return (o, c5) if o and c5 else None
 
 
+def _prior_loc(bot, sym, today):
+    """Where the last full session closed in its high-low range (0 = low, 1 = high); None if unknown (12/13 lab)."""
+    try:
+        start = (date.fromisoformat(today) - timedelta(days=12)).isoformat()
+        d = bot.api("GET", bot.DATA_API, "/v2/stocks/bars", {"symbols": sym, "timeframe": "1Day", "feed": "iex", "start": start, "limit": 30})
+        bs = [b for b in (d.get("bars") or {}).get(sym, []) if b["t"][:10] < today]
+        y = bs[-1]; rng = y["h"] - y["l"]
+        return (y["c"] - y["l"]) / rng if rng > 0 else None
+    except Exception:
+        return None
+
+
 def _prior_selloff(bot, sym, today, c):
     """True if the last full session fell selloff_drop%+ and closed in the bottom selloff_loc of its range (12/10 lab)."""
     try:
@@ -150,11 +162,16 @@ def tick(bot, log):
             p.update({"state": "closing", "close_id": od["id"], "why": "profit kept" if why == "stop" and px > p["entry"] else why})
     if not st["entered"] and c["entry_min"] <= m < c["entry_min"] + 10 and now.second >= 3:
         cash = c["book_start"] + st.get("realized_total", 0)
+        F5 = {}
         for lg in c["legs"]:
-            f5 = _first5(bot, lg["sym"], today)
+            F5[lg["sym"]] = _first5(bot, lg["sym"], today)
+            if not F5[lg["sym"]] and m < c["entry_min"] + 2:
+                save(st); return  # the 9:34 bar may still be on its way: retry
+        left = cash  # cash account: the legs together can't spend more than the book
+        n_rest = sum(1 for lg in c["legs"] if lg["sym"] != "QQQ" and F5.get(lg["sym"]) and F5[lg["sym"]][1] > F5[lg["sym"]][0])
+        for lg in c["legs"]:
+            f5 = F5[lg["sym"]]
             if not f5:
-                if m < c["entry_min"] + 2:
-                    save(st); return  # the 9:34 bar may still be on its way: retry
                 st["skipped"][lg["sym"]] = "no 9:30/9:34 bar"; continue
             up = f5[1] > f5[0]; sym = lg["up"] if up else lg["down"]
             if not sym:
@@ -162,12 +179,19 @@ def tick(bot, log):
             fm = c.get("fomc_mult", 1) if (lg["sym"] == "QQQ" and today in c.get("fomc_days", [])) else 1  # 12/09 lab: Fed decision days half size
             if lg["sym"] == "QQQ" and c.get("selloff_mult") and _prior_selloff(bot, "QQQ", today, c):
                 fm *= c["selloff_mult"]  # 12/10 lab: day after a 2%+ drop that closed at the lows, half size
-            usd = round(cash * lg["frac"] * fm, 2)  # dollar orders: Alpaca buys fractional shares, so a $150 leg can hold MSFT
+            if lg["sym"] == "QQQ" and c.get("close_hi_mult"):
+                loc = _prior_loc(bot, "QQQ", today)  # 12/13 lab: prior day closed in its top 20% -> x1.25, else x0.95
+                if loc is not None:
+                    fm *= c["close_hi_mult"] if loc >= c.get("close_hi_loc", 0.8) else c.get("close_lo_mult", 1)
+            usd = cash * lg["frac"] * fm
+            if lg["sym"] != "QQQ":
+                usd = min(usd, left / max(n_rest, 1)); n_rest -= 1  # stock legs share what the QQQ leg left
+            usd = round(max(0, min(usd, left)), 2)  # dollar orders: Alpaca buys fractional shares, so a $150 leg can hold MSFT
             if usd < 1:
                 st["skipped"][lg["sym"]] = f"book too small (${usd})"; continue
             od = bot.trade("POST", "/v2/orders", body={"symbol": sym, "notional": f"{usd:.2f}", "side": "buy", "type": "market",
                                                         "time_in_force": "day"})
-            qty = usd
+            qty = usd; left -= usd
             st["open"][lg["sym"]] = {"state": "pending", "order_id": od["id"], "symbol": sym, "side": "up" if up else "down",
                                     "usd": usd, "qty": 0, "stop_pct": lg["stop"], "trail_pct": lg["trail"], "be_pct": lg.get("be"), "exit_min": lg.get("exit", c["flat_min"]), "at": now.isoformat()[:16],
                                     "first5": f"{f5[0]} -> {f5[1]}"}
