@@ -8210,12 +8210,12 @@
    "secs": 0.0
   },
   "props_at": "2026-12-13 01:00 PT",
-  "props_today": 3777,
-  "kalshi_props_today": 901,
+  "props_today": 3776,
+  "kalshi_props_today": 904,
   "kalshi_priced_today": 112,
   "books_on_kalshi_props": {
-   "AN Consensus": 896,
-   "AN Open": 897,
+   "AN Consensus": 899,
+   "AN Open": 900,
    "BetMGM": 505,
    "BetRivers": 462,
    "Caesars": 821,
@@ -8225,10 +8225,10 @@
    "Hard Rock Bet": 340,
    "Parx": 648,
    "Pinnacle": 619,
-   "Sleeper": 876,
-   "Underdog": 901,
+   "Sleeper": 878,
+   "Underdog": 904,
    "Unibet": 121,
-   "bet365": 865
+   "bet365": 868
   },
   "data_files": [
    "mlb.sqlite",
@@ -122939,8 +122939,8 @@
    "line": 2.5,
    "start": "2026-12-13T20:00:00Z",
    "p": 0.549,
-   "price": 0.49,
-   "edge": 0.042,
+   "price": 0.5,
+   "edge": 0.032,
    "news": "Injury report: Questionable: Rest (official NBA report) BKN has allowed starting forwards 6% fewer threes than average (likely on him: Noah Clowney, Julius Randle); Terance Mann can switch onto him (BKN allowed forwards 40% fewer threes with him playing; he plays tonight); Drake Powell can switch onto him (BKN allowed forwards 17% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -123119,8 +123119,8 @@
    "line": 1.5,
    "start": "2026-12-13T22:00:00Z",
    "p": 0.567,
-   "price": 0.56,
-   "edge": -0.01,
+   "price": 0.55,
+   "edge": -0.0,
    "news": "Injury report: Day-To-Day: Huerter (calf) is questionable for Wednesday's game against the Grizzlies. Cade Cunningham is out: Kevin Huerter hit the under in 12/16 games without him vs 15/22 with him; IND has allowed starting guards 9% more threes than average (likely on him: Andrew Nembhard, Aaron Nesmith); Obi Toppin can switch onto him (IND allowed guards 10% fewer threes with him playing; he plays tonight); Ben Sheppard can switch onto him (IND allowed guards 10% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -123224,8 +123224,8 @@
    "line": 1.5,
    "start": "2026-12-13T22:00:00Z",
    "p": 0.471,
-   "price": 0.63,
-   "edge": -0.175,
+   "price": 0.62,
+   "edge": -0.165,
    "news": "Injury report: Questionable:  (official NBA report) Ben Sheppard is out: Tyrese Haliburton hit the over in 16/24 games without him vs 14/16 with him; DET's G Cade Cunningham is out, an easier matchup; DET has allowed starting guards 4% more threes than average (likely on him: Daniss Jenkins, Isaiah Joe); Chaz Lanier can switch onto him (DET allowed guards 10% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -123239,8 +123239,8 @@
    "line": 1.5,
    "start": "2026-12-13T22:00:00Z",
    "p": 0.439,
-   "price": 0.4,
-   "edge": 0.022,
+   "price": 0.39,
+   "edge": 0.032,
    "news": "Injury report: Questionable:  (official NBA report) Ben Sheppard is out: Tyrese Haliburton hit the under in 8/24 games without him vs 2/16 with him; DET's G Cade Cunningham is out, an easier matchup; DET has allowed starting guards 4% more threes than average (likely on him: Daniss Jenkins, Isaiah Joe); Chaz Lanier can switch onto him (DET allowed guards 10% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -123389,8 +123389,8 @@
    "line": 1.5,
    "start": "2026-12-13T23:00:00Z",
    "p": 0.348,
-   "price": 0.39,
-   "edge": -0.059,
+   "price": 0.38,
+   "edge": -0.048,
    "news": "News: Bulls beat Magic 106-101 as Matas Buzelis admits defensive struggles - \u61c2\u7403\u5e1d Caleb Wilson is out: Matas Buzelis hit the under in 4/15 games without him vs 3/9 with him; HOU has allowed starting forwards 25% fewer threes than average (likely on him: Kevin Durant, Jabari Smith Jr.); Bogdan Bogdanovic can switch onto him (HOU allowed forwards 28% fewer threes with him playing; he plays tonight); Marcus Smart can switch onto him (HOU allowed forwards 24% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -123854,8 +123854,8 @@
    "line": 2.5,
    "start": "2026-12-14T00:00:00Z",
    "p": 0.463,
-   "price": 0.58,
-   "edge": -0.134,
+   "price": 0.57,
+   "edge": -0.124,
    "news": "Injury report: Day-To-Day: Champagnie is questionable for Wednesday's game against the Raptors due to left hamstring tightness.",
    "result": null
   },
@@ -123944,8 +123944,8 @@
    "line": 1.5,
    "start": "2026-12-14T02:00:00Z",
    "p": 0.532,
-   "price": 0.6,
-   "edge": -0.085,
+   "price": 0.59,
+   "edge": -0.075,
    "news": "SAC has allowed bench forwards 4% more threes than average (likely on him: Keegan Murray, Precious Achiuwa); Leaky Black can switch onto him (SAC allowed forwards 23% fewer threes with him playing; he plays tonight); De'Andre Hunter can switch onto him (SAC allowed forwards 17% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -123959,8 +123959,8 @@
    "line": 1.5,
    "start": "2026-12-14T02:00:00Z",
    "p": 0.468,
-   "price": 0.5,
-   "edge": -0.049,
+   "price": 0.48,
+   "edge": -0.029,
    "news": "SAC has allowed bench forwards 4% more threes than average (likely on him: Keegan Murray, Precious Achiuwa); Leaky Black can switch onto him (SAC allowed forwards 23% fewer threes with him playing; he plays tonight); De'Andre Hunter can switch onto him (SAC allowed forwards 17% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -124079,8 +124079,8 @@
    "line": 0.5,
    "start": "2026-12-14T02:00:00Z",
    "p": 0.748,
-   "price": 0.76,
-   "edge": -0.025,
+   "price": 0.77,
+   "edge": -0.034,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -124499,8 +124499,8 @@
    "line": 3.5,
    "start": "2026-12-13T22:00:00Z",
    "p": 0.58,
-   "price": 0.56,
-   "edge": 0.003,
+   "price": 0.55,
+   "edge": 0.013,
    "news": "Injury report: Day-To-Day: Huerter (calf) is questionable for Wednesday's game against the Grizzlies. Cade Cunningham is out: Kevin Huerter hit the under in 13/16 games without him vs 16/22 with him; Ebuka Okorie is out: Kevin Huerter hit the under in 9/12 games without him vs 5/6 with him; IND has allowed starting guards 6% more assists than average (likely on him: Andrew Nembhard, Aaron Nesmith).",
    "result": null
   },
@@ -125504,8 +125504,8 @@
    "line": 24.5,
    "start": "2026-12-14T02:00:00Z",
    "p": 0.576,
-   "price": 0.51,
-   "edge": 0.049,
+   "price": 0.52,
+   "edge": 0.039,
    "news": "Zach LaVine is out: Darius Acuff Jr. hit the over in 5/8 games without him vs 7/16 with him; NOP has allowed starting guards 22% more points than average.",
    "result": null
   },
@@ -125774,8 +125774,8 @@
    "line": 3.5,
    "start": "2026-12-13T22:00:00Z",
    "p": 0.515,
-   "price": 0.53,
-   "edge": -0.032,
+   "price": 0.52,
+   "edge": -0.022,
    "news": "Injury report: Day-To-Day: Huerter (calf) is questionable for Wednesday's game against the Grizzlies. Cade Cunningham is out: Kevin Huerter hit the over in 7/16 games without him vs 7/22 with him; Ebuka Okorie is out: Kevin Huerter hit the over in 5/12 games without him vs 1/6 with him; IND has allowed starting guards 1% fewer rebounds than average (likely on him: Andrew Nembhard, Aaron Nesmith); Aaron Nesmith can switch onto him (IND allowed guards 18% fewer rebounds with him playing; he plays tonight); T.J. McConnell can switch onto him (IND allowed guards 17% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -125789,8 +125789,8 @@
    "line": 3.5,
    "start": "2026-12-13T22:00:00Z",
    "p": 0.405,
-   "price": 0.5,
-   "edge": -0.112,
+   "price": 0.49,
+   "edge": -0.102,
    "news": "Injury report: Day-To-Day: Huerter (calf) is questionable for Wednesday's game against the Grizzlies. Cade Cunningham is out: Kevin Huerter hit the under in 9/16 games without him vs 15/22 with him; Ebuka Okorie is out: Kevin Huerter hit the under in 7/12 games without him vs 5/6 with him; IND has allowed starting guards 1% fewer rebounds than average (likely on him: Andrew Nembhard, Aaron Nesmith); Aaron Nesmith can switch onto him (IND allowed guards 18% fewer rebounds with him playing; he plays tonight); T.J. McConnell can switch onto him (IND allowed guards 17% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -127364,8 +127364,8 @@
    "line": 19.5,
    "start": "2026-12-13T18:00:00Z",
    "p": 0.461,
-   "price": 0.44,
-   "edge": 0.004,
+   "price": 0.45,
+   "edge": -0.006,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -127484,8 +127484,8 @@
    "line": 22.5,
    "start": "2026-12-13T18:00:00Z",
    "p": 0.491,
-   "price": 0.47,
-   "edge": 0.004,
+   "price": 0.48,
+   "edge": -0.006,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -127543,10 +127543,10 @@
    "side": "over",
    "line": 19.5,
    "start": "2026-12-13T21:25:00Z",
-   "p": 0.538,
+   "p": 0.588,
    "price": 0.52,
-   "edge": 0.001,
-   "news": "News: Matthew Stafford (elbow) off injury report for Sunday - FantasyPros",
+   "edge": 0.051,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -127561,7 +127561,7 @@
    "p": 0.412,
    "price": 0.49,
    "edge": -0.095,
-   "news": "News: Matthew Stafford (elbow) off injury report for Sunday - FantasyPros",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -128353,10 +128353,10 @@
    "side": "over",
    "line": 0.5,
    "start": "2026-12-13T21:25:00Z",
-   "p": 0.492,
+   "p": 0.542,
    "price": 0.59,
-   "edge": -0.115,
-   "news": "News: Matthew Stafford (elbow) off injury report for Sunday - FantasyPros",
+   "edge": -0.065,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -128371,7 +128371,7 @@
    "p": 0.458,
    "price": 0.42,
    "edge": 0.021,
-   "news": "News: Matthew Stafford (elbow) off injury report for Sunday - FantasyPros",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -129163,10 +129163,10 @@
    "side": "over",
    "line": 1.5,
    "start": "2026-12-13T21:25:00Z",
-   "p": 0.378,
+   "p": 0.428,
    "price": 0.37,
-   "edge": -0.008,
-   "news": "News: Matthew Stafford (elbow) off injury report for Sunday - FantasyPros",
+   "edge": 0.042,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -129181,7 +129181,7 @@
    "p": 0.572,
    "price": 0.64,
    "edge": -0.084,
-   "news": "News: Matthew Stafford (elbow) off injury report for Sunday - FantasyPros",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -129539,8 +129539,8 @@
    "line": 4.5,
    "start": "2026-12-13T18:00:00Z",
    "p": 0.508,
-   "price": 0.53,
-   "edge": -0.039,
+   "price": 0.52,
+   "edge": -0.029,
    "news": "News: Falcons wide receiver Drake London says he needs to \u201celevate everything\u201d as Atlanta looks to turn its season around. On Dukes & Bell, London discusses the team\u2019s struggles, the imp",
    "result": null
   },
@@ -131684,8 +131684,8 @@
    "line": 1.5,
    "start": "2026-12-13T18:00:00Z",
    "p": 0.413,
-   "price": 0.4,
-   "edge": -0.004,
+   "price": 0.41,
+   "edge": -0.014,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -132299,8 +132299,8 @@
    "line": 1.5,
    "start": "2026-12-13T21:05:00Z",
    "p": 0.558,
-   "price": 0.59,
-   "edge": -0.049,
+   "price": 0.58,
+   "edge": -0.039,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -132704,8 +132704,8 @@
    "line": 0.5,
    "start": "2026-12-13T21:25:00Z",
    "p": 0.509,
-   "price": 0.57,
-   "edge": -0.078,
+   "price": 0.56,
+   "edge": -0.068,
    "news": "News: Tutu Atwell (illness) cleared to play Sunday - FantasyPros Davante Adams is out: Tutu Atwell hit the over in 1/2 games without him vs 7/9 with him.",
    "result": null
   },
@@ -133424,8 +133424,8 @@
    "line": 2.5,
    "start": "2026-12-13T21:25:00Z",
    "p": 0.483,
-   "price": 0.52,
-   "edge": -0.054,
+   "price": 0.53,
+   "edge": -0.064,
    "news": "News: Dec 7, 2026; Seattle, Washington, USA; Seattle Seahawks tight end AJ Barner (88) carries the ball against Dallas Cowboys defensive tackle Otito Ogbonnia (91) during the second quar",
    "result": null
   },
@@ -137203,10 +137203,10 @@
    "side": "over",
    "line": 1.5,
    "start": "2026-12-13T21:25:00Z",
-   "p": 0.446,
+   "p": 0.496,
    "price": 0.41,
-   "edge": 0.019,
-   "news": "News: Matthew Stafford (elbow) off injury report for Sunday - FantasyPros",
+   "edge": 0.069,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -137221,7 +137221,7 @@
    "p": 0.504,
    "price": 0.6,
    "edge": -0.113,
-   "news": "News: Matthew Stafford (elbow) off injury report for Sunday - FantasyPros",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -137459,8 +137459,8 @@
    "line": 15.5,
    "start": "2026-12-13T18:00:00Z",
    "p": 0.415,
-   "price": 0.49,
-   "edge": -0.092,
+   "price": 0.48,
+   "edge": -0.082,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
