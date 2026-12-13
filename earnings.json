@@ -1,27 +1,21 @@
 {
- "updated": "2026-12-11T03:11:57+00:00",
+ "updated": "2026-12-12T18:07:42+00:00",
  "window": [
-  "2026-12-10",
-  "2026-12-31"
+  "2026-12-12",
+  "2027-01-02"
  ],
  "symbols": {
-  "COST": {
-   "date": "2026-12-10",
-   "hour": "amc",
-   "eps_est": 5.0201,
-   "trading_days": 0
-  },
   "MU": {
    "date": "2026-12-17",
    "hour": "amc",
    "eps_est": 39.3915,
-   "trading_days": 5
+   "trading_days": 4
   },
   "ORCL": {
    "date": "2026-12-14",
    "hour": "amc",
    "eps_est": 1.9338,
-   "trading_days": 2
+   "trading_days": 1
   }
  }
 }
