@@ -8212,21 +8212,10 @@
   "props_at": "2026-12-13 19:00 PT",
   "props_today": 120,
   "kalshi_props_today": 61,
-  "kalshi_priced_today": 4,
+  "kalshi_priced_today": 0,
   "books_on_kalshi_props": {
-   "AN Consensus": 61,
-   "AN Open": 61,
-   "BetMGM": 39,
-   "BetRivers": 49,
-   "Caesars": 47,
-   "DraftKings": 53,
-   "Fanatics": 49,
-   "Parx": 49,
-   "Pinnacle": 33,
    "Sleeper": 60,
-   "Underdog": 61,
-   "Unibet": 22,
-   "bet365": 61
+   "Underdog": 61
   },
   "data_files": [
    "mlb.sqlite",
@@ -143232,8 +143221,8 @@
    "line": 9.5,
    "start": "2026-12-15T01:15:00Z",
    "p": 0.497,
-   "price": 0.5,
-   "edge": -0.021,
+   "price": 0.49,
+   "edge": -0.01,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -143352,8 +143341,8 @@
    "line": 9.5,
    "start": "2026-12-15T01:15:00Z",
    "p": 0.51,
-   "price": 0.52,
-   "edge": -0.027,
+   "price": 0.51,
+   "edge": -0.017,
    "news": "News: Will Trevor Lawrence play against the Pittsburgh Steelers today? Latest injury update on the Jacksonville - The Times of India",
    "result": null
   },
