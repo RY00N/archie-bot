@@ -109,10 +109,17 @@ def tick(bot, log):
     if p:
         px = _px(bot); p["price"] = px; adv = p["side"] * (px - p["entry"])
         p["worst"] = min(p.get("worst", 0), adv)
+        pk = p.get("peak_px", p["entry"]); pk = max(pk, px) if p["side"] > 0 else min(pk, px); p["peak_px"] = pk
+        trail_hit = False
+        if c.get("trail_after") and p["side"] * (pk - p["entry"]) >= p["entry"] * c["trail_after"] / 100:  # 12/14 lab: trail 0.5% once +1.15%
+            tstop = pk * (1 - p["side"] * c["trail_pct"] / 100); p["trail_stop"] = round(tstop, 2)
+            trail_hit = p["side"] * (px - tstop) <= 0
         if cb["balance"] + adv * c["k"] * p["micros"] <= cb["floor"]:
             _close(st, c, px, "max loss hit", log)
         elif adv <= -p["entry"] * c["stop_pct"] / 100:
             _close(st, c, px, "stop", log)
+        elif trail_hit:
+            _close(st, c, px, "trail stop", log)
         elif adv >= p["entry"] * c["tp_pct"] / 100:
             _close(st, c, px, "target", log)
         elif m >= c["flat_min"]:

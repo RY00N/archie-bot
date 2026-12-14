@@ -349,6 +349,8 @@
       "2026-12-24": 775
     },
     "calm_micros": 3,
-    "calm_range": 0.01
+    "calm_range": 0.01,
+    "trail_after": 1.15,
+    "trail_pct": 0.5
   }
 }
