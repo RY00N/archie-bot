@@ -351,6 +351,8 @@
     "calm_micros": 3,
     "calm_range": 0.01,
     "trail_after": 1.15,
-    "trail_pct": 0.5
+    "trail_pct": 0.5,
+    "lock_after": 0.8,
+    "lock_to": 0.2
   }
 }

@@ -114,6 +114,9 @@ def tick(bot, log):
         if c.get("trail_after") and p["side"] * (pk - p["entry"]) >= p["entry"] * c["trail_after"] / 100:  # 12/14 lab: trail 0.5% once +1.15%
             tstop = pk * (1 - p["side"] * c["trail_pct"] / 100); p["trail_stop"] = round(tstop, 2)
             trail_hit = p["side"] * (px - tstop) <= 0
+        if c.get("lock_after") and p["side"] * (pk - p["entry"]) >= p["entry"] * c["lock_after"] / 100:  # 12/14 lab: stop to -0.2% once +0.8%
+            lstop = p["entry"] * (1 - p["side"] * c["lock_to"] / 100); p["lock_stop"] = round(lstop, 2)
+            if p["side"] * (px - lstop) <= 0: trail_hit = True
         if cb["balance"] + adv * c["k"] * p["micros"] <= cb["floor"]:
             _close(st, c, px, "max loss hit", log)
         elif adv <= -p["entry"] * c["stop_pct"] / 100:
