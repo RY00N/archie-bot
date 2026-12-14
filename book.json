@@ -8210,12 +8210,12 @@
    "secs": 0.0
   },
   "props_at": "2026-12-13 17:00 PT",
-  "props_today": 336,
-  "kalshi_props_today": 101,
+  "props_today": 335,
+  "kalshi_props_today": 100,
   "kalshi_priced_today": 12,
   "books_on_kalshi_props": {
-   "AN Consensus": 101,
-   "AN Open": 101,
+   "AN Consensus": 100,
+   "AN Open": 100,
    "BetMGM": 76,
    "BetRivers": 67,
    "Caesars": 87,
@@ -8225,10 +8225,10 @@
    "Hard Rock Bet": 24,
    "Parx": 82,
    "Pinnacle": 61,
-   "Sleeper": 97,
-   "Underdog": 101,
+   "Sleeper": 96,
+   "Underdog": 100,
    "Unibet": 33,
-   "bet365": 99
+   "bet365": 98
   },
   "data_files": [
    "mlb.sqlite",
@@ -130169,8 +130169,8 @@
    "line": 0.5,
    "start": "2026-12-14T01:20:00Z",
    "p": 0.521,
-   "price": 0.48,
-   "edge": 0.024,
+   "price": 0.47,
+   "edge": 0.034,
    "news": "News: Inside Josh Allen\u2019s stunning struggles \u2014 and how he can be fixed - New York Post",
    "result": null
   },
@@ -132134,8 +132134,8 @@
    "line": 4.5,
    "start": "2026-12-14T01:20:00Z",
    "p": 0.365,
-   "price": 0.4,
-   "edge": -0.052,
+   "price": 0.41,
+   "edge": -0.062,
    "news": "News: DJ Moore is proving to be a sore loser with wild claims after Patriots sweep the Bills - Musket Fire",
    "result": null
   },
@@ -141524,8 +141524,8 @@
    "line": 94.5,
    "start": "2026-12-14T01:20:00Z",
    "p": 0.515,
-   "price": 0.47,
-   "edge": 0.028,
+   "price": 0.5,
+   "edge": -0.002,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -141539,8 +141539,8 @@
    "line": 94.5,
    "start": "2026-12-14T01:20:00Z",
    "p": 0.485,
-   "price": 0.54,
-   "edge": -0.072,
+   "price": 0.53,
+   "edge": -0.062,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -142694,8 +142694,8 @@
    "line": 0.5,
    "start": "2026-12-15T01:15:00Z",
    "p": 0.569,
-   "price": 0.65,
-   "edge": -0.097,
+   "price": 0.64,
+   "edge": -0.087,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -142709,8 +142709,8 @@
    "line": 0.5,
    "start": "2026-12-15T01:15:00Z",
    "p": 0.431,
-   "price": 0.38,
-   "edge": 0.035,
+   "price": 0.39,
+   "edge": 0.024,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
