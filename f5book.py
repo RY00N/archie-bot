@@ -15,8 +15,8 @@ STATE = os.path.join(HERE, "f5book-state.json")
 DEFAULTS = {"enabled": True, "book_start": 1500, "entry_min": 575, "flat_min": 955,
             "legs": [{"sym": "QQQ", "up": "TQQQ", "down": "SQQQ", "frac": 0.7, "stop": 2.1, "trail": 3.6, "exit": 870, "be": 2.4},
                      {"sym": "MSFT", "up": "MSFT", "down": None, "frac": 0.1, "stop": 1.0, "trail": 99},
-                     {"sym": "GOOGL", "up": "GOOGL", "down": None, "frac": 0.1, "stop": 1.0, "trail": 1.5},
-                     {"sym": "NFLX", "up": "NFLX", "down": None, "frac": 0.1, "stop": 1.0, "trail": 1.5}]}
+                     {"sym": "GOOGL", "up": "GOOGL", "down": None, "frac": 0.1, "stop": 1.0, "trail": 1.3},
+                     {"sym": "NFLX", "up": "NFLX", "down": None, "frac": 0.1, "stop": 1.0, "trail": 1.3}]}
 _last = globals().get("_last") or {"paper": None}
 
 
