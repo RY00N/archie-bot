@@ -8209,7 +8209,7 @@
    "at": "2026-10-28T03:37:43+00:00",
    "secs": 0.0
   },
-  "props_at": "2026-12-13 18:00 PT",
+  "props_at": "2026-12-13 19:00 PT",
   "props_today": 120,
   "kalshi_props_today": 61,
   "kalshi_priced_today": 4,
@@ -8223,7 +8223,7 @@
    "Fanatics": 49,
    "Parx": 49,
    "Pinnacle": 33,
-   "Sleeper": 59,
+   "Sleeper": 60,
    "Underdog": 61,
    "Unibet": 22,
    "bet365": 61
@@ -8234,7 +8234,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 1
+  "kalshi_legs_today": 0
  },
  "shadow": [
   {
@@ -142632,8 +142632,8 @@
    "line": 32.5,
    "start": "2026-12-15T01:15:00Z",
    "p": 0.427,
-   "price": 0.53,
-   "edge": -0.12,
+   "price": 0.52,
+   "edge": -0.11,
    "news": "News: Will Trevor Lawrence play against the Pittsburgh Steelers today? Latest injury update on the Jacksonville - The Times of India",
    "result": null
   },
