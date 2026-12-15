@@ -8341,18 +8341,18 @@
    "at": "2026-10-28T03:37:43+00:00",
    "secs": 0.0
   },
-  "props_at": "2026-12-14 18:00 PT",
+  "props_at": "2026-12-14 19:00 PT",
   "props_today": 349,
   "kalshi_props_today": 209,
   "kalshi_priced_today": 8,
   "books_on_kalshi_props": {
-   "AN Consensus": 208,
+   "AN Consensus": 207,
    "AN Open": 209,
    "BetMGM": 131,
    "BetRivers": 167,
    "Caesars": 169,
    "DraftKings": 185,
-   "FanDuel": 170,
+   "FanDuel": 166,
    "Fanatics": 167,
    "Parx": 167,
    "Pinnacle": 98,
@@ -8367,7 +8367,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 11
+  "kalshi_legs_today": 4
  },
  "shadow": [
   {
@@ -124120,8 +124120,8 @@
    "line": 0.5,
    "start": "2026-12-15T03:00:00Z",
    "p": 0.381,
-   "price": 0.37,
-   "edge": -0.005,
+   "price": 0.38,
+   "edge": -0.015,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -134410,8 +134410,8 @@
    "line": 1.5,
    "start": "2026-12-15T03:00:00Z",
    "p": 0.321,
-   "price": 0.36,
-   "edge": -0.055,
+   "price": 0.37,
+   "edge": -0.065,
    "news": "NOP has allowed starting forwards 9% fewer steals than average.",
    "result": null
   },
