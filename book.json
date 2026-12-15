@@ -8341,7 +8341,7 @@
    "at": "2026-10-28T03:37:43+00:00",
    "secs": 0.0
   },
-  "props_at": "2026-12-14 19:00 PT",
+  "props_at": "2026-12-14 20:00 PT",
   "props_today": 118,
   "kalshi_props_today": 75,
   "kalshi_priced_today": 3,
@@ -8356,10 +8356,10 @@
    "Fanatics": 60,
    "Parx": 56,
    "Pinnacle": 35,
-   "Sleeper": 74,
+   "Sleeper": 72,
    "Underdog": 75,
    "Unibet": 8,
-   "bet365": 75
+   "bet365": 74
   },
   "data_files": [
    "mlb.sqlite",
@@ -8367,7 +8367,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 4
+  "kalshi_legs_today": 0
  },
  "shadow": [
   {
