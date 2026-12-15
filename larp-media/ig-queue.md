@@ -626,7 +626,7 @@ Note: v2 files are H.264 10-bit HLG in archie-bot larp-media/ (same raw URL patt
 | hourly | r513-garage-run.mp4 | gas covered #bmwm4 #amg #carsofinstagram #nightlife #latenight | POSTED 12/15 10:38am PST trial https://www.instagram.com/reel/Dg-sJAshuQB/ |
 | hourly | r514-checkout.mp4 | late checkout #vegas #hotel #mclaren #nightlife #latenight | POSTED 12/15 11:38am PST trial https://www.instagram.com/reel/Dg-y9hwh8uZ/ |
 | hourly | r515-short-week.mp4 | short week #bmwm4 #rooftop #carsofinstagram #nightlife #latenight | POSTED 12/15 12:39pm PST trial https://www.instagram.com/reel/Dg-587txa6S/ |
-| hourly | r516-before-warmups.mp4 | before warmups #lakers #nba #courtside #nightlife #latenight | queued (steady clips) |
+| hourly | r516-before-warmups.mp4 | before warmups #lakers #nba #courtside #nightlife #latenight | POSTED 12/15 1:38pm PST trial https://www.instagram.com/reel/Dg_AvDhpa5o/ |
 | hourly | r517-omakase.mp4 | omakase #dinner #sushi #finedining #nightlife #latenight | queued (steady clips) |
 | hourly | r518-keys-warm.mp4 | keys warm #ferrari #bmwm4 #carsofinstagram #nightlife #latenight | queued (steady clips) |
 | hourly | r519-set-the-pace.mp4 | set the pace #bmwm4 #tunnel #carsofinstagram #nightlife #latenight | queued (steady clips) |
