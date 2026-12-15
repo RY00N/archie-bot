@@ -364,6 +364,14 @@ def step(bot, log):
         mult *= c["tiny_f5_mult"]; why += f" (first 5 min moved only {fm:.2f}%, size x{c['tiny_f5_mult']})"  # 12/08 lab
     if c.get("fomc_mult") and not _shares(c) and today in c.get("fomc_days", []):
         mult *= c["fomc_mult"]; why += f" (Fed decision day, size x{c['fomc_mult']})"  # 12/09 lab
+    if not _shares(c) and side > 0 and c.get("call_mult"):  # 12/15 lab: calls x0.95
+        mult *= c["call_mult"]; why += f" (call, size x{c['call_mult']})"
+    if not _shares(c) and side < 0 and c.get("put_high_mult"):  # 12/15 lab: puts x1.1 only while the book sits at its high
+        cum = pk = 0.0
+        for h in st.get("history", []):
+            cum += h.get("pnl", 0) or 0; pk = max(pk, cum)
+        if cum >= pk:
+            mult *= c["put_high_mult"]; why += f" (book at its high, put size x{c['put_high_mult']})"
     unit = 1 if _shares(c) else 100
     qty = int(c["size"] * mult // (ask * unit)) if ask > 0 else 0
     if _shares(c) and ask > 0:  # 10/23: shares mode puts the whole $1k book in each trade (backtest: +78% in 2024-25, dd 9%)
