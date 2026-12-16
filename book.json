@@ -8407,7 +8407,7 @@
    "at": "2026-10-28T03:37:43+00:00",
    "secs": 0.0
   },
-  "props_at": "2026-12-15 20:00 PT",
+  "props_at": "2026-12-15 21:00 PT",
   "props_today": 118,
   "kalshi_props_today": 62,
   "kalshi_priced_today": 3,
@@ -8434,7 +8434,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 2
+  "kalshi_legs_today": 0
  },
  "shadow": [
   {
@@ -129302,8 +129302,8 @@
    "line": 29.5,
    "start": "2026-12-17T00:00:00Z",
    "p": 0.527,
-   "price": 0.55,
-   "edge": -0.04,
+   "price": 0.54,
+   "edge": -0.03,
    "news": "minutes trending up (we project 29, his last 5 avg 31 vs 27 over 15).",
    "result": null
   },
@@ -129557,8 +129557,8 @@
    "line": 3.5,
    "start": "2026-12-17T00:00:00Z",
    "p": 0.53,
-   "price": 0.6,
-   "edge": -0.087,
+   "price": 0.59,
+   "edge": -0.077,
    "news": "CHA has allowed starting forwards 5% fewer rebounds than average (likely on him: Brandon Miller, Moussa Diabate); Coby White can switch onto him (CHA allowed forwards 9% fewer rebounds with him playing; he plays tonight); Grant Williams can switch onto him (CHA allowed forwards 9% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -129617,8 +129617,8 @@
    "line": 5.5,
    "start": "2026-12-17T00:00:00Z",
    "p": 0.41,
-   "price": 0.44,
-   "edge": -0.047,
+   "price": 0.43,
+   "edge": -0.037,
    "news": "CHA has allowed starting forwards 5% fewer rebounds than average (likely on him: Brandon Miller, Moussa Diabate); Coby White can switch onto him (CHA allowed forwards 9% fewer rebounds with him playing; he plays tonight); Grant Williams can switch onto him (CHA allowed forwards 9% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
