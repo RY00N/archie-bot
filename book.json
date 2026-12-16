@@ -8408,13 +8408,10 @@
    "secs": 0.0
   },
   "props_at": "2026-12-15 21:00 PT",
-  "props_today": 118,
-  "kalshi_props_today": 62,
+  "props_today": 0,
+  "kalshi_props_today": 0,
   "kalshi_priced_today": 0,
-  "books_on_kalshi_props": {
-   "Sleeper": 62,
-   "Underdog": 62
-  },
+  "books_on_kalshi_props": {},
   "data_files": [
    "mlb.sqlite",
    "nba.sqlite",
@@ -129124,8 +129121,8 @@
    "line": 1.5,
    "start": "2026-12-17T00:00:00Z",
    "p": 0.335,
-   "price": 0.32,
-   "edge": -0.0,
+   "price": 0.31,
+   "edge": 0.01,
    "news": "CHA has allowed bench guards 4% fewer threes than average (likely on him: Grayson Allen, Sion James); Dennis Schroder can switch onto him (CHA allowed guards 19% fewer threes with him playing; he is out tonight); Grayson Allen can switch onto him (CHA allowed guards 12% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -129139,8 +129136,8 @@
    "line": 1.5,
    "start": "2026-12-17T00:00:00Z",
    "p": 0.665,
-   "price": 0.78,
-   "edge": -0.127,
+   "price": 0.75,
+   "edge": -0.098,
    "news": "CHA has allowed bench guards 4% fewer threes than average (likely on him: Grayson Allen, Sion James); Dennis Schroder can switch onto him (CHA allowed guards 19% fewer threes with him playing; he is out tonight); Grayson Allen can switch onto him (CHA allowed guards 12% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -129169,8 +129166,8 @@
    "line": 1.5,
    "start": "2026-12-17T00:00:00Z",
    "p": 0.508,
-   "price": 0.54,
-   "edge": -0.049,
+   "price": 0.52,
+   "edge": -0.029,
    "news": "News: Max Strus Says He Loves Watching Cavs Struggle in New Video After Being Traded to Clippers - Bleacher Report CHA has allowed bench guards 4% fewer threes than average (likely on him: Grayson Allen, Sion James); Dennis Schroder can switch onto him (CHA allowed guards 19% fewer threes with him playing; he is out tonight); Grayson Allen can switch onto him (CHA allowed guards 12% fewer threes with him playing; he plays tonight).",
    "result": null
   },
