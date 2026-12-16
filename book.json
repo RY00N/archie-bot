@@ -8541,24 +8541,24 @@
   },
   "props_at": "2026-12-16 04:00 PT",
   "props_today": 1423,
-  "kalshi_props_today": 648,
+  "kalshi_props_today": 660,
   "kalshi_priced_today": 12,
   "books_on_kalshi_props": {
-   "AN Consensus": 645,
-   "AN Open": 648,
+   "AN Consensus": 657,
+   "AN Open": 660,
    "BetMGM": 145,
    "BetRivers": 391,
-   "Caesars": 569,
-   "DraftKings": 554,
-   "FanDuel": 567,
-   "Fanatics": 457,
+   "Caesars": 581,
+   "DraftKings": 566,
+   "FanDuel": 579,
+   "Fanatics": 462,
    "Parx": 391,
    "Pinnacle": 132,
-   "Sleeper": 646,
-   "Underdog": 648,
+   "Sleeper": 656,
+   "Underdog": 660,
    "Unibet": 4,
-   "bet365": 641,
-   "theScore Bet (ex-ESPN BET)": 463
+   "bet365": 653,
+   "theScore Bet (ex-ESPN BET)": 469
   },
   "data_files": [
    "mlb.sqlite",
@@ -119866,7 +119866,7 @@
    "p": 0.457,
    "price": 0.53,
    "edge": -0.09,
-   "news": "News: Warriors' struggles raise questions about Yaxel Lendeborg, Draymond Green on-court fit | Dubs Talk - BVM Sports IND has allowed starting forwards 5% more threes than average (likely on him: Jalen Slawson, Pascal Siakam); Andrew Nembhard can switch onto him (IND allowed forwards 24% fewer threes with him playing; he plays tonight); Larry Nance Jr. can switch onto him (IND allowed forwards 18% fewer threes with him playing; he plays tonight).",
+   "news": "News: Warriors' struggles raise questions about Yaxel Lendeborg, Draymond Green on-court fit | Dubs Talk - Yahoo Sports IND has allowed starting forwards 5% more threes than average (likely on him: Jalen Slawson, Pascal Siakam); Andrew Nembhard can switch onto him (IND allowed forwards 24% fewer threes with him playing; he plays tonight); Larry Nance Jr. can switch onto him (IND allowed forwards 18% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -119881,7 +119881,7 @@
    "p": 0.493,
    "price": 0.48,
    "edge": -0.004,
-   "news": "News: Warriors' struggles raise questions about Yaxel Lendeborg, Draymond Green on-court fit | Dubs Talk - BVM Sports IND has allowed starting forwards 5% more threes than average (likely on him: Jalen Slawson, Pascal Siakam); Andrew Nembhard can switch onto him (IND allowed forwards 24% fewer threes with him playing; he plays tonight); Larry Nance Jr. can switch onto him (IND allowed forwards 18% fewer threes with him playing; he plays tonight).",
+   "news": "News: Warriors' struggles raise questions about Yaxel Lendeborg, Draymond Green on-court fit | Dubs Talk - Yahoo Sports IND has allowed starting forwards 5% more threes than average (likely on him: Jalen Slawson, Pascal Siakam); Andrew Nembhard can switch onto him (IND allowed forwards 24% fewer threes with him playing; he plays tonight); Larry Nance Jr. can switch onto him (IND allowed forwards 18% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -120809,8 +120809,8 @@
    "line": 0.5,
    "start": "2026-12-17T01:00:00Z",
    "p": 0.454,
-   "price": 0.55,
-   "edge": -0.113,
+   "price": 0.52,
+   "edge": -0.083,
    "news": "MEM's F Cameron Boozer is out, an easier matchup; MEM's F Jerami Grant is out, an easier matchup; MEM has allowed starting forwards 5% fewer threes than average (likely on him: Cedric Coward, Kris Murray); Quinten Post can switch onto him (MEM allowed forwards 33% fewer threes with him playing; he plays tonight); Ty Jerome can switch onto him (MEM allowed forwards 13% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -121634,8 +121634,8 @@
    "line": 1.5,
    "start": "2026-12-17T00:00:00Z",
    "p": 0.608,
-   "price": 0.59,
-   "edge": 0.001,
+   "price": 0.58,
+   "edge": 0.011,
    "news": "DET's F Paul Reed is out, an easier matchup; DET has allowed starting forwards 13% fewer threes than average (likely on him: Duncan Robinson, John Collins); Chaz Lanier can switch onto him (DET allowed forwards 11% fewer threes with him playing; he plays tonight); Ronald Holland II can switch onto him (DET allowed forwards 11% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -121829,8 +121829,8 @@
    "line": 1.5,
    "start": "2026-12-17T01:00:00Z",
    "p": 0.446,
-   "price": 0.38,
-   "edge": 0.05,
+   "price": 0.39,
+   "edge": 0.039,
    "news": "Jalen Williams is out: Shai Gilgeous-Alexander hit the under in 15/33 games without him vs 2/7 with him; Cason Wallace is out: Shai Gilgeous-Alexander hit the under in 16/37 games without him vs 1/3 with him; SAC's G Zach LaVine is out, an easier matchup; SAC has allowed starting guards 22% more threes than average (likely on him: Darius Acuff Jr., Malik Monk); Domantas Sabonis can switch onto him (SAC allowed guards 16% fewer threes with him playing; he plays tonight); Darius Acuff Jr. can switch onto him (SAC allowed guards 12% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -121859,8 +121859,8 @@
    "line": 2.5,
    "start": "2026-12-17T01:00:00Z",
    "p": 0.441,
-   "price": 0.46,
-   "edge": -0.036,
+   "price": 0.45,
+   "edge": -0.026,
    "news": "Zach LaVine is out: Darius Acuff Jr. hit the under in 3/8 games without him vs 7/17 with him; OKC has allowed starting guards 13% more threes than average (likely on him: Shai Gilgeous-Alexander, Jared McCain); Ajay Mitchell can switch onto him (OKC allowed guards 22% fewer threes with him playing; he plays tonight); Josh Dix can switch onto him (OKC allowed guards 17% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -122219,8 +122219,8 @@
    "line": 2.5,
    "start": "2026-12-17T01:00:00Z",
    "p": 0.515,
-   "price": 0.66,
-   "edge": -0.161,
+   "price": 0.65,
+   "edge": -0.151,
    "news": "Caleb Wilson is out: Matas Buzelis hit the under in 9/17 games without him vs 6/9 with him; UTA's F Lauri Markkanen is out, an easier matchup.",
    "result": null
   },
@@ -122896,7 +122896,7 @@
    "p": 0.473,
    "price": 0.56,
    "edge": -0.104,
-   "news": "News: Warriors' struggles raise questions about Yaxel Lendeborg, Draymond Green on-court fit | Dubs Talk - BVM Sports IND has allowed starting forwards 1% more assists than average (likely on him: Jalen Slawson, Pascal Siakam); Larry Nance Jr. can switch onto him (IND allowed forwards 15% fewer assists with him playing; he plays tonight); Braden Smith can switch onto him (IND allowed forwards 12% fewer assists with him playing; he plays tonight).",
+   "news": "News: Warriors' struggles raise questions about Yaxel Lendeborg, Draymond Green on-court fit | Dubs Talk - Yahoo Sports IND has allowed starting forwards 1% more assists than average (likely on him: Jalen Slawson, Pascal Siakam); Larry Nance Jr. can switch onto him (IND allowed forwards 15% fewer assists with him playing; he plays tonight); Braden Smith can switch onto him (IND allowed forwards 12% fewer assists with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -122911,7 +122911,7 @@
    "p": 0.477,
    "price": 0.45,
    "edge": 0.01,
-   "news": "News: Warriors' struggles raise questions about Yaxel Lendeborg, Draymond Green on-court fit | Dubs Talk - BVM Sports IND has allowed starting forwards 1% more assists than average (likely on him: Jalen Slawson, Pascal Siakam); Larry Nance Jr. can switch onto him (IND allowed forwards 15% fewer assists with him playing; he plays tonight); Braden Smith can switch onto him (IND allowed forwards 12% fewer assists with him playing; he plays tonight).",
+   "news": "News: Warriors' struggles raise questions about Yaxel Lendeborg, Draymond Green on-court fit | Dubs Talk - Yahoo Sports IND has allowed starting forwards 1% more assists than average (likely on him: Jalen Slawson, Pascal Siakam); Larry Nance Jr. can switch onto him (IND allowed forwards 15% fewer assists with him playing; he plays tonight); Braden Smith can switch onto him (IND allowed forwards 12% fewer assists with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -123944,8 +123944,8 @@
    "line": 24.5,
    "start": "2026-12-17T00:30:00Z",
    "p": 0.442,
-   "price": 0.48,
-   "edge": -0.055,
+   "price": 0.49,
+   "edge": -0.065,
    "news": "BKN has allowed starting forwards 4% more pra than average (likely on him: Noah Clowney, Michael Porter Jr.); Terance Mann can switch onto him (BKN allowed forwards 13% fewer pra with him playing; he plays tonight); Keon Ellis can switch onto him (BKN allowed forwards 10% fewer pra with him playing; he plays tonight); minutes trending up (we project 27, his last 5 avg 29 vs 24 over 15).",
    "result": null
   },
@@ -124109,8 +124109,8 @@
    "line": 29.5,
    "start": "2026-12-17T00:00:00Z",
    "p": 0.525,
-   "price": 0.54,
-   "edge": -0.032,
+   "price": 0.55,
+   "edge": -0.042,
    "news": "CHA has allowed starting guards 3% fewer pra than average (likely on him: Grayson Allen, Sion James); Grayson Allen can switch onto him (CHA allowed guards 15% fewer pra with him playing; he plays tonight); Dennis Schroder can switch onto him (CHA allowed guards 11% fewer pra with him playing; he is out tonight).",
    "result": null
   },
@@ -124394,8 +124394,8 @@
    "line": 24.5,
    "start": "2026-12-17T01:00:00Z",
    "p": 0.566,
-   "price": 0.49,
-   "edge": 0.059,
+   "price": 0.48,
+   "edge": 0.069,
    "news": "Caleb Wilson is out: Matas Buzelis hit the over in 8/17 games without him vs 3/9 with him; UTA's F Lauri Markkanen is out, an easier matchup; minutes trending down (we project 28, his last 5 avg 27 vs 30 over 15).",
    "result": null
   },
@@ -124409,8 +124409,8 @@
    "line": 24.5,
    "start": "2026-12-17T01:00:00Z",
    "p": 0.424,
-   "price": 0.52,
-   "edge": -0.113,
+   "price": 0.53,
+   "edge": -0.123,
    "news": "Caleb Wilson is out: Matas Buzelis hit the under in 9/17 games without him vs 6/9 with him; UTA's F Lauri Markkanen is out, an easier matchup; minutes trending down (we project 28, his last 5 avg 27 vs 30 over 15).",
    "result": null
   },
@@ -124424,8 +124424,8 @@
    "line": 29.5,
    "start": "2026-12-17T01:00:00Z",
    "p": 0.508,
-   "price": 0.51,
-   "edge": -0.019,
+   "price": 0.52,
+   "edge": -0.029,
    "news": "CHI has allowed starting guards 2% more pra than average (likely on him: Tre Jones, Josh Giddey).",
    "result": null
   },
@@ -124439,8 +124439,8 @@
    "line": 29.5,
    "start": "2026-12-17T01:00:00Z",
    "p": 0.492,
-   "price": 0.5,
-   "edge": -0.026,
+   "price": 0.49,
+   "edge": -0.015,
    "news": "CHI has allowed starting guards 2% more pra than average (likely on him: Tre Jones, Josh Giddey).",
    "result": null
   },
@@ -125716,7 +125716,7 @@
    "p": 0.426,
    "price": 0.48,
    "edge": -0.071,
-   "news": "News: Warriors' struggles raise questions about Yaxel Lendeborg, Draymond Green on-court fit | Dubs Talk - BVM Sports IND has allowed starting forwards 4% more rebounds than average (likely on him: Jalen Slawson, Pascal Siakam); Larry Nance Jr. can switch onto him (IND allowed forwards 9% fewer rebounds with him playing; he plays tonight).",
+   "news": "News: Warriors' struggles raise questions about Yaxel Lendeborg, Draymond Green on-court fit | Dubs Talk - Yahoo Sports IND has allowed starting forwards 4% more rebounds than average (likely on him: Jalen Slawson, Pascal Siakam); Larry Nance Jr. can switch onto him (IND allowed forwards 9% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -125731,7 +125731,7 @@
    "p": 0.524,
    "price": 0.53,
    "edge": -0.023,
-   "news": "News: Warriors' struggles raise questions about Yaxel Lendeborg, Draymond Green on-court fit | Dubs Talk - BVM Sports IND has allowed starting forwards 4% more rebounds than average (likely on him: Jalen Slawson, Pascal Siakam); Larry Nance Jr. can switch onto him (IND allowed forwards 9% fewer rebounds with him playing; he plays tonight).",
+   "news": "News: Warriors' struggles raise questions about Yaxel Lendeborg, Draymond Green on-court fit | Dubs Talk - Yahoo Sports IND has allowed starting forwards 4% more rebounds than average (likely on him: Jalen Slawson, Pascal Siakam); Larry Nance Jr. can switch onto him (IND allowed forwards 9% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -125804,8 +125804,8 @@
    "line": 5.5,
    "start": "2026-12-17T00:00:00Z",
    "p": 0.455,
-   "price": 0.49,
-   "edge": -0.052,
+   "price": 0.5,
+   "edge": -0.062,
    "news": "GSW has allowed starting forwards 5% fewer rebounds than average (likely on him: Yaxel Lendeborg, Draymond Green); Gui Santos can switch onto him (GSW allowed forwards 16% fewer rebounds with him playing; he plays tonight); LJ Cryer can switch onto him (GSW allowed forwards 15% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -125819,8 +125819,8 @@
    "line": 5.5,
    "start": "2026-12-17T00:00:00Z",
    "p": 0.545,
-   "price": 0.52,
-   "edge": 0.008,
+   "price": 0.51,
+   "edge": 0.018,
    "news": "GSW has allowed starting forwards 5% fewer rebounds than average (likely on him: Yaxel Lendeborg, Draymond Green); Gui Santos can switch onto him (GSW allowed forwards 16% fewer rebounds with him playing; he plays tonight); LJ Cryer can switch onto him (GSW allowed forwards 15% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -126464,8 +126464,8 @@
    "line": 3.5,
    "start": "2026-12-17T01:30:00Z",
    "p": 0.551,
-   "price": 0.53,
-   "edge": 0.004,
+   "price": 0.52,
+   "edge": 0.014,
    "news": "HOU has allowed starting guards 25% fewer rebounds than average (likely on him: Amen Thompson, Marcus Smart); Fred VanVleet can switch onto him (HOU allowed guards 14% fewer rebounds with him playing; he plays tonight); Marcus Smart can switch onto him (HOU allowed guards 8% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -127934,8 +127934,8 @@
    "line": 4.5,
    "start": "2026-12-18T01:15:00Z",
    "p": 0.461,
-   "price": 0.42,
-   "edge": 0.024,
+   "price": 0.43,
+   "edge": 0.014,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
