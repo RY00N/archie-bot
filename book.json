@@ -8412,7 +8412,7 @@
   "kalshi_props_today": 62,
   "kalshi_priced_today": 0,
   "books_on_kalshi_props": {
-   "Sleeper": 50,
+   "Sleeper": 62,
    "Underdog": 62
   },
   "data_files": [
@@ -129289,8 +129289,8 @@
    "line": 29.5,
    "start": "2026-12-17T00:00:00Z",
    "p": 0.527,
-   "price": 0.54,
-   "edge": -0.03,
+   "price": 0.53,
+   "edge": -0.02,
    "news": "minutes trending up (we project 29, his last 5 avg 31 vs 27 over 15).",
    "result": null
   },
