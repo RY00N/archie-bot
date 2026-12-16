@@ -8410,23 +8410,10 @@
   "props_at": "2026-12-15 21:00 PT",
   "props_today": 118,
   "kalshi_props_today": 62,
-  "kalshi_priced_today": 3,
+  "kalshi_priced_today": 0,
   "books_on_kalshi_props": {
-   "AN Consensus": 62,
-   "AN Open": 62,
-   "BetMGM": 39,
-   "BetRivers": 50,
-   "Caesars": 52,
-   "DraftKings": 54,
-   "FanDuel": 54,
-   "Fanatics": 49,
-   "Parx": 50,
-   "Pinnacle": 34,
    "Sleeper": 50,
-   "Underdog": 62,
-   "Unibet": 9,
-   "bet365": 62,
-   "theScore Bet (ex-ESPN BET)": 41
+   "Underdog": 62
   },
   "data_files": [
    "mlb.sqlite",
@@ -129272,8 +129259,8 @@
    "line": 1.5,
    "start": "2026-12-17T00:00:00Z",
    "p": 0.435,
-   "price": 0.43,
-   "edge": -0.012,
+   "price": 0.46,
+   "edge": -0.042,
    "news": "CHA has allowed bench guards 3% fewer assists than average (likely on him: Grayson Allen, Sion James); Grayson Allen can switch onto him (CHA allowed guards 13% fewer assists with him playing; he plays tonight); Christian Anderson can switch onto him (CHA allowed guards 11% fewer assists with him playing; he plays tonight).",
    "result": null
   },
