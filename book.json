@@ -8539,7 +8539,7 @@
    "at": "2026-10-28T03:37:43+00:00",
    "secs": 0.0
   },
-  "props_at": "2026-12-16 17:00 PT",
+  "props_at": "2026-12-16 18:00 PT",
   "props_today": 677,
   "kalshi_props_today": 380,
   "kalshi_priced_today": 10,
@@ -8566,7 +8566,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 15
+  "kalshi_legs_today": 6
  },
  "shadow": [
   {
@@ -120869,8 +120869,8 @@
    "line": 1.5,
    "start": "2026-12-17T02:30:00Z",
    "p": 0.595,
-   "price": 0.7,
-   "edge": -0.12,
+   "price": 0.69,
+   "edge": -0.11,
    "news": "Injury report: Day-To-Day: Thybulle (back) is listed as questionable for Wednesday's game versus New Orleans. MIN's G LaMelo Ball is out, an easier matchup; MIN has allowed starting guards 6% fewer threes than average (likely on him: Bones Hyland, Ayo Dosunmu); Donte DiVincenzo can switch onto him (MIN allowed guards 14% fewer threes with him playing; he is out tonight); Jaylen Clark can switch onto him (MIN allowed guards 14% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -120899,8 +120899,8 @@
    "line": 1.5,
    "start": "2026-12-17T02:30:00Z",
    "p": 0.625,
-   "price": 0.65,
-   "edge": -0.041,
+   "price": 0.63,
+   "edge": -0.021,
    "news": "MIN's G LaMelo Ball is out, an easier matchup; MIN has allowed starting guards 6% fewer threes than average (likely on him: Bones Hyland, Ayo Dosunmu); Donte DiVincenzo can switch onto him (MIN allowed guards 14% fewer threes with him playing; he is out tonight); Jaylen Clark can switch onto him (MIN allowed guards 14% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -121394,8 +121394,8 @@
    "line": 1.5,
    "start": "2026-12-17T01:30:00Z",
    "p": 0.647,
-   "price": 0.62,
-   "edge": 0.011,
+   "price": 0.63,
+   "edge": 0.001,
    "news": "MIL's F Jaime Jaquez Jr. is out, an easier matchup; MIL has allowed starting forwards 22% more threes than average (likely on him: Pete Nance, Ousmane Dieng); Myles Turner can switch onto him (MIL allowed forwards 16% fewer threes with him playing; he is out tonight); AJ Green can switch onto him (MIL allowed forwards 12% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -121529,8 +121529,8 @@
    "line": 1.5,
    "start": "2026-12-17T01:30:00Z",
    "p": 0.628,
-   "price": 0.63,
-   "edge": -0.018,
+   "price": 0.62,
+   "edge": -0.008,
    "news": "HOU has allowed bench guards 6% fewer threes than average (likely on him: Marcus Smart, Reed Sheppard); Fred VanVleet can switch onto him (HOU allowed guards 8% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -125609,8 +125609,8 @@
    "line": 2.5,
    "start": "2026-12-17T02:30:00Z",
    "p": 0.614,
-   "price": 0.65,
-   "edge": -0.052,
+   "price": 0.64,
+   "edge": -0.042,
    "news": "MIN has allowed starting centers 17% more blocks than average (likely on him: Rudy Gobert); Joan Beringer can switch onto him (MIN allowed centers 16% fewer blocks with him playing; he is out tonight).",
    "result": null
   },
@@ -126494,8 +126494,8 @@
    "line": 19.5,
    "start": "2026-12-17T01:30:00Z",
    "p": 0.417,
-   "price": 0.48,
-   "edge": -0.08,
+   "price": 0.47,
+   "edge": -0.07,
    "news": "Injury report: Day-To-Day: VanVleet (rest) is out for Tuesday's game against Toronto. MIL has allowed starting guards 0% fewer pra than average (likely on him: Tyler Herro, Brayden Burries); Jaime Jaquez Jr. can switch onto him (MIL allowed guards 8% fewer pra with him playing; he is out tonight).",
    "result": null
   },
@@ -126509,8 +126509,8 @@
    "line": 19.5,
    "start": "2026-12-17T01:30:00Z",
    "p": 0.503,
-   "price": 0.55,
-   "edge": -0.064,
+   "price": 0.54,
+   "edge": -0.054,
    "news": "Injury report: Day-To-Day: VanVleet (rest) is out for Tuesday's game against Toronto. MIL has allowed starting guards 0% fewer pra than average (likely on him: Tyler Herro, Brayden Burries); Jaime Jaquez Jr. can switch onto him (MIL allowed guards 8% fewer pra with him playing; he is out tonight).",
    "result": null
   },
@@ -128219,8 +128219,8 @@
    "line": 24.5,
    "start": "2026-12-17T02:30:00Z",
    "p": 0.462,
-   "price": 0.59,
-   "edge": -0.145,
+   "price": 0.58,
+   "edge": -0.135,
    "news": "MIN's G LaMelo Ball is out, an easier matchup; MIN has allowed starting guards 8% fewer points than average (likely on him: Bones Hyland, Ayo Dosunmu).",
    "result": null
   },
@@ -128249,8 +128249,8 @@
    "line": 9.5,
    "start": "2026-12-17T02:30:00Z",
    "p": 0.538,
-   "price": 0.53,
-   "edge": -0.009,
+   "price": 0.52,
+   "edge": 0.001,
    "news": "MIN's G LaMelo Ball is out, an easier matchup; MIN has allowed starting guards 8% fewer points than average (likely on him: Bones Hyland, Ayo Dosunmu).",
    "result": null
   },
@@ -130364,8 +130364,8 @@
    "line": 3.5,
    "start": "2026-12-17T02:30:00Z",
    "p": 0.546,
-   "price": 0.58,
-   "edge": -0.051,
+   "price": 0.57,
+   "edge": -0.041,
    "news": "MIN has allowed starting forwards 8% fewer rebounds than average (likely on him: Trey Lyles, Jaden McDaniels); Jaylen Clark can switch onto him (MIN allowed forwards 10% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -130484,8 +130484,8 @@
    "line": 5.5,
    "start": "2026-12-17T02:30:00Z",
    "p": 0.519,
-   "price": 0.55,
-   "edge": -0.048,
+   "price": 0.54,
+   "edge": -0.038,
    "news": "LAL has allowed starting forwards 5% fewer rebounds than average (likely on him: Ziaire Williams, Jake LaRavia).",
    "result": null
   },
@@ -130499,8 +130499,8 @@
    "line": 5.5,
    "start": "2026-12-17T02:30:00Z",
    "p": 0.481,
-   "price": 0.46,
-   "edge": 0.004,
+   "price": 0.47,
+   "edge": -0.006,
    "news": "LAL has allowed starting forwards 5% fewer rebounds than average (likely on him: Ziaire Williams, Jake LaRavia).",
    "result": null
   },
@@ -133079,8 +133079,8 @@
    "line": 1.5,
    "start": "2026-12-17T01:30:00Z",
    "p": 0.658,
-   "price": 0.66,
-   "edge": -0.018,
+   "price": 0.67,
+   "edge": -0.027,
    "news": "HOU has allowed starting guards 5% more steals than average (likely on him: Amen Thompson, Marcus Smart).",
    "result": null
   },
