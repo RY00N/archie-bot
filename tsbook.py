@@ -137,6 +137,8 @@ def tick(bot, log):
             pr = _prior_range(bot, today) if c.get("calm_micros") else None
             if pr is not None and pr <= c.get("calm_range", 0.01):
                 n = max(n, c["calm_micros"])  # 12/12 lab: 3 micros after a calm prior day (range <= 1.0% of open)
+            if today in c.get("fomc_days", []):  # 12/17 lab: Fed decision days 1 micro (+1 after a calm prior day)
+                n = c.get("fomc_micros", 1) + (1 if (pr is not None and pr <= c.get("calm_range", 0.01)) else 0)
             st["pos"] = {"side": side, "entry": e, "micros": n, "at": now.isoformat()[:16], "first5": f"{f5[0]} -> {f5[1]}"}
             st["entered"] = True; cb["days"] += 1
             if cb["kind"] == "combine" and cb["days"] % 20 == 0:
