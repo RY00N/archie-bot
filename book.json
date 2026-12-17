@@ -8540,13 +8540,10 @@
    "secs": 0.0
   },
   "props_at": "2026-12-16 19:00 PT",
-  "props_today": 110,
-  "kalshi_props_today": 59,
+  "props_today": 0,
+  "kalshi_props_today": 0,
   "kalshi_priced_today": 0,
-  "books_on_kalshi_props": {
-   "Sleeper": 59,
-   "Underdog": 59
-  },
+  "books_on_kalshi_props": {},
   "data_files": [
    "mlb.sqlite",
    "nba.sqlite",
@@ -133981,8 +133978,8 @@
    "line": 0.5,
    "start": "2026-12-18T01:15:00Z",
    "p": 0.529,
-   "price": 0.57,
-   "edge": -0.058,
+   "price": 0.58,
+   "edge": -0.068,
    "news": "Injury report: Questionable: Coach Jim Harbaugh said that Herbert (concussion) remains in concussion protocol as of Monday, Alex Insdorf of Bolt Beat reports.",
    "result": null
   },
@@ -133996,8 +133993,8 @@
    "line": 0.5,
    "start": "2026-12-18T01:15:00Z",
    "p": 0.391,
-   "price": 0.44,
-   "edge": -0.066,
+   "price": 0.43,
+   "edge": -0.056,
    "news": "Injury report: Questionable: Coach Jim Harbaugh said that Herbert (concussion) remains in concussion protocol as of Monday, Alex Insdorf of Bolt Beat reports.",
    "result": null
   },
@@ -134221,8 +134218,8 @@
    "line": 2.5,
    "start": "2026-12-18T01:15:00Z",
    "p": 0.521,
-   "price": 0.57,
-   "edge": -0.066,
+   "price": 0.56,
+   "edge": -0.056,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -134326,8 +134323,8 @@
    "line": 2.5,
    "start": "2026-12-18T01:15:00Z",
    "p": 0.327,
-   "price": 0.39,
-   "edge": -0.08,
+   "price": 0.38,
+   "edge": -0.069,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -134446,8 +134443,8 @@
    "line": 99.5,
    "start": "2026-12-18T01:15:00Z",
    "p": 0.526,
-   "price": 0.49,
-   "edge": 0.019,
+   "price": 0.48,
+   "edge": 0.029,
    "news": "News: Christian McCaffrey details the challenges of a short week's rest vs. Chargers - Yahoo Sports",
    "result": null
   },
@@ -134700,9 +134697,9 @@
    "side": "over",
    "line": 29.5,
    "start": "2026-12-18T01:15:00Z",
-   "p": 0.505,
+   "p": 0.506,
    "price": 0.53,
-   "edge": -0.042,
+   "edge": -0.041,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -134715,9 +134712,9 @@
    "side": "under",
    "line": 29.5,
    "start": "2026-12-18T01:15:00Z",
-   "p": 0.495,
+   "p": 0.494,
    "price": 0.48,
-   "edge": -0.002,
+   "edge": -0.003,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   }
