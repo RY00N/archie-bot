@@ -653,7 +653,7 @@ Note: v2 files are H.264 10-bit HLG in archie-bot larp-media/ (same raw URL patt
 | hourly | r540-tip-off-line.mp4 | tip-off line #lakers #nba #gamenight #nightlife #latenight | POSTED 12/19 9:38am PST trial https://www.instagram.com/reel/DhI4bXTz3-_/ |
 | hourly | r541-wine-list.mp4 | wine list #dinner #finedining #datenight #nightlife #latenight | POSTED 12/19 10:38am PST trial https://www.instagram.com/reel/DhI_V4_Bt1P/ |
 | hourly | r542-take-any.mp4 | take any #amg #mclaren #carsofinstagram #nightlife #latenight | POSTED 12/19 11:38am PST trial https://www.instagram.com/reel/DhJGKCYzaQe/ |
-| hourly | r543-covered-gas.mp4 | gas covered #corvette #bmwm4 #nightdrive #nightlife #latenight | queued (steady clips) |
+| hourly | r543-covered-gas.mp4 | gas covered #corvette #bmwm4 #nightdrive #nightlife #latenight | POSTED 12/19 12:38pm PST trial https://www.instagram.com/reel/DhJNAkPgDwt/ |
 | hourly | r544-chose-color.mp4 | orange one #ferrari #supercar #carsofinstagram #nightlife #latenight | queued (steady clips) |
 | hourly | r545-next-week.mp4 | next week #bmwm4 #rooftop #carsofinstagram #nightlife #latenight | queued (steady clips) |
 | hourly | r546-late-line.mp4 | late line #lakers #nba #gamenight #nightlife #latenight | queued (steady clips) |
