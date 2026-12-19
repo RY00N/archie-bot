@@ -8836,7 +8836,7 @@
    "at": "2026-10-28T03:37:43+00:00",
    "secs": 0.0
   },
-  "props_at": "2026-12-18 17:00 PT",
+  "props_at": "2026-12-18 18:00 PT",
   "props_today": 759,
   "kalshi_props_today": 411,
   "kalshi_priced_today": 16,
@@ -8851,7 +8851,7 @@
    "Fanatics": 335,
    "Parx": 323,
    "Pinnacle": 197,
-   "Sleeper": 391,
+   "Sleeper": 392,
    "Underdog": 411,
    "Unibet": 78,
    "bet365": 411,
@@ -8863,7 +8863,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 19
+  "kalshi_legs_today": 0
  },
  "shadow": [
   {
@@ -134771,8 +134771,8 @@
    "line": 30.5,
    "start": "2026-12-20T01:20:00Z",
    "p": 0.506,
-   "price": 0.49,
-   "edge": -0.001,
+   "price": 0.5,
+   "edge": -0.011,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -135176,8 +135176,8 @@
    "line": 1.5,
    "start": "2026-12-20T01:20:00Z",
    "p": 0.392,
-   "price": 0.41,
-   "edge": -0.035,
+   "price": 0.42,
+   "edge": -0.045,
    "news": "Injury report: Questionable: Williams said after Thursday's 39-35 win in Detroit that he's \"fine\" and likely just has \"a bruise on his abdomen,\" Jason Lieser of the Chicago Sun-Times reports.",
    "result": null
   },
@@ -135313,7 +135313,7 @@
    "p": 0.419,
    "price": 0.46,
    "edge": -0.058,
-   "news": "News: D\u2019Andre Swift, DJ Moore injury updates before 11-2 Bears and Bills meet Saturday - Yahoo Sports",
+   "news": "News: D\u2019Andre Swift, DJ Moore injury updates before 11-2 Bears and Bills meet Saturday - Lyndy's Sports Annuals",
    "result": null
   },
   {
@@ -135328,7 +135328,7 @@
    "p": 0.531,
    "price": 0.55,
    "edge": -0.036,
-   "news": "News: D\u2019Andre Swift, DJ Moore injury updates before 11-2 Bears and Bills meet Saturday - Yahoo Sports",
+   "news": "News: D\u2019Andre Swift, DJ Moore injury updates before 11-2 Bears and Bills meet Saturday - Lyndy's Sports Annuals",
    "result": null
   },
   {
@@ -135356,8 +135356,8 @@
    "line": 1.5,
    "start": "2026-12-20T01:20:00Z",
    "p": 0.502,
-   "price": 0.52,
-   "edge": -0.035,
+   "price": 0.53,
+   "edge": -0.045,
    "news": "News: Bears Injuries Leave the Defense Vulnerable Against James Cook - NewsBreak: Local News & Alerts",
    "result": null
   },
@@ -135566,8 +135566,8 @@
    "line": 3.5,
    "start": "2026-12-20T01:20:00Z",
    "p": 0.587,
-   "price": 0.61,
-   "edge": -0.04,
+   "price": 0.6,
+   "edge": -0.03,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -136136,8 +136136,8 @@
    "line": 14.5,
    "start": "2026-12-20T01:20:00Z",
    "p": 0.447,
-   "price": 0.5,
-   "edge": -0.07,
+   "price": 0.51,
+   "edge": -0.08,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -136181,8 +136181,8 @@
    "line": 24.5,
    "start": "2026-12-20T01:20:00Z",
    "p": 0.487,
-   "price": 0.47,
-   "edge": -0.0,
+   "price": 0.46,
+   "edge": 0.01,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -136571,8 +136571,8 @@
    "line": 3.5,
    "start": "2026-12-20T01:20:00Z",
    "p": 0.473,
-   "price": 0.52,
-   "edge": -0.064,
+   "price": 0.51,
+   "edge": -0.054,
    "news": "Injury report: Questionable: Williams said after Thursday's 39-35 win in Detroit that he's \"fine\" and likely just has \"a bruise on his abdomen,\" Jason Lieser of the Chicago Sun-Times reports.",
    "result": null
   },
