@@ -85,6 +85,30 @@ def _prior_selloff(bot, sym, today, c):
         return False
 
 
+def _rel_vol5(bot, sym, today, n=20):
+    """Today's 9:30-9:34 volume over the average of the last n sessions' 9:30-9:34 volume (IEX 5-min bars); None if unknown (12/19 lab)."""
+    try:
+        start = (date.fromisoformat(today) - timedelta(days=40)).isoformat()
+        p = {"symbols": sym, "timeframe": "5Min", "feed": "iex", "start": f"{start}T13:00:00Z", "limit": 10000}
+        v = {}
+        for _ in range(5):
+            d = bot.api("GET", bot.DATA_API, "/v2/stocks/bars", p)
+            for b in (d.get("bars") or {}).get(sym, []):
+                x = datetime.fromisoformat(b["t"].replace("Z", "+00:00")).astimezone(ET)
+                if x.hour * 60 + x.minute == 570:
+                    v[x.date().isoformat()] = b["v"]
+            if not d.get("next_page_token"):
+                break
+            p = {**p, "page_token": d["next_page_token"]}
+        prev = [v[k] for k in sorted(v) if k < today][-n:]
+        if today not in v or len(prev) < n:
+            return None
+        avg = sum(prev) / n
+        return v[today] / avg if avg > 0 else None
+    except Exception:
+        return None
+
+
 def _book(st, leg, px, why, log):
     p = st["open"].pop(leg)
     pnl = round((px - p["entry"]) * p["qty"], 2)
@@ -183,6 +207,11 @@ def tick(bot, log):
                 loc = _prior_loc(bot, "QQQ", today)  # 12/13 lab: prior day closed in its top 20% -> x1.25, else x0.95
                 if loc is not None:
                     fm *= c["close_hi_mult"] if loc >= c.get("close_hi_loc", 0.8) else c.get("close_lo_mult", 1)
+            if lg["sym"] == "QQQ" and c.get("vol_hi_mult"):
+                rv = _rel_vol5(bot, "QQQ", today)  # 12/19 lab: IEX first-5 volume over 1.5x its 20-session average -> x1.1
+                if rv is not None and rv > c.get("vol_hi_ratio", 1.5):
+                    fm *= c["vol_hi_mult"]
+                st.setdefault("notes", {})["qqq_rel_vol5"] = round(rv, 2) if rv is not None else None
             usd = cash * lg["frac"] * fm
             if lg["sym"] != "QQQ":
                 usd = min(usd, left / max(n_rest, 1)); n_rest -= 1  # stock legs share what the QQQ leg left
