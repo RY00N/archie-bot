@@ -200,6 +200,7 @@ def tick(bot, log):
             up = f5[1] > f5[0]; sym = lg["up"] if up else lg["down"]
             if not sym:
                 st["skipped"][lg["sym"]] = "down open, no short in a cash account"; continue
+            xmin = lg.get("exit", c["flat_min"])
             fm = c.get("fomc_mult", 1) if (lg["sym"] == "QQQ" and today in c.get("fomc_days", [])) else 1  # 12/09 lab: Fed decision days half size
             if lg["sym"] == "QQQ" and c.get("selloff_mult") and _prior_selloff(bot, "QQQ", today, c):
                 fm *= c["selloff_mult"]  # 12/10 lab: day after a 2%+ drop that closed at the lows, half size
@@ -211,6 +212,8 @@ def tick(bot, log):
                 rv = _rel_vol5(bot, "QQQ", today)  # 12/19 lab: IEX first-5 volume over 1.5x its 20-session average -> x1.1
                 if rv is not None and rv > c.get("vol_hi_ratio", 1.5):
                     fm *= c["vol_hi_mult"]
+                    if c.get("vol_hi_exit"):
+                        xmin = c["vol_hi_exit"]  # 12/20 lab: heavy-volume days hold the QQQ leg to 3:40pm instead of 2:30pm
                 st.setdefault("notes", {})["qqq_rel_vol5"] = round(rv, 2) if rv is not None else None
             usd = cash * lg["frac"] * fm
             if lg["sym"] != "QQQ":
@@ -222,7 +225,7 @@ def tick(bot, log):
                                                         "time_in_force": "day"})
             qty = usd; left -= usd
             st["open"][lg["sym"]] = {"state": "pending", "order_id": od["id"], "symbol": sym, "side": "up" if up else "down",
-                                    "usd": usd, "qty": 0, "stop_pct": lg["stop"], "trail_pct": lg["trail"], "be_pct": lg.get("be"), "exit_min": lg.get("exit", c["flat_min"]), "at": now.isoformat()[:16],
+                                    "usd": usd, "qty": 0, "stop_pct": lg["stop"], "trail_pct": lg["trail"], "be_pct": lg.get("be"), "exit_min": xmin, "at": now.isoformat()[:16],
                                     "first5": f"{f5[0]} -> {f5[1]}"}
             log(f"F5BOOK {lg['sym']} first 5 min {'up' if up else 'down'} ({f5[0]} -> {f5[1]}): buy ${usd:.2f} of {sym}")
         st["entered"] = True
