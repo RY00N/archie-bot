@@ -341,7 +341,8 @@
     "close_lo_mult": 0.95,
     "vol_hi_mult": 1.1,
     "vol_hi_ratio": 1.5,
-    "vol_hi_exit": 940
+    "vol_hi_exit": 940,
+    "vol_hi_stop": 1.65
   },
   "tsbook": {
     "enabled": true,
