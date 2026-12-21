@@ -673,3 +673,9 @@ Note: v2 files are H.264 10-bit HLG in archie-bot larp-media/ (same raw URL patt
 | hourly | r560-handled-fuel.mp4 | fuel handled #ferrari #supercar #carsofinstagram #nightlife #latenight | queued (steady clips) |
 | hourly | r561-had-the-aux.mp4 | had the aux #bmwm4 #nightdrive #carsofinstagram #nightlife #latenight | queued (steady clips) |
 | hourly | r562-suite-ready.mp4 | suite ready #hotel #mclaren #holidays #nightlife #latenight | queued (steady clips) |
+| hourly | r563-finished-shopping.mp4 | shopping done #bmwm4 #amg #carsofinstagram #nightlife #latenight | queued (steady clips) |
+| hourly | r564-late-run.mp4 | late run #lakers #nba #gamenight #nightlife #latenight | queued (steady clips) |
+| hourly | r565-plates-coming.mp4 | plates coming #dinner #sushi #finedining #nightlife #latenight | queued (steady clips) |
+| hourly | r566-did-the-wrapping.mp4 | wrapped #ferrari #supercar #carsofinstagram #nightlife #latenight | queued (steady clips) |
+| hourly | r567-keep-going.mp4 | keep going #corvette #nightdrive #carsofinstagram #nightlife #latenight | queued (steady clips) |
+| hourly | r568-stockings.mp4 | stockings full #vegas #hotel #holidays #nightlife #latenight | queued (steady clips) |
