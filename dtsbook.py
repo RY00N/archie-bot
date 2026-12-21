@@ -126,12 +126,17 @@ def _flatten(bot, st, why, log):
             pass
     o = st.get("open")
     if o and o.get("entry"):
-        time.sleep(1)
-        try:
-            cl = bot.trade("DELETE", f"/v2/positions/{sym}")
-            o["close_id"] = (cl or {}).get("id")
-        except Exception as e:
-            log(f"DTSBOOK flatten error: {e}")
+        for _ in range(3):  # 12/21: bracket legs can take a moment to cancel; retry the close
+            time.sleep(2)
+            try:
+                cl = bot.trade("DELETE", f"/v2/positions/{sym}")
+                o["close_id"] = (cl or {}).get("id")
+                if o["close_id"]:
+                    break
+            except Exception as e:
+                log(f"DTSBOOK flatten error: {e}")
+                if "404" in str(e) or "not found" in str(e).lower() or "does not exist" in str(e).lower():
+                    log("DTSBOOK flatten: no position left, clearing"); st["open"] = None; return
         o["close_why"] = why
     elif o:
         st["open"] = None
@@ -178,8 +183,11 @@ def tick(bot, log):
         return
     st = load()
     if st.get("date") != today:
+        left = st.get("open") if (st.get("open") or {}).get("entry") and not (st.get("open") or {}).get("close_id") else None
         st.update({"date": today, "day_pnl": 0.0, "placed": 0, "done": False, "why_done": "", "setups": {}, "open": None,
                    "pdh": {}, "decisions": []})
+        if left:  # 12/21: a position the 3:55 close missed is sold at the next open
+            st["open"] = left; st["leftover"] = True
     if _last["paper"] != today:
         if not bot.trade("GET", "/v2/account")["account_number"].startswith("PA"):
             return
@@ -187,6 +195,10 @@ def tick(bot, log):
     _manage(bot, st, log)
     if st.get("open") and st["open"].get("close_id"):
         save(st); return
+    if (st["done"] or st.get("leftover")) and (st.get("open") or {}).get("entry"):
+        _flatten(bot, st, "left over from yesterday" if st.get("leftover") else (st.get("why_done") or "flat"), log)
+        save(st); return  # 12/21: retry a close that failed, or sell yesterday's leftover
+    st.pop("leftover", None)
     total = st["day_pnl"] + (_unreal(bot, st["open"].get("sym", SYM)) if st.get("open") else 0)
     if not st["done"]:
         why = (f"day goal +${c['day_goal']} hit" if total >= c["day_goal"] else
