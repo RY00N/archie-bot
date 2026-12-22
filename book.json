@@ -9265,7 +9265,7 @@
    "at": "2026-10-28T03:37:43+00:00",
    "secs": 0.0
   },
-  "props_at": "2026-12-21 17:00 PT",
+  "props_at": "2026-12-21 18:00 PT",
   "props_today": 831,
   "kalshi_props_today": 346,
   "kalshi_priced_today": 23,
@@ -9281,7 +9281,7 @@
    "Hard Rock Bet": 26,
    "Parx": 273,
    "Pinnacle": 170,
-   "Sleeper": 332,
+   "Sleeper": 333,
    "Underdog": 346,
    "Unibet": 84,
    "bet365": 345,
@@ -9293,7 +9293,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 6
+  "kalshi_legs_today": 2
  },
  "shadow": [
   {
@@ -142866,8 +142866,8 @@
    "line": 1.5,
    "start": "2026-12-22T03:30:00Z",
    "p": 0.6,
-   "price": 0.64,
-   "edge": -0.056,
+   "price": 0.65,
+   "edge": -0.066,
    "news": "Injury report: Day-To-Day: Braun (illness) is listed as questionable for Wednesday's game versus Philadelphia.",
    "result": null
   },
@@ -142971,8 +142971,8 @@
    "line": 1.5,
    "start": "2026-12-22T03:30:00Z",
    "p": 0.604,
-   "price": 0.59,
-   "edge": -0.003,
+   "price": 0.6,
+   "edge": -0.013,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -147411,8 +147411,8 @@
    "line": 34.5,
    "start": "2026-12-22T03:30:00Z",
    "p": 0.511,
-   "price": 0.5,
-   "edge": -0.006,
+   "price": 0.51,
+   "edge": -0.016,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -147696,8 +147696,8 @@
    "line": 24.5,
    "start": "2026-12-22T03:00:00Z",
    "p": 0.581,
-   "price": 0.53,
-   "edge": 0.034,
+   "price": 0.54,
+   "edge": 0.024,
    "news": "IND has allowed starting centers 9% more pra than average (likely on him: Ivica Zubac, Jay Huff); Ivica Zubac can switch onto him (IND allowed centers 9% fewer pra with him playing; he plays tonight); those defenders hold shooters 5.1% below their normal FG%, among the league's stingiest.",
    "result": null
   },
@@ -150561,8 +150561,8 @@
    "line": 5.5,
    "start": "2026-12-22T03:30:00Z",
    "p": 0.423,
-   "price": 0.43,
-   "edge": -0.024,
+   "price": 0.42,
+   "edge": -0.014,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -153021,8 +153021,8 @@
    "line": 28.5,
    "start": "2026-12-22T01:15:00Z",
    "p": 0.342,
-   "price": 0.47,
-   "edge": -0.145,
+   "price": 0.48,
+   "edge": -0.155,
    "news": "Injury report: Questionable: Chest; Limited Participation in Practice (official NFL report)",
    "result": null
   },
@@ -153666,8 +153666,8 @@
    "line": 2.5,
    "start": "2026-12-22T01:15:00Z",
    "p": 0.444,
-   "price": 0.45,
-   "edge": -0.023,
+   "price": 0.46,
+   "edge": -0.033,
    "news": "Injury report: Questionable: Hollins sustained an ankle injury during Sunday's 35-10 win at the Chargers.",
    "result": null
   },
@@ -153741,8 +153741,8 @@
    "line": 19.5,
    "start": "2026-12-22T01:15:00Z",
    "p": 0.497,
-   "price": 0.49,
-   "edge": -0.01,
+   "price": 0.48,
+   "edge": -0.0,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
