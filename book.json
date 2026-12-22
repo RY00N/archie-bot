@@ -9266,12 +9266,12 @@
    "secs": 0.0
   },
   "props_at": "2026-12-21 17:00 PT",
-  "props_today": 1082,
-  "kalshi_props_today": 467,
+  "props_today": 1083,
+  "kalshi_props_today": 468,
   "kalshi_priced_today": 23,
   "books_on_kalshi_props": {
-   "AN Consensus": 466,
-   "AN Open": 465,
+   "AN Consensus": 467,
+   "AN Open": 466,
    "BetMGM": 344,
    "BetRivers": 345,
    "Caesars": 380,
@@ -9281,10 +9281,10 @@
    "Hard Rock Bet": 26,
    "Parx": 367,
    "Pinnacle": 231,
-   "Sleeper": 456,
-   "Underdog": 467,
+   "Sleeper": 457,
+   "Underdog": 468,
    "Unibet": 113,
-   "bet365": 464,
+   "bet365": 465,
    "theScore Bet (ex-ESPN BET)": 380
   },
   "data_files": [
@@ -9293,7 +9293,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 12
+  "kalshi_legs_today": 7
  },
  "shadow": [
   {
@@ -143151,8 +143151,8 @@
    "line": 1.5,
    "start": "2026-12-22T03:30:00Z",
    "p": 0.511,
-   "price": 0.53,
-   "edge": -0.036,
+   "price": 0.52,
+   "edge": -0.026,
    "news": "DEN has allowed bench guards 4% fewer threes than average (likely on him: DeMar DeRozan, Julian Strawther); Tyus Jones can switch onto him (DEN allowed guards 17% fewer threes with him playing; he plays tonight); Trevon Brazile can switch onto him (DEN allowed guards 11% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -143166,8 +143166,8 @@
    "line": 1.5,
    "start": "2026-12-22T03:30:00Z",
    "p": 0.489,
-   "price": 0.48,
-   "edge": -0.008,
+   "price": 0.49,
+   "edge": -0.018,
    "news": "DEN has allowed bench guards 4% fewer threes than average (likely on him: DeMar DeRozan, Julian Strawther); Tyus Jones can switch onto him (DEN allowed guards 17% fewer threes with him playing; he plays tonight); Trevon Brazile can switch onto him (DEN allowed guards 11% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -143931,8 +143931,8 @@
    "line": 1.5,
    "start": "2026-12-22T01:00:00Z",
    "p": 0.429,
-   "price": 0.43,
-   "edge": -0.018,
+   "price": 0.41,
+   "edge": 0.002,
    "news": "SAS's G Stephon Castle is out, an easier matchup; SAS has allowed bench guards 7% fewer threes than average (likely on him: Dylan Harper, Jordan McLaughlin); Carter Bryant can switch onto him (SAS allowed guards 15% fewer threes with him playing; he plays tonight); Dylan Harper can switch onto him (SAS allowed guards 9% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -143946,8 +143946,8 @@
    "line": 1.5,
    "start": "2026-12-22T01:00:00Z",
    "p": 0.561,
-   "price": 0.58,
-   "edge": -0.036,
+   "price": 0.6,
+   "edge": -0.056,
    "news": "SAS's G Stephon Castle is out, an easier matchup; SAS has allowed bench guards 7% fewer threes than average (likely on him: Dylan Harper, Jordan McLaughlin); Carter Bryant can switch onto him (SAS allowed guards 15% fewer threes with him playing; he plays tonight); Dylan Harper can switch onto him (SAS allowed guards 9% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -145116,8 +145116,8 @@
    "line": 1.5,
    "start": "2026-12-22T01:00:00Z",
    "p": 0.681,
-   "price": 0.66,
-   "edge": 0.005,
+   "price": 0.64,
+   "edge": 0.025,
    "news": "Jaylen Clark is out: Terrence Shannon Jr. hit the under in 11/21 games without him vs 13/19 with him; Donte DiVincenzo is out: Terrence Shannon Jr. hit the under in 14/25 games without him vs 10/15 with him; Anthony Edwards is out: Terrence Shannon Jr. hit the under in 17/24 games without him vs 7/16 with him; PHX has allowed starting guards 7% more threes than average (likely on him: Devin Booker, Jalen Green); Rasheer Fleming can switch onto him (PHX allowed guards 21% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -145236,8 +145236,8 @@
    "line": 1.5,
    "start": "2026-12-22T01:00:00Z",
    "p": 0.48,
-   "price": 0.51,
-   "edge": -0.047,
+   "price": 0.5,
+   "edge": -0.038,
    "news": "MIN has allowed starting forwards 21% fewer threes than average (likely on him: Trey Lyles, Jaden McDaniels).",
    "result": null
   },
@@ -146511,8 +146511,8 @@
    "line": 3.5,
    "start": "2026-12-22T01:00:00Z",
    "p": 0.651,
-   "price": 0.51,
-   "edge": 0.124,
+   "price": 0.5,
+   "edge": 0.134,
    "news": "Jaime Jaquez Jr. is out: Ousmane Dieng hit the over in 5/5 games without him vs 4/9 with him; SAS has allowed bench forwards 10% more assists than average (likely on him: Julian Champagnie, Carter Bryant); Jordan McLaughlin can switch onto him (SAS allowed forwards 16% fewer assists with him playing; he plays tonight); Victor Wembanyama can switch onto him (SAS allowed forwards 14% fewer assists with him playing; he is out tonight).",
    "result": null
   },
@@ -146811,8 +146811,8 @@
    "line": 3.5,
    "start": "2026-12-22T01:00:00Z",
    "p": 0.535,
-   "price": 0.58,
-   "edge": -0.062,
+   "price": 0.57,
+   "edge": -0.052,
    "news": "LaMelo Ball is out: Ayo Dosunmu hit the over in 3/8 games without him vs 9/17 with him; Jaylen Clark is out: Ayo Dosunmu hit the over in 12/22 games without him vs 7/14 with him; Donte DiVincenzo is out: Ayo Dosunmu hit the over in 14/28 games without him vs 5/9 with him; Anthony Edwards is out: Ayo Dosunmu hit the over in 13/28 games without him vs 1/3 with him; PHX has allowed starting guards 8% fewer assists than average (likely on him: Devin Booker, Jalen Green); Luke Kennard can switch onto him (PHX allowed guards 10% fewer assists with him playing; he plays tonight); Ryan Dunn can switch onto him (PHX allowed guards 8% fewer assists with him playing; he plays tonight).",
    "result": null
   },
@@ -146826,8 +146826,8 @@
    "line": 3.5,
    "start": "2026-12-22T01:00:00Z",
    "p": 0.465,
-   "price": 0.44,
-   "edge": 0.008,
+   "price": 0.45,
+   "edge": -0.002,
    "news": "LaMelo Ball is out: Ayo Dosunmu hit the under in 5/8 games without him vs 8/17 with him; Jaylen Clark is out: Ayo Dosunmu hit the under in 10/22 games without him vs 7/14 with him; Donte DiVincenzo is out: Ayo Dosunmu hit the under in 14/28 games without him vs 4/9 with him; Anthony Edwards is out: Ayo Dosunmu hit the under in 15/28 games without him vs 2/3 with him; PHX has allowed starting guards 8% fewer assists than average (likely on him: Devin Booker, Jalen Green); Luke Kennard can switch onto him (PHX allowed guards 10% fewer assists with him playing; he plays tonight); Ryan Dunn can switch onto him (PHX allowed guards 8% fewer assists with him playing; he plays tonight).",
    "result": null
   },
@@ -148821,8 +148821,8 @@
    "line": 24.5,
    "start": "2026-12-22T03:30:00Z",
    "p": 0.5,
-   "price": 0.5,
-   "edge": -0.018,
+   "price": 0.51,
+   "edge": -0.027,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -149106,8 +149106,8 @@
    "line": 4.5,
    "start": "2026-12-22T01:00:00Z",
    "p": 0.455,
-   "price": 0.52,
-   "edge": -0.082,
+   "price": 0.51,
+   "edge": -0.072,
    "news": "NOP has allowed starting forwards 7% fewer points than average.",
    "result": null
   },
@@ -150771,8 +150771,8 @@
    "line": 7.5,
    "start": "2026-12-22T01:00:00Z",
    "p": 0.369,
-   "price": 0.39,
-   "edge": -0.038,
+   "price": 0.4,
+   "edge": -0.048,
    "news": "Injury report: Day-To-Day: Edey (ankle) has been ruled out for Tuesday's game against the 76ers. NOP has allowed starting centers 11% more rebounds than average.",
    "result": null
   },
@@ -150801,8 +150801,8 @@
    "line": 3.5,
    "start": "2026-12-22T01:00:00Z",
    "p": 0.484,
-   "price": 0.58,
-   "edge": -0.113,
+   "price": 0.57,
+   "edge": -0.103,
    "news": "News: Jeremiah Fears struggles in loss Friday - FantasyPros MEM has allowed starting guards 11% fewer rebounds than average (likely on him: Cam Spencer); Jaylen Wells can switch onto him (MEM allowed guards 27% fewer rebounds with him playing; he plays tonight); Kris Murray can switch onto him (MEM allowed guards 24% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -150831,8 +150831,8 @@
    "line": 3.5,
    "start": "2026-12-22T01:00:00Z",
    "p": 0.504,
-   "price": 0.54,
-   "edge": -0.053,
+   "price": 0.53,
+   "edge": -0.043,
    "news": "MEM has allowed starting guards 11% fewer rebounds than average (likely on him: Cam Spencer); Jaylen Wells can switch onto him (MEM allowed guards 27% fewer rebounds with him playing; he plays tonight); Kris Murray can switch onto him (MEM allowed guards 24% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -151731,8 +151731,8 @@
    "line": 3.5,
    "start": "2026-12-22T01:00:00Z",
    "p": 0.507,
-   "price": 0.43,
-   "edge": 0.06,
+   "price": 0.44,
+   "edge": 0.05,
    "news": "MIN's G LaMelo Ball is out, an easier matchup; MIN's G Jaylen Clark is out, an easier matchup; MIN has allowed starting guards 8% more rebounds than average (likely on him: Ayo Dosunmu, Terrence Shannon Jr.); Ayo Dosunmu can switch onto him (MIN allowed guards 15% fewer rebounds with him playing; he plays tonight); Trey Lyles can switch onto him (MIN allowed guards 14% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -152826,8 +152826,8 @@
    "line": 17.5,
    "start": "2026-12-22T01:15:00Z",
    "p": 0.569,
-   "price": 0.59,
-   "edge": -0.038,
+   "price": 0.55,
+   "edge": 0.002,
    "news": "Injury report: Questionable: Chest; Limited Participation in Practice (official NFL report)",
    "result": null
   },
@@ -152871,8 +152871,8 @@
    "line": 0.5,
    "start": "2026-12-22T01:15:00Z",
    "p": 0.357,
-   "price": 0.58,
-   "edge": -0.24,
+   "price": 0.57,
+   "edge": -0.23,
    "news": "Injury report: Questionable: Chest; Limited Participation in Practice (official NFL report)",
    "result": null
   },
@@ -152886,8 +152886,8 @@
    "line": 0.5,
    "start": "2026-12-22T01:15:00Z",
    "p": 0.563,
-   "price": 0.43,
-   "edge": 0.116,
+   "price": 0.44,
+   "edge": 0.106,
    "news": "Injury report: Questionable: Chest; Limited Participation in Practice (official NFL report)",
    "result": null
   },
@@ -152931,8 +152931,8 @@
    "line": 0.5,
    "start": "2026-12-22T01:15:00Z",
    "p": 0.358,
-   "price": 0.51,
-   "edge": -0.169,
+   "price": 0.52,
+   "edge": -0.179,
    "news": "Injury report: Questionable: Chest; Limited Participation in Practice (official NFL report)",
    "result": null
   },
@@ -152946,8 +152946,8 @@
    "line": 0.5,
    "start": "2026-12-22T01:15:00Z",
    "p": 0.562,
-   "price": 0.5,
-   "edge": 0.045,
+   "price": 0.49,
+   "edge": 0.055,
    "news": "Injury report: Questionable: Chest; Limited Participation in Practice (official NFL report)",
    "result": null
   },
