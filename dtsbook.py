@@ -136,11 +136,24 @@ def _flatten(bot, st, why, log):
             except Exception as e:
                 log(f"DTSBOOK flatten error: {e}")
                 if "404" in str(e) or "not found" in str(e).lower() or "does not exist" in str(e).lower():
-                    log("DTSBOOK flatten: no position left, clearing"); st["open"] = None; return
+                    _book_gone(bot, st, o, sym, why, log); return
         o["close_why"] = why
     elif o:
         st["open"] = None
     log(f"DTSBOOK flatten: {why}")
+
+
+def _book_gone(bot, st, o, sym, why, log):
+    """12/22: the position was already sold elsewhere (e.g. the main bot's open cleanup); book that sale."""
+    try:
+        since = datetime.fromisoformat(o["at"]).replace(tzinfo=ET).astimezone(timezone.utc).isoformat()[:19] if o.get("at") else ""
+        for od in bot.trade("GET", "/v2/orders", {"status": "closed", "symbols": sym, "limit": 10, "direction": "desc"}) or []:
+            if (od.get("side") == "sell" and od.get("status") == "filled" and od.get("filled_avg_price")
+                    and float(od.get("filled_qty") or 0) == float(o.get("qty") or -1) and (od.get("filled_at") or "")[:19] > since):
+                _book(st, o, float(od["filled_avg_price"]), why + " (sold by another bot)", log); return
+    except Exception as e:
+        log(f"DTSBOOK book-gone error: {e}")
+    log("DTSBOOK flatten: no position left, clearing"); st["open"] = None
 
 
 def _manage(bot, st, log):
