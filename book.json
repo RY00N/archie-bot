@@ -9596,25 +9596,25 @@
    "secs": 0.0
   },
   "props_at": "2026-12-23 12:00 PT",
-  "props_today": 1859,
+  "props_today": 1858,
   "kalshi_props_today": 823,
   "kalshi_priced_today": 19,
   "books_on_kalshi_props": {
-   "AN Consensus": 816,
-   "AN Open": 817,
-   "BetMGM": 608,
-   "BetRivers": 638,
-   "Caesars": 670,
-   "DraftKings": 707,
-   "FanDuel": 706,
-   "Fanatics": 654,
-   "Parx": 647,
-   "Pinnacle": 394,
-   "Sleeper": 807,
+   "AN Consensus": 814,
+   "AN Open": 815,
+   "BetMGM": 606,
+   "BetRivers": 636,
+   "Caesars": 668,
+   "DraftKings": 705,
+   "FanDuel": 704,
+   "Fanatics": 652,
+   "Parx": 645,
+   "Pinnacle": 392,
+   "Sleeper": 791,
    "Underdog": 823,
    "Unibet": 112,
-   "bet365": 812,
-   "theScore Bet (ex-ESPN BET)": 496
+   "bet365": 810,
+   "theScore Bet (ex-ESPN BET)": 494
   },
   "data_files": [
    "mlb.sqlite",
@@ -150725,8 +150725,8 @@
    "line": 2.5,
    "start": "2026-12-24T00:00:00Z",
    "p": 0.645,
-   "price": 0.61,
-   "edge": 0.018,
+   "price": 0.62,
+   "edge": 0.009,
    "news": "Mouhamed Gueye is out: Corey Kispert hit the under in 21/27 games without him vs 11/13 with him; DET has allowed bench forwards 14% more threes than average (likely on him: Paul Reed, Ronald Holland II); Tolu Smith can switch onto him (DET allowed forwards 29% fewer threes with him playing; he plays tonight); Chaz Lanier can switch onto him (DET allowed forwards 12% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -151295,8 +151295,8 @@
    "line": 2.5,
    "start": "2026-12-24T03:30:00Z",
    "p": 0.572,
-   "price": 0.62,
-   "edge": -0.064,
+   "price": 0.63,
+   "edge": -0.074,
    "news": "News: Max Strus breaks slump, hits seven three-pointers - NBC Sports GSW has allowed bench guards 25% more threes than average (likely on him: De'Anthony Melton, Will Richard); De'Anthony Melton can switch onto him (GSW allowed guards 10% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -151970,8 +151970,8 @@
    "line": 1.5,
    "start": "2026-12-24T01:00:00Z",
    "p": 0.557,
-   "price": 0.59,
-   "edge": -0.05,
+   "price": 0.58,
+   "edge": -0.04,
    "news": "OKC has allowed starting guards 17% more threes than average (likely on him: Shai Gilgeous-Alexander, Jared McCain); Ajay Mitchell can switch onto him (OKC allowed guards 19% fewer threes with him playing; he plays tonight); Josh Dix can switch onto him (OKC allowed guards 18% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -152660,8 +152660,8 @@
    "line": 1.5,
    "start": "2026-12-24T00:30:00Z",
    "p": 0.294,
-   "price": 0.38,
-   "edge": -0.102,
+   "price": 0.37,
+   "edge": -0.092,
    "news": "News: Dylan Harper (ankle) absent from injury report - NBC Sports Stephon Castle is out: Dylan Harper hit the over in 1/5 games without him vs 8/25 with him; BKN's G Nolan Traore is out, an easier matchup; BKN has allowed starting guards 2% fewer threes than average (likely on him: Mikel Brown Jr., Egor Demin); Grant Nelson can switch onto him (BKN allowed guards 29% fewer threes with him playing; he plays tonight); Keon Ellis can switch onto him (BKN allowed guards 21% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -152929,10 +152929,10 @@
    "side": "over",
    "line": 0.5,
    "start": "2026-12-24T01:00:00Z",
-   "p": 0.647,
+   "p": 0.697,
    "price": 0.66,
-   "edge": -0.029,
-   "news": "News: Jamal Shead (illness) upgraded to available Sunday - NBC Sports MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed bench guards 7% fewer threes than average (likely on him: Cam Spencer, Javon Small); Cameron Boozer can switch onto him (MEM allowed guards 25% fewer threes with him playing; he is out tonight); GG Jackson can switch onto him (MEM allowed guards 17% fewer threes with him playing; he is out tonight).",
+   "edge": 0.021,
+   "news": "MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed bench guards 7% fewer threes than average (likely on him: Cam Spencer, Javon Small); Cameron Boozer can switch onto him (MEM allowed guards 25% fewer threes with him playing; he is out tonight); GG Jackson can switch onto him (MEM allowed guards 17% fewer threes with him playing; he is out tonight).",
    "result": null
   },
   {
@@ -152947,7 +152947,7 @@
    "p": 0.293,
    "price": 0.35,
    "edge": -0.073,
-   "news": "News: Jamal Shead (illness) upgraded to available Sunday - NBC Sports MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed bench guards 7% fewer threes than average (likely on him: Cam Spencer, Javon Small); Cameron Boozer can switch onto him (MEM allowed guards 25% fewer threes with him playing; he is out tonight); GG Jackson can switch onto him (MEM allowed guards 17% fewer threes with him playing; he is out tonight).",
+   "news": "MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed bench guards 7% fewer threes than average (likely on him: Cam Spencer, Javon Small); Cameron Boozer can switch onto him (MEM allowed guards 25% fewer threes with him playing; he is out tonight); GG Jackson can switch onto him (MEM allowed guards 17% fewer threes with him playing; he is out tonight).",
    "result": null
   },
   {
@@ -152959,10 +152959,10 @@
    "side": "over",
    "line": 1.5,
    "start": "2026-12-24T01:00:00Z",
-   "p": 0.322,
+   "p": 0.372,
    "price": 0.33,
-   "edge": -0.023,
-   "news": "News: Jamal Shead (illness) upgraded to available Sunday - NBC Sports MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed bench guards 7% fewer threes than average (likely on him: Cam Spencer, Javon Small); Cameron Boozer can switch onto him (MEM allowed guards 25% fewer threes with him playing; he is out tonight); GG Jackson can switch onto him (MEM allowed guards 17% fewer threes with him playing; he is out tonight).",
+   "edge": 0.027,
+   "news": "MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed bench guards 7% fewer threes than average (likely on him: Cam Spencer, Javon Small); Cameron Boozer can switch onto him (MEM allowed guards 25% fewer threes with him playing; he is out tonight); GG Jackson can switch onto him (MEM allowed guards 17% fewer threes with him playing; he is out tonight).",
    "result": null
   },
   {
@@ -152977,7 +152977,7 @@
    "p": 0.618,
    "price": 0.68,
    "edge": -0.077,
-   "news": "News: Jamal Shead (illness) upgraded to available Sunday - NBC Sports MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed bench guards 7% fewer threes than average (likely on him: Cam Spencer, Javon Small); Cameron Boozer can switch onto him (MEM allowed guards 25% fewer threes with him playing; he is out tonight); GG Jackson can switch onto him (MEM allowed guards 17% fewer threes with him playing; he is out tonight).",
+   "news": "MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed bench guards 7% fewer threes than average (likely on him: Cam Spencer, Javon Small); Cameron Boozer can switch onto him (MEM allowed guards 25% fewer threes with him playing; he is out tonight); GG Jackson can switch onto him (MEM allowed guards 17% fewer threes with him playing; he is out tonight).",
    "result": null
   },
   {
@@ -154759,10 +154759,10 @@
    "side": "over",
    "line": 5.5,
    "start": "2026-12-24T01:00:00Z",
-   "p": 0.506,
+   "p": 0.556,
    "price": 0.57,
-   "edge": -0.081,
-   "news": "News: Jamal Shead (illness) upgraded to available Sunday - NBC Sports MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed bench guards 23% fewer assists than average (likely on him: Cam Spencer, Javon Small); Kris Murray can switch onto him (MEM allowed guards 11% fewer assists with him playing; he plays tonight).",
+   "edge": -0.031,
+   "news": "MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed bench guards 23% fewer assists than average (likely on him: Cam Spencer, Javon Small); Kris Murray can switch onto him (MEM allowed guards 11% fewer assists with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -154777,7 +154777,7 @@
    "p": 0.434,
    "price": 0.44,
    "edge": -0.023,
-   "news": "News: Jamal Shead (illness) upgraded to available Sunday - NBC Sports MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed bench guards 23% fewer assists than average (likely on him: Cam Spencer, Javon Small); Kris Murray can switch onto him (MEM allowed guards 11% fewer assists with him playing; he plays tonight).",
+   "news": "MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed bench guards 23% fewer assists than average (likely on him: Cam Spencer, Javon Small); Kris Murray can switch onto him (MEM allowed guards 11% fewer assists with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -154790,8 +154790,8 @@
    "line": 5.5,
    "start": "2026-12-24T00:30:00Z",
    "p": 0.436,
-   "price": 0.52,
-   "edge": -0.101,
+   "price": 0.53,
+   "edge": -0.111,
    "news": "Injury report: Questionable: Injury/Illness - Left Wrist Soreness (official NBA report) UTA's G Josh Green is out, an easier matchup; UTA has allowed starting guards 11% fewer assists than average.",
    "result": null
   },
@@ -154805,8 +154805,8 @@
    "line": 5.5,
    "start": "2026-12-24T00:30:00Z",
    "p": 0.474,
-   "price": 0.49,
-   "edge": -0.033,
+   "price": 0.48,
+   "edge": -0.023,
    "news": "Injury report: Questionable: Injury/Illness - Left Wrist Soreness (official NBA report) UTA's G Josh Green is out, an easier matchup; UTA has allowed starting guards 11% fewer assists than average.",
    "result": null
   },
@@ -155165,8 +155165,8 @@
    "line": 1.5,
    "start": "2026-12-24T01:00:00Z",
    "p": 0.644,
-   "price": 0.66,
-   "edge": -0.032,
+   "price": 0.67,
+   "edge": -0.041,
    "news": "MIL's C Myles Turner is out, an easier matchup; MIL has allowed starting centers 29% fewer blocks than average (likely on him: Kel'el Ware, Jericho Sims); Nate Ament can switch onto him (MIL allowed centers 26% fewer blocks with him playing; he plays tonight); Kel'el Ware can switch onto him (MIL allowed centers 26% fewer blocks with him playing; he plays tonight).",
    "result": null
   },
@@ -156440,8 +156440,8 @@
    "line": 19.5,
    "start": "2026-12-24T00:30:00Z",
    "p": 0.466,
-   "price": 0.57,
-   "edge": -0.121,
+   "price": 0.56,
+   "edge": -0.111,
    "news": "Chris Youngblood is out: Scoot Henderson hit the over in 8/23 games without him vs 3/6 with him; Damian Lillard is out: Scoot Henderson hit the over in 6/14 games without him vs 3/11 with him; Vit Krejci is out: Scoot Henderson hit the over in 11/30 games without him vs 4/10 with him; BOS has allowed bench guards 9% fewer pra than average (likely on him: Payton Pritchard, Baylor Scheierman); Mike Conley can switch onto him (BOS allowed guards 15% fewer pra with him playing; he plays tonight); Ron Harper Jr. can switch onto him (BOS allowed guards 10% fewer pra with him playing; he plays tonight).",
    "result": null
   },
@@ -156695,8 +156695,8 @@
    "line": 24.5,
    "start": "2026-12-24T01:00:00Z",
    "p": 0.579,
-   "price": 0.53,
-   "edge": 0.032,
+   "price": 0.54,
+   "edge": 0.022,
    "news": "News: Collin Murray-Boyles\u2019 offensive growth offers silver lining to Raptors\u2019 injury woes - Raptors Rapture Kawhi Leonard is out: Collin Murray-Boyles hit the under in 9/11 games without him vs 3/4 with him; RJ Barrett is out: Collin Murray-Boyles hit the under in 12/15 games without him vs 18/25 with him; MEM's F Cameron Boozer is out, an easier matchup; MEM's F Jerami Grant is out, an easier matchup; MEM has allowed bench forwards 15% fewer pra than average (likely on him: Taylor Hendricks, Olivier-Maxence Prosper); Kris Murray can switch onto him (MEM allowed forwards 10% fewer pra with him playing; he plays tonight); Taylor Hendricks can switch onto him (MEM allowed forwards 9% fewer pra with him playing; he plays tonight).",
    "result": null
   },
@@ -156725,8 +156725,8 @@
    "line": 29.5,
    "start": "2026-12-24T01:00:00Z",
    "p": 0.471,
-   "price": 0.51,
-   "edge": -0.056,
+   "price": 0.5,
+   "edge": -0.047,
    "news": "MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed starting guards 2% more pra than average (likely on him: Cam Spencer, Jahmai Mashack); Cameron Boozer can switch onto him (MEM allowed guards 12% fewer pra with him playing; he is out tonight); Jaylen Wells can switch onto him (MEM allowed guards 12% fewer pra with him playing; he plays tonight).",
    "result": null
   },
@@ -158239,10 +158239,10 @@
    "side": "over",
    "line": 9.5,
    "start": "2026-12-24T01:00:00Z",
-   "p": 0.458,
+   "p": 0.508,
    "price": 0.48,
-   "edge": -0.039,
-   "news": "News: Jamal Shead (illness) upgraded to available Sunday - NBC Sports MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed bench guards 6% fewer points than average (likely on him: Cam Spencer, Javon Small); Cameron Boozer can switch onto him (MEM allowed guards 12% fewer points with him playing; he is out tonight); Jaylen Wells can switch onto him (MEM allowed guards 10% fewer points with him playing; he plays tonight); minutes trending up (we project 25, his last 5 avg 26 vs 24 over 15).",
+   "edge": 0.011,
+   "news": "MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed bench guards 6% fewer points than average (likely on him: Cam Spencer, Javon Small); Cameron Boozer can switch onto him (MEM allowed guards 12% fewer points with him playing; he is out tonight); Jaylen Wells can switch onto him (MEM allowed guards 10% fewer points with him playing; he plays tonight); minutes trending up (we project 25, his last 5 avg 26 vs 24 over 15).",
    "result": null
   },
   {
@@ -158257,7 +158257,7 @@
    "p": 0.482,
    "price": 0.54,
    "edge": -0.075,
-   "news": "News: Jamal Shead (illness) upgraded to available Sunday - NBC Sports MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed bench guards 6% fewer points than average (likely on him: Cam Spencer, Javon Small); Cameron Boozer can switch onto him (MEM allowed guards 12% fewer points with him playing; he is out tonight); Jaylen Wells can switch onto him (MEM allowed guards 10% fewer points with him playing; he plays tonight); minutes trending up (we project 25, his last 5 avg 26 vs 24 over 15).",
+   "news": "MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed bench guards 6% fewer points than average (likely on him: Cam Spencer, Javon Small); Cameron Boozer can switch onto him (MEM allowed guards 12% fewer points with him playing; he is out tonight); Jaylen Wells can switch onto him (MEM allowed guards 10% fewer points with him playing; he plays tonight); minutes trending up (we project 25, his last 5 avg 26 vs 24 over 15).",
    "result": null
   },
   {
@@ -158735,8 +158735,8 @@
    "line": 11.5,
    "start": "2026-12-24T00:00:00Z",
    "p": 0.459,
-   "price": 0.62,
-   "edge": -0.177,
+   "price": 0.59,
+   "edge": -0.148,
    "news": "Injury report: Questionable: Injury/Illness - Mid back Soreness (official NBA report) Justin Champagnie is out: Anthony Davis hit the under in 11/23 games without him vs 2/3 with him; CLE has allowed starting forwards 1% more rebounds than average (likely on him: Mario Hezonja); Meleek Thomas can switch onto him (CLE allowed forwards 18% fewer rebounds with him playing; he plays tonight); Thomas Bryant can switch onto him (CLE allowed forwards 16% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -158960,8 +158960,8 @@
    "line": 3.5,
    "start": "2026-12-24T03:00:00Z",
    "p": 0.504,
-   "price": 0.59,
-   "edge": -0.103,
+   "price": 0.6,
+   "edge": -0.113,
    "news": "Injury report: Day-To-Day: Braun (illness) is listed as questionable for Wednesday's game versus Philadelphia. LAL has allowed starting guards 6% fewer rebounds than average (likely on him: Austin Reaves, Luka Doncic).",
    "result": null
   },
@@ -159635,8 +159635,8 @@
    "line": 7.5,
    "start": "2026-12-24T02:00:00Z",
    "p": 0.519,
-   "price": 0.54,
-   "edge": -0.038,
+   "price": 0.55,
+   "edge": -0.048,
    "news": "IND has allowed starting centers 13% more rebounds than average (likely on him: Ivica Zubac, Jay Huff).",
    "result": null
   },
@@ -159650,8 +159650,8 @@
    "line": 9.5,
    "start": "2026-12-24T01:00:00Z",
    "p": 0.462,
-   "price": 0.47,
-   "edge": -0.025,
+   "price": 0.48,
+   "edge": -0.035,
    "news": "Myles Turner is out: Kel'el Ware hit the over in 1/2 games without him vs 6/19 with him; MIN has allowed starting centers 1% more rebounds than average (likely on him: Rudy Gobert); Jaden McDaniels can switch onto him (MIN allowed centers 21% fewer rebounds with him playing; he plays tonight); Trey Lyles can switch onto him (MIN allowed centers 21% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -160460,8 +160460,8 @@
    "line": 5.5,
    "start": "2026-12-24T00:30:00Z",
    "p": 0.423,
-   "price": 0.42,
-   "edge": -0.014,
+   "price": 0.41,
+   "edge": -0.004,
    "news": "Injury report: Day-To-Day: Champagnie is questionable for Wednesday's game against the Raptors due to left hamstring tightness. Tobias Harris is out: Julian Champagnie hit the over in 2/2 games without him vs 1/3 with him; BKN has allowed starting forwards 8% fewer rebounds than average (likely on him: Noah Clowney, Michael Porter Jr.); Grant Nelson can switch onto him (BKN allowed forwards 16% fewer rebounds with him playing; he plays tonight); Day'Ron Sharpe can switch onto him (BKN allowed forwards 13% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -160670,8 +160670,8 @@
    "line": 3.5,
    "start": "2026-12-24T01:00:00Z",
    "p": 0.474,
-   "price": 0.5,
-   "edge": -0.044,
+   "price": 0.51,
+   "edge": -0.053,
    "news": "MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed starting guards 9% fewer rebounds than average (likely on him: Cam Spencer, Jahmai Mashack); Jaylen Wells can switch onto him (MEM allowed guards 25% fewer rebounds with him playing; he plays tonight); Cam Spencer can switch onto him (MEM allowed guards 24% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -160715,8 +160715,8 @@
    "line": 3.5,
    "start": "2026-12-24T01:00:00Z",
    "p": 0.454,
-   "price": 0.42,
-   "edge": 0.017,
+   "price": 0.41,
+   "edge": 0.027,
    "news": "Injury report: Questionable: Injury/Illness - Left Ankle Sprain (official NBA report) RJ Barrett is out: Jamison Battle hit the over in 4/8 games without him vs 9/32 with him; MEM's F Cameron Boozer is out, an easier matchup; MEM's F Jerami Grant is out, an easier matchup; MEM has allowed bench forwards 8% fewer rebounds than average (likely on him: Taylor Hendricks, Olivier-Maxence Prosper); Taylor Hendricks can switch onto him (MEM allowed forwards 14% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -161420,8 +161420,8 @@
    "line": 1.5,
    "start": "2026-12-24T01:00:00Z",
    "p": 0.45,
-   "price": 0.45,
-   "edge": -0.017,
+   "price": 0.43,
+   "edge": 0.003,
    "news": "MIN's G LaMelo Ball is out, an easier matchup; MIN's G Jaylen Clark is out, an easier matchup; MIN has allowed starting guards 14% fewer steals than average (likely on him: Ayo Dosunmu, Bones Hyland); Ayo Dosunmu can switch onto him (MIN allowed guards 10% fewer steals with him playing; he plays tonight); Donte DiVincenzo can switch onto him (MIN allowed guards 9% fewer steals with him playing; he is out tonight).",
    "result": null
   },
@@ -161435,8 +161435,8 @@
    "line": 1.5,
    "start": "2026-12-24T01:00:00Z",
    "p": 0.53,
-   "price": 0.63,
-   "edge": -0.116,
+   "price": 0.61,
+   "edge": -0.097,
    "news": "MIN's G LaMelo Ball is out, an easier matchup; MIN's G Jaylen Clark is out, an easier matchup; MIN has allowed starting guards 14% fewer steals than average (likely on him: Ayo Dosunmu, Bones Hyland); Ayo Dosunmu can switch onto him (MIN allowed guards 10% fewer steals with him playing; he plays tonight); Donte DiVincenzo can switch onto him (MIN allowed guards 9% fewer steals with him playing; he is out tonight).",
    "result": null
   },
@@ -162080,8 +162080,8 @@
    "line": 2.5,
    "start": "2026-12-25T01:15:00Z",
    "p": 0.389,
-   "price": 0.44,
-   "edge": -0.068,
+   "price": 0.45,
+   "edge": -0.078,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
