@@ -9430,9 +9430,9 @@
    "at": "2026-10-28T03:37:43+00:00",
    "secs": 0.0
   },
-  "props_at": "2026-12-22 16:00 PT",
-  "props_today": 396,
-  "kalshi_props_today": 196,
+  "props_at": "2026-12-22 17:00 PT",
+  "props_today": 397,
+  "kalshi_props_today": 197,
   "kalshi_priced_today": 10,
   "books_on_kalshi_props": {
    "AN Consensus": 196,
@@ -9446,7 +9446,7 @@
    "Parx": 148,
    "Pinnacle": 100,
    "Sleeper": 194,
-   "Underdog": 196,
+   "Underdog": 197,
    "Unibet": 31,
    "bet365": 196,
    "theScore Bet (ex-ESPN BET)": 157
@@ -9457,7 +9457,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 8
+  "kalshi_legs_today": 5
  },
  "shadow": [
   {
@@ -148355,8 +148355,8 @@
    "line": 0.5,
    "start": "2026-12-23T03:30:00Z",
    "p": 0.33,
-   "price": 0.28,
-   "edge": 0.036,
+   "price": 0.29,
+   "edge": 0.026,
    "news": "GSW has allowed starting forwards 5% more threes than average (likely on him: Yaxel Lendeborg, Georges Niang); Kristaps Porzingis can switch onto him (GSW allowed forwards 30% fewer threes with him playing; he is out tonight); Stephen Curry can switch onto him (GSW allowed forwards 27% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -148370,8 +148370,8 @@
    "line": 0.5,
    "start": "2026-12-23T03:30:00Z",
    "p": 0.67,
-   "price": 0.74,
-   "edge": -0.083,
+   "price": 0.73,
+   "edge": -0.074,
    "news": "GSW has allowed starting forwards 5% more threes than average (likely on him: Yaxel Lendeborg, Georges Niang); Kristaps Porzingis can switch onto him (GSW allowed forwards 30% fewer threes with him playing; he is out tonight); Stephen Curry can switch onto him (GSW allowed forwards 27% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -148385,8 +148385,8 @@
    "line": 0.5,
    "start": "2026-12-23T03:30:00Z",
    "p": 0.353,
-   "price": 0.35,
-   "edge": -0.013,
+   "price": 0.36,
+   "edge": -0.023,
    "news": "GSW has allowed bench forwards 10% fewer threes than average (likely on him: Gui Santos, Georges Niang); Kristaps Porzingis can switch onto him (GSW allowed forwards 30% fewer threes with him playing; he is out tonight); Stephen Curry can switch onto him (GSW allowed forwards 27% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -148400,8 +148400,8 @@
    "line": 0.5,
    "start": "2026-12-23T03:30:00Z",
    "p": 0.647,
-   "price": 0.66,
-   "edge": -0.029,
+   "price": 0.65,
+   "edge": -0.019,
    "news": "GSW has allowed bench forwards 10% fewer threes than average (likely on him: Gui Santos, Georges Niang); Kristaps Porzingis can switch onto him (GSW allowed forwards 30% fewer threes with him playing; he is out tonight); Stephen Curry can switch onto him (GSW allowed forwards 27% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -148655,8 +148655,8 @@
    "line": 2.5,
    "start": "2026-12-23T01:00:00Z",
    "p": 0.719,
-   "price": 0.59,
-   "edge": 0.112,
+   "price": 0.58,
+   "edge": 0.122,
    "news": "Taurean Prince is out: Duncan Robinson hit the over in 13/18 games without him vs 1/3 with him; OKC has allowed starting forwards 23% more threes than average; Chet Holmgren can switch onto him (OKC allowed forwards 29% fewer threes with him playing; he is out tonight); Cason Wallace can switch onto him (OKC allowed forwards 27% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -148670,8 +148670,8 @@
    "line": 2.5,
    "start": "2026-12-23T01:00:00Z",
    "p": 0.281,
-   "price": 0.42,
-   "edge": -0.156,
+   "price": 0.43,
+   "edge": -0.166,
    "news": "Taurean Prince is out: Duncan Robinson hit the under in 5/18 games without him vs 2/3 with him; OKC has allowed starting forwards 23% more threes than average; Chet Holmgren can switch onto him (OKC allowed forwards 29% fewer threes with him playing; he is out tonight); Cason Wallace can switch onto him (OKC allowed forwards 27% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -148955,8 +148955,8 @@
    "line": 1.5,
    "start": "2026-12-23T01:00:00Z",
    "p": 0.413,
-   "price": 0.56,
-   "edge": -0.164,
+   "price": 0.55,
+   "edge": -0.154,
    "news": "News: Malpractice by officials putting Shai Gilgeous-Alexander at serious injury risk - Thunderous Intentions Jalen Williams is out: Shai Gilgeous-Alexander hit the over in 20/35 games without him vs 4/5 with him; Cason Wallace is out: Shai Gilgeous-Alexander hit the over in 22/37 games without him vs 2/3 with him; DET's G Cade Cunningham is out, an easier matchup; DET has allowed starting guards 3% more threes than average (likely on him: Daniss Jenkins, Isaiah Joe); Chaz Lanier can switch onto him (DET allowed guards 10% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -149585,8 +149585,8 @@
    "line": 5.5,
    "start": "2026-12-23T01:00:00Z",
    "p": 0.64,
-   "price": 0.47,
-   "edge": 0.153,
+   "price": 0.48,
+   "edge": 0.143,
    "news": "Cade Cunningham is out: Ausar Thompson hit the over in 8/15 games without him vs 6/25 with him; Ebuka Okorie is out: Ausar Thompson hit the over in 9/19 games without him vs 3/7 with him; OKC has allowed starting guards 4% more assists than average (likely on him: Shai Gilgeous-Alexander, Jared McCain); Ajay Mitchell can switch onto him (OKC allowed guards 11% fewer assists with him playing; he is out tonight); Micah Peavy can switch onto him (OKC allowed guards 11% fewer assists with him playing; he plays tonight).",
    "result": null
   },
@@ -149990,8 +149990,8 @@
    "line": 44.5,
    "start": "2026-12-23T03:30:00Z",
    "p": 0.483,
-   "price": 0.47,
-   "edge": -0.004,
+   "price": 0.46,
+   "edge": 0.006,
    "news": "GSW has allowed starting forwards 2% fewer pra than average (likely on him: Yaxel Lendeborg, Georges Niang); Kristaps Porzingis can switch onto him (GSW allowed forwards 11% fewer pra with him playing; he is out tonight); Gui Santos can switch onto him (GSW allowed forwards 11% fewer pra with him playing; he plays tonight).",
    "result": null
   },
@@ -150427,7 +150427,7 @@
    "p": 0.482,
    "price": 0.5,
    "edge": -0.036,
-   "news": "Chet Holmgren is out: Isaiah Hartenstein hit the over in 8/24 games without him vs 4/16 with him; DET has allowed starting centers 13% fewer pra than average; Paul Reed can switch onto him (DET allowed centers 18% fewer pra with him playing; he plays tonight); Jalen Duren can switch onto him (DET allowed centers 16% fewer pra with him playing; he is out tonight).",
+   "news": "Chet Holmgren is out: Isaiah Hartenstein hit the over in 8/24 games without him vs 4/16 with him; DET has allowed starting centers 12% fewer pra than average; Paul Reed can switch onto him (DET allowed centers 18% fewer pra with him playing; he plays tonight); Jalen Duren can switch onto him (DET allowed centers 16% fewer pra with him playing; he is out tonight).",
    "result": null
   },
   {
@@ -150442,7 +150442,7 @@
    "p": 0.518,
    "price": 0.51,
    "edge": -0.009,
-   "news": "Chet Holmgren is out: Isaiah Hartenstein hit the under in 16/24 games without him vs 12/16 with him; DET has allowed starting centers 13% fewer pra than average; Paul Reed can switch onto him (DET allowed centers 18% fewer pra with him playing; he plays tonight); Jalen Duren can switch onto him (DET allowed centers 16% fewer pra with him playing; he is out tonight).",
+   "news": "Chet Holmgren is out: Isaiah Hartenstein hit the under in 16/24 games without him vs 12/16 with him; DET has allowed starting centers 12% fewer pra than average; Paul Reed can switch onto him (DET allowed centers 18% fewer pra with him playing; he plays tonight); Jalen Duren can switch onto him (DET allowed centers 16% fewer pra with him playing; he is out tonight).",
    "result": null
   },
   {
@@ -150755,8 +150755,8 @@
    "line": 9.5,
    "start": "2026-12-23T01:00:00Z",
    "p": 0.414,
-   "price": 0.53,
-   "edge": -0.133,
+   "price": 0.52,
+   "edge": -0.123,
    "news": "Injury report: Day-To-Day: Huerter (calf) is questionable for Wednesday's game against the Grizzlies. Cade Cunningham is out: Kevin Huerter hit the over in 9/20 games without him vs 6/20 with him; Ebuka Okorie is out: Kevin Huerter hit the over in 4/14 games without him vs 5/9 with him; OKC has allowed bench guards 1% fewer points than average (likely on him: Jared McCain, Kenrich Williams); Ajay Mitchell can switch onto him (OKC allowed guards 18% fewer points with him playing; he is out tonight); Josh Dix can switch onto him (OKC allowed guards 18% fewer points with him playing; he plays tonight); minutes trending down (we project 28, his last 5 avg 26 vs 29 over 15).",
    "result": null
   },
@@ -150770,8 +150770,8 @@
    "line": 9.5,
    "start": "2026-12-23T01:00:00Z",
    "p": 0.507,
-   "price": 0.48,
-   "edge": 0.01,
+   "price": 0.49,
+   "edge": -0.0,
    "news": "Injury report: Day-To-Day: Huerter (calf) is questionable for Wednesday's game against the Grizzlies. Cade Cunningham is out: Kevin Huerter hit the under in 11/20 games without him vs 14/20 with him; Ebuka Okorie is out: Kevin Huerter hit the under in 10/14 games without him vs 4/9 with him; OKC has allowed bench guards 1% fewer points than average (likely on him: Jared McCain, Kenrich Williams); Ajay Mitchell can switch onto him (OKC allowed guards 18% fewer points with him playing; he is out tonight); Josh Dix can switch onto him (OKC allowed guards 18% fewer points with him playing; he plays tonight); minutes trending down (we project 28, his last 5 avg 26 vs 29 over 15).",
    "result": null
   },
@@ -150785,8 +150785,8 @@
    "line": 9.5,
    "start": "2026-12-23T01:00:00Z",
    "p": 0.39,
-   "price": 0.5,
-   "edge": -0.128,
+   "price": 0.49,
+   "edge": -0.117,
    "news": "Injury report: Day-To-Day: Reed (wrist) is questionable for Wednesday's game against the Grizzlies. OKC has allowed bench forwards 5% more points than average (likely on him: Brooks Barnhizer); Nikola Topic can switch onto him (OKC allowed forwards 21% fewer points with him playing; he plays tonight); Chet Holmgren can switch onto him (OKC allowed forwards 13% fewer points with him playing; he is out tonight); minutes trending down (we project 23, his last 5 avg 21 vs 24 over 15).",
    "result": null
   },
@@ -150800,8 +150800,8 @@
    "line": 9.5,
    "start": "2026-12-23T01:00:00Z",
    "p": 0.53,
-   "price": 0.51,
-   "edge": 0.003,
+   "price": 0.52,
+   "edge": -0.007,
    "news": "Injury report: Day-To-Day: Reed (wrist) is questionable for Wednesday's game against the Grizzlies. OKC has allowed bench forwards 5% more points than average (likely on him: Brooks Barnhizer); Nikola Topic can switch onto him (OKC allowed forwards 21% fewer points with him playing; he plays tonight); Chet Holmgren can switch onto him (OKC allowed forwards 13% fewer points with him playing; he is out tonight); minutes trending down (we project 23, his last 5 avg 21 vs 24 over 15).",
    "result": null
   },
@@ -151205,8 +151205,8 @@
    "line": 5.5,
    "start": "2026-12-23T03:30:00Z",
    "p": 0.371,
-   "price": 0.39,
-   "edge": -0.036,
+   "price": 0.4,
+   "edge": -0.046,
    "news": "GSW has allowed bench forwards 10% fewer rebounds than average (likely on him: Gui Santos, Georges Niang); Gui Santos can switch onto him (GSW allowed forwards 15% fewer rebounds with him playing; he plays tonight); LJ Cryer can switch onto him (GSW allowed forwards 15% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -151445,8 +151445,8 @@
    "line": 5.5,
    "start": "2026-12-23T01:00:00Z",
    "p": 0.496,
-   "price": 0.53,
-   "edge": -0.051,
+   "price": 0.5,
+   "edge": -0.022,
    "news": "Injury report: Day-To-Day: Reed (wrist) is questionable for Wednesday's game against the Grizzlies. OKC has allowed bench forwards 14% more rebounds than average (likely on him: Brooks Barnhizer).",
    "result": null
   },
@@ -151460,8 +151460,8 @@
    "line": 5.5,
    "start": "2026-12-23T01:00:00Z",
    "p": 0.424,
-   "price": 0.48,
-   "edge": -0.073,
+   "price": 0.51,
+   "edge": -0.103,
    "news": "Injury report: Day-To-Day: Reed (wrist) is questionable for Wednesday's game against the Grizzlies. OKC has allowed bench forwards 14% more rebounds than average (likely on him: Brooks Barnhizer).",
    "result": null
   },
