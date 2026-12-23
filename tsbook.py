@@ -185,7 +185,7 @@ def summary():
     return {"name": "Paper Topstep 50K Combine + funded account, micro NQ, first-5-minute direction", "enabled": c["enabled"],
             "stage": cb.get("kind", "combine"), "fees": st.get("fees", 0), "payouts_kept": st.get("payouts", 0),
             "net": round(st.get("payouts", 0) - st.get("fees", 0), 2), "funded_accounts": st.get("funded_n", 0),
-            "combine": cb, "unrealized": unreal, "to_target": round(c["start"] + c["target"] - cb["balance"], 2),
+            "combine": cb, "unrealized": unreal, "to_target": round(c["start"] + max(c["target"], (cb.get("best_day", 0) / c["cons"]) if c.get("cons") else 0) - cb["balance"], 2),
             "cushion": round(cb["balance"] - cb["floor"], 2), "position": p, "day_pnl": st.get("day_pnl", 0),
             "passed": sum(a.get("result") == "pass" for a in at), "failed": sum(a.get("result") == "fail" for a in at),
             "blown": sum(a.get("result") == "blown" for a in at),
