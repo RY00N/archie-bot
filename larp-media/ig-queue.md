@@ -678,7 +678,7 @@ Note: v2 files are H.264 10-bit HLG in archie-bot larp-media/ (same raw URL patt
 | hourly | r565-plates-coming.mp4 | plates coming #dinner #sushi #finedining #nightlife #latenight | POSTED 12/22 1:38pm PST trial https://www.instagram.com/reel/DhRCS8tp_-y/ |
 | hourly | r566-did-the-wrapping.mp4 | wrapped #ferrari #supercar #carsofinstagram #nightlife #latenight | POSTED 12/23 8:38am PST trial https://www.instagram.com/reel/DhTEwe4h1ON/ |
 | hourly | r567-keep-going.mp4 | keep going #corvette #nightdrive #carsofinstagram #nightlife #latenight | POSTED 12/23 9:38am PST trial https://www.instagram.com/reel/DhTLn9Vhkmz/ |
-| hourly | r568-stockings.mp4 | stockings full #vegas #hotel #holidays #nightlife #latenight | queued (steady clips) |
+| hourly | r568-stockings.mp4 | stockings full #vegas #hotel #holidays #nightlife #latenight | POSTED 12/23 10:38am PST trial https://www.instagram.com/reel/DhTSjBLhXf_/ |
 | hourly | r569-presents.mp4 | presents handled #bmwm4 #rooftop #christmas #nightlife #latenight | queued (steady clips) |
 | hourly | r570-both-halves.mp4 | both halves #lakers #nba #christmas #nightlife #latenight | queued (steady clips) |
 | hourly | r571-one-more-course.mp4 | one more course #dinner #sushi #finedining #nightlife #latenight | queued (steady clips) |
