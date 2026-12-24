@@ -680,7 +680,7 @@ Note: v2 files are H.264 10-bit HLG in archie-bot larp-media/ (same raw URL patt
 | hourly | r567-keep-going.mp4 | keep going #corvette #nightdrive #carsofinstagram #nightlife #latenight | POSTED 12/23 9:38am PST trial https://www.instagram.com/reel/DhTLn9Vhkmz/ |
 | hourly | r568-stockings.mp4 | stockings full #vegas #hotel #holidays #nightlife #latenight | POSTED 12/23 10:38am PST trial https://www.instagram.com/reel/DhTSjBLhXf_/ |
 | hourly | r569-presents.mp4 | presents handled #bmwm4 #rooftop #christmas #nightlife #latenight | POSTED 12/23 11:39am PST trial https://www.instagram.com/reel/DhTZe9PhNoW/ |
-| hourly | r570-both-halves.mp4 | both halves #lakers #nba #christmas #nightlife #latenight | queued (steady clips) |
+| hourly | r570-both-halves.mp4 | both halves #lakers #nba #christmas #nightlife #latenight | POSTED 12/24 8:39am PST trial https://www.instagram.com/reel/DhVppHVpRgh/ |
 | hourly | r571-one-more-course.mp4 | one more course #dinner #sushi #finedining #nightlife #latenight | queued (steady clips) |
 | hourly | r572-picked-ferrari.mp4 | ferrari it is #ferrari #supercar #carsofinstagram #nightlife #latenight | queued (steady clips) |
 | hourly | r573-paid-tolls.mp4 | tolls covered #bmwm4 #nightdrive #christmas #nightlife #latenight | queued (steady clips) |
