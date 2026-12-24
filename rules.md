@@ -173,3 +173,4 @@ Moves to an Interactive Brokers paper account once Ryan opens one.
 - 2026-12-22 dtsbook: if a leftover position was already sold by another bot (the main bot's open cleanup sold yesterday's 833 PSQ at 9:30 today), dtsbook now books that sale from the filled sell order instead of clearing it unlogged.
 - 2026-12-23: tsbook pnl.json to_target now counts the 50% best-day rule (profit needed = max(target, best day / 0.5)); display only, trading unchanged.
 - 2026-12-23 f5book: heavy-volume days use a 1.56% QQQ-leg stop (was 1.65%) and hold to 3:45pm ET (was 3:40). Lab on refreshed data (live 1284/1024/339 dd 179/124/61): 1308/1033/348 dd 179/124/61; sign-flip -897/-636/-202.
+- 2026-12-24 f5book: heavy-volume QQQ size x1.2 (was x1.15). Lab (live 1308/1033/348 dd 179/124/61): 1311/1035/349 dd same; sign-flip -894/-639/-201. Small edge, passes the strict rule.
