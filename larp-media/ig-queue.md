@@ -691,3 +691,9 @@ Note: v2 files are H.264 10-bit HLG in archie-bot larp-media/ (same raw URL patt
 | hourly | r578-bring-both.mp4 | bring both #ferrari #bmwm4 #carsofinstagram #nightlife #latenight | queued (steady clips) |
 | hourly | r579-new-years-too.mp4 | new years too #vegas #hotel #newyears #nightlife #latenight | queued (steady clips) |
 | hourly | r580-circle-block.mp4 | one more lap #bmwm4 #nightdrive #carsofinstagram #nightlife #latenight | queued (steady clips) |
+| hourly | r581-finish-strong.mp4 | finish strong #bmwm4 #rooftop #carsofinstagram #nightlife #latenight | queued (steady clips) |
+| hourly | r582-last-shot.mp4 | last shot #lakers #nba #gamenight #nightlife #latenight | queued (steady clips) |
+| hourly | r583-good-stuff.mp4 | the good stuff #dinner #sushi #newyearseve #nightlife #latenight | queued (steady clips) |
+| hourly | r584-every-color.mp4 | every color #ferrari #supercar #carsofinstagram #nightlife #latenight | queued (steady clips) |
+| hourly | r585-ring-it-in.mp4 | ring it in #corvette #nightdrive #newyears #nightlife #latenight | queued (steady clips) |
+| hourly | r586-penthouse.mp4 | penthouse #hotel #mclaren #newyearseve #nightlife #latenight | queued (steady clips) |
