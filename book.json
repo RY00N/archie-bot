@@ -9595,7 +9595,7 @@
    "at": "2026-10-28T03:37:43+00:00",
    "secs": 0.0
   },
-  "props_at": "2026-12-23 19:00 PT",
+  "props_at": "2026-12-23 20:00 PT",
   "props_today": 376,
   "kalshi_props_today": 173,
   "kalshi_priced_today": 4,
@@ -9610,7 +9610,7 @@
    "Fanatics": 139,
    "Parx": 130,
    "Pinnacle": 85,
-   "Sleeper": 140,
+   "Sleeper": 170,
    "Underdog": 173,
    "Unibet": 31,
    "bet365": 173,
@@ -9622,7 +9622,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 5
+  "kalshi_legs_today": 0
  },
  "shadow": [
   {
@@ -154925,8 +154925,8 @@
    "line": 3.5,
    "start": "2026-12-24T03:30:00Z",
    "p": 0.552,
-   "price": 0.57,
-   "edge": -0.035,
+   "price": 0.56,
+   "edge": -0.025,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -154940,8 +154940,8 @@
    "line": 3.5,
    "start": "2026-12-24T03:30:00Z",
    "p": 0.448,
-   "price": 0.44,
-   "edge": -0.009,
+   "price": 0.45,
+   "edge": -0.019,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -157580,8 +157580,8 @@
    "line": 34.5,
    "start": "2026-12-24T03:30:00Z",
    "p": 0.526,
-   "price": 0.54,
-   "edge": -0.031,
+   "price": 0.53,
+   "edge": -0.021,
    "news": "News: Is Steph Curry playing tonight? Latest NBA injury update for Warriors vs. Clippers - FanSided Moses Moody is out: Stephen Curry hit the under in 14/25 games without him vs 7/15 with him; minutes trending up (we project 30, his last 5 avg 31 vs 29 over 15).",
    "result": null
   },
@@ -157625,8 +157625,8 @@
    "line": 14.5,
    "start": "2026-12-24T03:30:00Z",
    "p": 0.495,
-   "price": 0.5,
-   "edge": -0.023,
+   "price": 0.49,
+   "edge": -0.012,
    "news": "GSW has allowed bench forwards 2% fewer pra than average (likely on him: Gui Santos, Georges Niang); Kristaps Porzingis can switch onto him (GSW allowed forwards 12% fewer pra with him playing; he is out tonight); Gui Santos can switch onto him (GSW allowed forwards 10% fewer pra with him playing; he plays tonight).",
    "result": null
   },
@@ -161825,8 +161825,8 @@
    "line": 3.5,
    "start": "2026-12-24T03:30:00Z",
    "p": 0.554,
-   "price": 0.52,
-   "edge": 0.017,
+   "price": 0.51,
+   "edge": 0.027,
    "news": "News: Is Steph Curry playing tonight? Latest NBA injury update for Warriors vs. Clippers - FanSided Moses Moody is out: Stephen Curry hit the over in 12/25 games without him vs 4/15 with him.",
    "result": null
   },
@@ -161885,8 +161885,8 @@
    "line": 5.5,
    "start": "2026-12-24T03:30:00Z",
    "p": 0.453,
-   "price": 0.46,
-   "edge": -0.024,
+   "price": 0.45,
+   "edge": -0.014,
    "news": "GSW has allowed starting forwards 3% fewer rebounds than average (likely on him: Yaxel Lendeborg, Draymond Green); Gui Santos can switch onto him (GSW allowed forwards 15% fewer rebounds with him playing; he plays tonight); Kristaps Porzingis can switch onto him (GSW allowed forwards 14% fewer rebounds with him playing; he is out tonight).",
    "result": null
   },
@@ -161900,8 +161900,8 @@
    "line": 5.5,
    "start": "2026-12-24T03:30:00Z",
    "p": 0.547,
-   "price": 0.55,
-   "edge": -0.02,
+   "price": 0.56,
+   "edge": -0.03,
    "news": "GSW has allowed starting forwards 3% fewer rebounds than average (likely on him: Yaxel Lendeborg, Draymond Green); Gui Santos can switch onto him (GSW allowed forwards 15% fewer rebounds with him playing; he plays tonight); Kristaps Porzingis can switch onto him (GSW allowed forwards 14% fewer rebounds with him playing; he is out tonight).",
    "result": null
   },
@@ -165380,8 +165380,8 @@
    "line": 3.5,
    "start": "2026-12-25T01:15:00Z",
    "p": 0.611,
-   "price": 0.6,
-   "edge": -0.006,
+   "price": 0.59,
+   "edge": 0.004,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
