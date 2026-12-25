@@ -9761,7 +9761,7 @@
    "secs": 0.0
   },
   "props_at": "2026-12-25 15:00 PT",
-  "props_today": 456,
+  "props_today": 455,
   "kalshi_props_today": 161,
   "kalshi_priced_today": 16,
   "books_on_kalshi_props": {
@@ -153771,8 +153771,8 @@
    "line": 1.5,
    "start": "2026-12-26T01:00:00Z",
    "p": 0.618,
-   "price": 0.58,
-   "edge": 0.021,
+   "price": 0.57,
+   "edge": 0.031,
    "news": "MIN's G LaMelo Ball is out, an easier matchup; MIN's G Jaylen Clark is out, an easier matchup; MIN has allowed starting guards 5% fewer assists than average (likely on him: Ayo Dosunmu, Terrence Shannon Jr.).",
    "result": null
   },
@@ -162426,8 +162426,8 @@
    "line": 44.5,
    "start": "2026-12-27T01:00:00Z",
    "p": 0.507,
-   "price": 0.54,
-   "edge": -0.05,
+   "price": 0.55,
+   "edge": -0.06,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
