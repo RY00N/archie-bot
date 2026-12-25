@@ -359,6 +359,8 @@ def step(bot, log):
     pl = _last.get("ploc"); x = c.get("close_extreme_pct", .15)
     if c.get("close_extreme_mult") and not _shares(c) and pl is not None and ((pl < x and side < 0) or (pl > 1 - x and side > 0)):
         mult *= c["close_extreme_mult"]; why += f" (yesterday closed at {pl:.0%} of its range, same way, size x{c['close_extreme_mult']})"  # 11/20 lab
+    if c.get("put_low_mult") and not _shares(c) and pl is not None and side < 0 and pl <= c.get("put_low_pct", .2):
+        mult *= c["put_low_mult"]; why += f" (put after a close in the bottom {c.get('put_low_pct', .2):.0%} of yesterday's range, size x{c['put_low_mult']})"  # 12/25 lab
     fm = _last.get("f5move")
     if c.get("tiny_f5_mult") and not _shares(c) and not _last.get("fade") and fm is not None and fm < c.get("tiny_f5_pct", .1):
         mult *= c["tiny_f5_mult"]; why += f" (first 5 min moved only {fm:.2f}%, size x{c['tiny_f5_mult']})"  # 12/08 lab

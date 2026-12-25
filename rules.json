@@ -291,7 +291,9 @@
       "2028-01-26"
     ],
     "call_mult": 0.95,
-    "put_high_mult": 1.1
+    "put_high_mult": 1.1,
+    "put_low_mult": 1.15,
+    "put_low_pct": 0.2
   },
   "dtsbook": {
     "enabled": true,
