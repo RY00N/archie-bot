@@ -692,7 +692,7 @@ Note: v2 files are H.264 10-bit HLG in archie-bot larp-media/ (same raw URL patt
 | hourly | r579-new-years-too.mp4 | new years too #vegas #hotel #newyears #nightlife #latenight | POSTED 12/25 8:38am PST trial https://www.instagram.com/reel/DhYOVbvyF2c/ |
 | hourly | r580-circle-block.mp4 | one more lap #bmwm4 #nightdrive #carsofinstagram #nightlife #latenight | POSTED 12/25 9:37am PST trial https://www.instagram.com/reel/DhYVLgpNe10/ |
 | hourly | r581-finish-strong.mp4 | finish strong #bmwm4 #rooftop #carsofinstagram #nightlife #latenight | POSTED 12/25 10:38am PST trial https://www.instagram.com/reel/DhYcFvah9kU/ |
-| hourly | r582-last-shot.mp4 | last shot #lakers #nba #gamenight #nightlife #latenight | queued (steady clips) |
+| hourly | r582-last-shot.mp4 | last shot #lakers #nba #gamenight #nightlife #latenight | POSTED 12/25 11:38am PST trial https://www.instagram.com/reel/DhYi7iZhyjF/ |
 | hourly | r583-good-stuff.mp4 | the good stuff #dinner #sushi #newyearseve #nightlife #latenight | queued (steady clips) |
 | hourly | r584-every-color.mp4 | every color #ferrari #supercar #carsofinstagram #nightlife #latenight | queued (steady clips) |
 | hourly | r585-ring-it-in.mp4 | ring it in #corvette #nightdrive #newyears #nightlife #latenight | queued (steady clips) |
