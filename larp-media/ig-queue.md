@@ -690,7 +690,7 @@ Note: v2 files are H.264 10-bit HLG in archie-bot larp-media/ (same raw URL patt
 | hourly | r577-kept-reservation.mp4 | still booked #dinner #sushi #finedining #nightlife #latenight | POSTED 12/24 3:38pm PST trial https://www.instagram.com/reel/DhWZpIiB74b/ |
 | hourly | r578-bring-both.mp4 | bring both #ferrari #bmwm4 #carsofinstagram #nightlife #latenight | POSTED 12/24 4:39pm PST trial https://www.instagram.com/reel/DhWgm8yBFKp/ |
 | hourly | r579-new-years-too.mp4 | new years too #vegas #hotel #newyears #nightlife #latenight | POSTED 12/25 8:38am PST trial https://www.instagram.com/reel/DhYOVbvyF2c/ |
-| hourly | r580-circle-block.mp4 | one more lap #bmwm4 #nightdrive #carsofinstagram #nightlife #latenight | queued (steady clips) |
+| hourly | r580-circle-block.mp4 | one more lap #bmwm4 #nightdrive #carsofinstagram #nightlife #latenight | POSTED 12/25 9:37am PST trial https://www.instagram.com/reel/DhYVLgpNe10/ |
 | hourly | r581-finish-strong.mp4 | finish strong #bmwm4 #rooftop #carsofinstagram #nightlife #latenight | queued (steady clips) |
 | hourly | r582-last-shot.mp4 | last shot #lakers #nba #gamenight #nightlife #latenight | queued (steady clips) |
 | hourly | r583-good-stuff.mp4 | the good stuff #dinner #sushi #newyearseve #nightlife #latenight | queued (steady clips) |
