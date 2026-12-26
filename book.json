@@ -9860,7 +9860,7 @@
    "secs": 0.0
   },
   "props_at": "2026-12-26 01:00 PT",
-  "props_today": 1841,
+  "props_today": 1845,
   "kalshi_props_today": 328,
   "kalshi_priced_today": 25,
   "books_on_kalshi_props": {
@@ -161850,8 +161850,8 @@
    "line": 7.5,
    "start": "2026-12-26T20:30:00Z",
    "p": 0.495,
-   "price": 0.54,
-   "edge": -0.062,
+   "price": 0.53,
+   "edge": -0.052,
    "news": "ATL's C Jock Landale is out, an easier matchup; ATL has allowed bench centers 18% more rebounds than average; Mouhamed Gueye can switch onto him (ATL allowed centers 9% fewer rebounds with him playing; he is out tonight).",
    "result": null
   },
@@ -161865,8 +161865,8 @@
    "line": 7.5,
    "start": "2026-12-26T20:30:00Z",
    "p": 0.495,
-   "price": 0.47,
-   "edge": 0.008,
+   "price": 0.48,
+   "edge": -0.002,
    "news": "ATL's C Jock Landale is out, an easier matchup; ATL has allowed bench centers 18% more rebounds than average; Mouhamed Gueye can switch onto him (ATL allowed centers 9% fewer rebounds with him playing; he is out tonight).",
    "result": null
   },
@@ -161880,8 +161880,8 @@
    "line": 9.5,
    "start": "2026-12-26T23:00:00Z",
    "p": 0.504,
-   "price": 0.86,
-   "edge": -0.364,
+   "price": 0.48,
+   "edge": 0.007,
    "news": "Moritz Wagner is out: Day'Ron Sharpe hit the over in 5/13 games without him vs 4/15 with him; NOP has allowed starting centers 11% more rebounds than average.",
    "result": null
   },
@@ -161895,8 +161895,8 @@
    "line": 9.5,
    "start": "2026-12-26T23:00:00Z",
    "p": 0.496,
-   "price": 0.76,
-   "edge": -0.277,
+   "price": 0.64,
+   "edge": -0.16,
    "news": "Moritz Wagner is out: Day'Ron Sharpe hit the under in 8/13 games without him vs 11/15 with him; NOP has allowed starting centers 11% more rebounds than average.",
    "result": null
   },
@@ -161910,8 +161910,8 @@
    "line": 5.5,
    "start": "2026-12-26T23:00:00Z",
    "p": 0.574,
-   "price": 0.88,
-   "edge": -0.313,
+   "price": 0.57,
+   "edge": -0.013,
    "news": "NOP has allowed starting forwards 26% more rebounds than average.",
    "result": null
   },
@@ -161925,8 +161925,8 @@
    "line": 5.5,
    "start": "2026-12-26T23:00:00Z",
    "p": 0.426,
-   "price": 0.71,
-   "edge": -0.298,
+   "price": 0.57,
+   "edge": -0.161,
    "news": "NOP has allowed starting forwards 26% more rebounds than average.",
    "result": null
   },
@@ -161940,8 +161940,23 @@
    "line": 7.5,
    "start": "2026-12-26T23:00:00Z",
    "p": 0.517,
-   "price": 0.76,
-   "edge": -0.256,
+   "price": 0.61,
+   "edge": -0.11,
+   "news": "NOP has allowed starting forwards 26% more rebounds than average.",
+   "result": null
+  },
+  {
+   "date": "2026-12-26",
+   "ticker": "KXNBAREB-26DEC26NOPBKN-BKNJRANDLE30-8",
+   "league": "nba",
+   "player": "Julius Randle",
+   "stat": "rebounds",
+   "side": "over",
+   "line": 7.5,
+   "start": "2026-12-26T23:00:00Z",
+   "p": 0.483,
+   "price": 0.44,
+   "edge": 0.026,
    "news": "NOP has allowed starting forwards 26% more rebounds than average.",
    "result": null
   },
@@ -161955,8 +161970,8 @@
    "line": 7.5,
    "start": "2026-12-26T23:00:00Z",
    "p": 0.463,
-   "price": 0.45,
-   "edge": -0.004,
+   "price": 0.37,
+   "edge": 0.077,
    "news": "BKN has allowed bench centers 4% more rebounds than average; Chaney Johnson can switch onto him (BKN allowed centers 21% fewer rebounds with him playing; he is out tonight); Moritz Wagner can switch onto him (BKN allowed centers 14% fewer rebounds with him playing; he is out tonight).",
    "result": null
   },
@@ -161970,8 +161985,8 @@
    "line": 7.5,
    "start": "2026-12-26T23:00:00Z",
    "p": 0.537,
-   "price": 0.77,
-   "edge": -0.245,
+   "price": 0.67,
+   "edge": -0.148,
    "news": "BKN has allowed bench centers 4% more rebounds than average; Chaney Johnson can switch onto him (BKN allowed centers 21% fewer rebounds with him playing; he is out tonight); Moritz Wagner can switch onto him (BKN allowed centers 14% fewer rebounds with him playing; he is out tonight).",
    "result": null
   },
@@ -161985,8 +162000,8 @@
    "line": 3.5,
    "start": "2026-12-26T23:00:00Z",
    "p": 0.54,
-   "price": 0.75,
-   "edge": -0.223,
+   "price": 0.59,
+   "edge": -0.067,
    "news": "BKN has allowed starting guards 1% fewer rebounds than average (likely on him: Mikel Brown Jr., Egor Demin); Julius Randle can switch onto him (BKN allowed guards 19% fewer rebounds with him playing; he plays tonight); Keon Ellis can switch onto him (BKN allowed guards 18% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -162000,8 +162015,8 @@
    "line": 3.5,
    "start": "2026-12-26T23:00:00Z",
    "p": 0.46,
-   "price": 0.92,
-   "edge": -0.465,
+   "price": 0.54,
+   "edge": -0.097,
    "news": "BKN has allowed starting guards 1% fewer rebounds than average (likely on him: Mikel Brown Jr., Egor Demin); Julius Randle can switch onto him (BKN allowed guards 19% fewer rebounds with him playing; he plays tonight); Keon Ellis can switch onto him (BKN allowed guards 18% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -162015,8 +162030,23 @@
    "line": 3.5,
    "start": "2026-12-26T23:00:00Z",
    "p": 0.524,
-   "price": 0.74,
-   "edge": -0.229,
+   "price": 0.62,
+   "edge": -0.112,
+   "news": "BKN has allowed bench forwards 5% fewer rebounds than average (likely on him: Noah Clowney, Joshua Jefferson); Noah Clowney can switch onto him (BKN allowed forwards 15% fewer rebounds with him playing; he plays tonight); Michael Porter Jr. can switch onto him (BKN allowed forwards 13% fewer rebounds with him playing; he plays tonight).",
+   "result": null
+  },
+  {
+   "date": "2026-12-26",
+   "ticker": "KXNBAREB-26DEC26NOPBKN-NOPSBEY41-4",
+   "league": "nba",
+   "player": "Saddiq Bey",
+   "stat": "rebounds",
+   "side": "over",
+   "line": 3.5,
+   "start": "2026-12-26T23:00:00Z",
+   "p": 0.476,
+   "price": 0.53,
+   "edge": -0.071,
    "news": "BKN has allowed bench forwards 5% fewer rebounds than average (likely on him: Noah Clowney, Joshua Jefferson); Noah Clowney can switch onto him (BKN allowed forwards 15% fewer rebounds with him playing; he plays tonight); Michael Porter Jr. can switch onto him (BKN allowed forwards 13% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -162030,8 +162060,8 @@
    "line": 5.5,
    "start": "2026-12-26T23:00:00Z",
    "p": 0.511,
-   "price": 0.75,
-   "edge": -0.252,
+   "price": 0.59,
+   "edge": -0.096,
    "news": "BKN has allowed starting forwards 6% fewer rebounds than average (likely on him: Noah Clowney, Michael Porter Jr.); Noah Clowney can switch onto him (BKN allowed forwards 15% fewer rebounds with him playing; he plays tonight); Michael Porter Jr. can switch onto him (BKN allowed forwards 13% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -162045,8 +162075,8 @@
    "line": 5.5,
    "start": "2026-12-26T23:00:00Z",
    "p": 0.489,
-   "price": 0.71,
-   "edge": -0.235,
+   "price": 0.56,
+   "edge": -0.088,
    "news": "BKN has allowed starting forwards 6% fewer rebounds than average (likely on him: Noah Clowney, Michael Porter Jr.); Noah Clowney can switch onto him (BKN allowed forwards 15% fewer rebounds with him playing; he plays tonight); Michael Porter Jr. can switch onto him (BKN allowed forwards 13% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -162165,8 +162195,8 @@
    "line": 3.5,
    "start": "2026-12-27T01:00:00Z",
    "p": 0.549,
-   "price": 0.56,
-   "edge": -0.028,
+   "price": 0.55,
+   "edge": -0.018,
    "news": "DAL has allowed starting guards 8% fewer rebounds than average (likely on him: Max Christie); Zaccharie Risacher can switch onto him (DAL allowed guards 21% fewer rebounds with him playing; he plays tonight); Caleb Martin can switch onto him (DAL allowed guards 20% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -162390,8 +162420,8 @@
    "line": 5.5,
    "start": "2026-12-26T18:00:00Z",
    "p": 0.465,
-   "price": 0.54,
-   "edge": -0.092,
+   "price": 0.56,
+   "edge": -0.112,
    "news": "POR has allowed starting centers 1% more rebounds than average (likely on him: Donovan Clingan).",
    "result": null
   },
@@ -164579,10 +164609,10 @@
    "side": "over",
    "line": 34.5,
    "start": "2026-12-27T18:00:00Z",
-   "p": 0.49,
+   "p": 0.44,
    "price": 0.47,
-   "edge": 0.003,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.047,
+   "news": "News: Life Preserver in Baltimore: Ravens Finalize Trade for Jacoby Brissett Following Jackson\u2019s Devastating Injury - NGSC Sports -",
    "result": null
   },
   {
@@ -164597,7 +164627,7 @@
    "p": 0.51,
    "price": 0.54,
    "edge": -0.047,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: Life Preserver in Baltimore: Ravens Finalize Trade for Jacoby Brissett Following Jackson\u2019s Devastating Injury - NGSC Sports -",
    "result": null
   },
   {
@@ -164759,10 +164789,10 @@
    "side": "over",
    "line": 30.5,
    "start": "2026-12-27T18:00:00Z",
-   "p": 0.455,
+   "p": 0.505,
    "price": 0.51,
-   "edge": -0.072,
-   "news": "News: Vita Vea has benefited from Baker Mayfield's struggles more than anyone - The Pewter Plank",
+   "edge": -0.022,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -164777,7 +164807,7 @@
    "p": 0.495,
    "price": 0.53,
    "edge": -0.052,
-   "news": "News: Vita Vea has benefited from Baker Mayfield's struggles more than anyone - The Pewter Plank",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -164909,10 +164939,10 @@
    "side": "over",
    "line": 19.5,
    "start": "2026-12-27T18:00:00Z",
-   "p": 0.505,
+   "p": 0.455,
    "price": 0.5,
-   "edge": -0.012,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.062,
+   "news": "News: Life Preserver in Baltimore: Ravens Finalize Trade for Jacoby Brissett Following Jackson\u2019s Devastating Injury - NGSC Sports -",
    "result": null
   },
   {
@@ -164927,7 +164957,7 @@
    "p": 0.495,
    "price": 0.51,
    "edge": -0.032,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: Life Preserver in Baltimore: Ravens Finalize Trade for Jacoby Brissett Following Jackson\u2019s Devastating Injury - NGSC Sports -",
    "result": null
   },
   {
@@ -165029,10 +165059,10 @@
    "side": "over",
    "line": 19.5,
    "start": "2026-12-27T18:00:00Z",
-   "p": 0.46,
+   "p": 0.51,
    "price": 0.55,
-   "edge": -0.107,
-   "news": "News: Vita Vea has benefited from Baker Mayfield's struggles more than anyone - The Pewter Plank",
+   "edge": -0.057,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -165047,7 +165077,7 @@
    "p": 0.49,
    "price": 0.49,
    "edge": -0.017,
-   "news": "News: Vita Vea has benefited from Baker Mayfield's struggles more than anyone - The Pewter Plank",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -165239,10 +165269,10 @@
    "side": "over",
    "line": 0.5,
    "start": "2026-12-27T18:00:00Z",
-   "p": 0.51,
+   "p": 0.46,
    "price": 0.53,
-   "edge": -0.037,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.087,
+   "news": "News: Life Preserver in Baltimore: Ravens Finalize Trade for Jacoby Brissett Following Jackson\u2019s Devastating Injury - NGSC Sports -",
    "result": null
   },
   {
@@ -165257,7 +165287,7 @@
    "p": 0.49,
    "price": 0.48,
    "edge": -0.007,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: Life Preserver in Baltimore: Ravens Finalize Trade for Jacoby Brissett Following Jackson\u2019s Devastating Injury - NGSC Sports -",
    "result": null
   },
   {
@@ -165419,10 +165449,10 @@
    "side": "over",
    "line": 0.5,
    "start": "2026-12-27T18:00:00Z",
-   "p": 0.492,
+   "p": 0.542,
    "price": 0.52,
-   "edge": -0.045,
-   "news": "News: Vita Vea has benefited from Baker Mayfield's struggles more than anyone - The Pewter Plank",
+   "edge": 0.005,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -165437,7 +165467,7 @@
    "p": 0.458,
    "price": 0.51,
    "edge": -0.069,
-   "news": "News: Vita Vea has benefited from Baker Mayfield's struggles more than anyone - The Pewter Plank",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -165659,10 +165689,10 @@
    "side": "over",
    "line": 1.5,
    "start": "2026-12-27T18:00:00Z",
-   "p": 0.456,
+   "p": 0.406,
    "price": 0.43,
-   "edge": 0.009,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "edge": -0.041,
+   "news": "News: Life Preserver in Baltimore: Ravens Finalize Trade for Jacoby Brissett Following Jackson\u2019s Devastating Injury - NGSC Sports -",
    "result": null
   },
   {
@@ -165677,7 +165707,7 @@
    "p": 0.544,
    "price": 0.6,
    "edge": -0.073,
-   "news": "No injury or off-field red flags in the last 3 days.",
+   "news": "News: Life Preserver in Baltimore: Ravens Finalize Trade for Jacoby Brissett Following Jackson\u2019s Devastating Injury - NGSC Sports -",
    "result": null
   },
   {
@@ -165869,10 +165899,10 @@
    "side": "over",
    "line": 1.5,
    "start": "2026-12-27T18:00:00Z",
-   "p": 0.345,
+   "p": 0.395,
    "price": 0.42,
-   "edge": -0.092,
-   "news": "News: Vita Vea has benefited from Baker Mayfield's struggles more than anyone - The Pewter Plank",
+   "edge": -0.042,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -165887,7 +165917,7 @@
    "p": 0.605,
    "price": 0.6,
    "edge": -0.012,
-   "news": "News: Vita Vea has benefited from Baker Mayfield's struggles more than anyone - The Pewter Plank",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -166472,7 +166502,7 @@
    "p": 0.467,
    "price": 0.51,
    "edge": -0.06,
-   "news": "News: Jaylen Warren\u2019s Slump Has Steelers Beat Searching for Answers Before Panthers - Athlon Sports",
+   "news": "News: 10 Fantasy Football Takeaways from Week 15: Jaylen Warren struggles, Harold Fannin heats up - NBC Sports",
    "result": null
   },
   {
@@ -166487,7 +166517,7 @@
    "p": 0.483,
    "price": 0.5,
    "edge": -0.035,
-   "news": "News: Jaylen Warren\u2019s Slump Has Steelers Beat Searching for Answers Before Panthers - Athlon Sports",
+   "news": "News: 10 Fantasy Football Takeaways from Week 15: Jaylen Warren struggles, Harold Fannin heats up - NBC Sports",
    "result": null
   },
   {
@@ -166830,8 +166860,8 @@
    "line": 1.5,
    "start": "2026-12-27T18:00:00Z",
    "p": 0.656,
-   "price": 0.57,
-   "edge": 0.069,
+   "price": 0.58,
+   "edge": 0.059,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -169140,8 +169170,8 @@
    "line": 20.5,
    "start": "2026-12-27T21:05:00Z",
    "p": 0.42,
-   "price": 0.5,
-   "edge": -0.098,
+   "price": 0.49,
+   "edge": -0.087,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -169439,10 +169469,10 @@
    "side": "over",
    "line": 14.5,
    "start": "2026-12-27T18:00:00Z",
-   "p": 0.446,
+   "p": 0.496,
    "price": 0.52,
-   "edge": -0.091,
-   "news": "News: Vita Vea has benefited from Baker Mayfield's struggles more than anyone - The Pewter Plank",
+   "edge": -0.041,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -169457,7 +169487,7 @@
    "p": 0.504,
    "price": 0.5,
    "edge": -0.013,
-   "news": "News: Vita Vea has benefited from Baker Mayfield's struggles more than anyone - The Pewter Plank",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
