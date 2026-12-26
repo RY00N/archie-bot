@@ -9860,26 +9860,26 @@
    "secs": 0.0
   },
   "props_at": "2026-12-26 04:00 PT",
-  "props_today": 1968,
-  "kalshi_props_today": 500,
+  "props_today": 1975,
+  "kalshi_props_today": 506,
   "kalshi_priced_today": 28,
   "books_on_kalshi_props": {
-   "AN Consensus": 499,
-   "AN Open": 500,
+   "AN Consensus": 505,
+   "AN Open": 506,
    "BetMGM": 83,
-   "BetRivers": 257,
-   "Caesars": 406,
-   "DraftKings": 403,
-   "FanDuel": 415,
-   "Fanatics": 343,
+   "BetRivers": 261,
+   "Caesars": 412,
+   "DraftKings": 406,
+   "FanDuel": 421,
+   "Fanatics": 344,
    "Hard Rock Bet": 59,
-   "Parx": 284,
+   "Parx": 288,
    "Pinnacle": 90,
-   "Sleeper": 490,
-   "Underdog": 500,
+   "Sleeper": 496,
+   "Underdog": 506,
    "Unibet": 28,
-   "bet365": 500,
-   "theScore Bet (ex-ESPN BET)": 408
+   "bet365": 505,
+   "theScore Bet (ex-ESPN BET)": 414
   },
   "data_files": [
    "mlb.sqlite",
@@ -161055,8 +161055,8 @@
    "line": 1.5,
    "start": "2026-12-26T23:00:00Z",
    "p": 0.457,
-   "price": 0.45,
-   "edge": -0.01,
+   "price": 0.46,
+   "edge": -0.02,
    "news": "BKN has allowed starting guards 6% fewer threes than average (likely on him: Mikel Brown Jr., Egor Demin); Grant Nelson can switch onto him (BKN allowed guards 31% fewer threes with him playing; he plays tonight); Keon Ellis can switch onto him (BKN allowed guards 22% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -161490,8 +161490,8 @@
    "line": 0.5,
    "start": "2026-12-26T18:00:00Z",
    "p": 0.342,
-   "price": 0.43,
-   "edge": -0.105,
+   "price": 0.45,
+   "edge": -0.125,
    "news": "Injury report: Questionable: Injury/Illness - Mid back soreness (official NBA report) Justin Champagnie is out: Anthony Davis hit the over in 9/23 games without him vs 1/3 with him; POR has allowed starting forwards 14% fewer threes than average (likely on him: Deni Avdija, Toumani Camara); Robert Williams III can switch onto him (POR allowed forwards 12% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -161550,8 +161550,8 @@
    "line": 1.5,
    "start": "2026-12-26T18:00:00Z",
    "p": 0.328,
-   "price": 0.32,
-   "edge": -0.007,
+   "price": 0.33,
+   "edge": -0.017,
    "news": "POR has allowed starting forwards 14% fewer threes than average (likely on him: Deni Avdija, Toumani Camara); Robert Williams III can switch onto him (POR allowed forwards 12% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -162195,8 +162195,8 @@
    "line": 3.5,
    "start": "2026-12-27T03:30:00Z",
    "p": 0.505,
-   "price": 0.49,
-   "edge": -0.002,
+   "price": 0.48,
+   "edge": 0.008,
    "news": "MEM has allowed starting forwards 9% fewer assists than average (likely on him: Cedric Coward, Kris Murray); Cam Spencer can switch onto him (MEM allowed forwards 19% fewer assists with him playing; he plays tonight); Jaylen Wells can switch onto him (MEM allowed forwards 18% fewer assists with him playing; he plays tonight).",
    "result": null
   },
@@ -162720,8 +162720,8 @@
    "line": 24.5,
    "start": "2026-12-26T23:00:00Z",
    "p": 0.427,
-   "price": 0.53,
-   "edge": -0.12,
+   "price": 0.52,
+   "edge": -0.11,
    "news": "Injury report: Day-To-Day: Murphy (knees) is probable for Wednesday's game against the Lakers.",
    "result": null
   },
@@ -164355,8 +164355,8 @@
    "line": 7.5,
    "start": "2026-12-26T23:00:00Z",
    "p": 0.489,
-   "price": 0.45,
-   "edge": 0.022,
+   "price": 0.46,
+   "edge": 0.012,
    "news": "NOP has allowed starting forwards 26% more rebounds than average.",
    "result": null
   },
@@ -165000,8 +165000,8 @@
    "line": 5.5,
    "start": "2026-12-27T00:00:00Z",
    "p": 0.321,
-   "price": 0.44,
-   "edge": -0.136,
+   "price": 0.43,
+   "edge": -0.126,
    "news": "RJ Barrett is out: Allen Graves hit the over in 0/2 games without him vs 1/11 with him; ORL has allowed starting forwards 5% fewer rebounds than average (likely on him: Tristan da Silva, Jamal Cain); Anthony Black can switch onto him (ORL allowed forwards 20% fewer rebounds with him playing; he plays tonight); Kevin Porter Jr. can switch onto him (ORL allowed forwards 16% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -165015,8 +165015,8 @@
    "line": 5.5,
    "start": "2026-12-27T00:00:00Z",
    "p": 0.679,
-   "price": 0.57,
-   "edge": 0.092,
+   "price": 0.59,
+   "edge": 0.072,
    "news": "RJ Barrett is out: Allen Graves hit the under in 2/2 games without him vs 10/11 with him; ORL has allowed starting forwards 5% fewer rebounds than average (likely on him: Tristan da Silva, Jamal Cain); Anthony Black can switch onto him (ORL allowed forwards 20% fewer rebounds with him playing; he plays tonight); Kevin Porter Jr. can switch onto him (ORL allowed forwards 16% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -166412,7 +166412,7 @@
    "p": 0.442,
    "price": 0.59,
    "edge": -0.165,
-   "news": "News: Commanders\u2019 Stefon Diggs injury update makes loss to Falcons sting even more - Yahoo Sports Antonio Williams is out: Stefon Diggs hit the over in 25/36 games without him vs 4/4 with him.",
+   "news": "News: Commanders vs. Vikings Wednesday injury report: Stefon Diggs limited, another WR remains out - Hogs Haven Antonio Williams is out: Stefon Diggs hit the over in 25/36 games without him vs 4/4 with him.",
    "result": null
   },
   {
@@ -166427,7 +166427,7 @@
    "p": 0.508,
    "price": 0.42,
    "edge": 0.071,
-   "news": "News: Commanders\u2019 Stefon Diggs injury update makes loss to Falcons sting even more - Yahoo Sports Antonio Williams is out: Stefon Diggs hit the under in 11/36 games without him vs 0/4 with him.",
+   "news": "News: Commanders vs. Vikings Wednesday injury report: Stefon Diggs limited, another WR remains out - Hogs Haven Antonio Williams is out: Stefon Diggs hit the under in 11/36 games without him vs 0/4 with him.",
    "result": null
   },
   {
@@ -166652,7 +166652,7 @@
    "p": 0.462,
    "price": 0.53,
    "edge": -0.085,
-   "news": "News: Commanders\u2019 Stefon Diggs injury update makes loss to Falcons sting even more - Yahoo Sports",
+   "news": "News: Commanders vs. Vikings Wednesday injury report: Stefon Diggs limited, another WR remains out - Hogs Haven",
    "result": null
   },
   {
@@ -166667,7 +166667,7 @@
    "p": 0.488,
    "price": 0.48,
    "edge": -0.009,
-   "news": "News: Commanders\u2019 Stefon Diggs injury update makes loss to Falcons sting even more - Yahoo Sports",
+   "news": "News: Commanders vs. Vikings Wednesday injury report: Stefon Diggs limited, another WR remains out - Hogs Haven",
    "result": null
   },
   {
@@ -166800,8 +166800,8 @@
    "line": 8.5,
    "start": "2026-12-26T21:30:00Z",
    "p": 0.485,
-   "price": 0.5,
-   "edge": -0.033,
+   "price": 0.49,
+   "edge": -0.022,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -166815,8 +166815,8 @@
    "line": 8.5,
    "start": "2026-12-26T21:30:00Z",
    "p": 0.515,
-   "price": 0.51,
-   "edge": -0.012,
+   "price": 0.52,
+   "edge": -0.022,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -166950,8 +166950,8 @@
    "line": 4.5,
    "start": "2026-12-27T01:00:00Z",
    "p": 0.596,
-   "price": 0.62,
-   "edge": -0.04,
+   "price": 0.61,
+   "edge": -0.031,
    "news": "News: Commanders news roundup: Brandon Aiyuk blow, Jayden Daniels' struggles, and more - Riggo's Rag",
    "result": null
   },
@@ -171840,8 +171840,8 @@
    "line": 14.5,
    "start": "2026-12-27T18:00:00Z",
    "p": 0.452,
-   "price": 0.54,
-   "edge": -0.105,
+   "price": 0.53,
+   "edge": -0.095,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
