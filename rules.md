@@ -175,3 +175,4 @@ Moves to an Interactive Brokers paper account once Ryan opens one.
 - 2026-12-23 f5book: heavy-volume days use a 1.56% QQQ-leg stop (was 1.65%) and hold to 3:45pm ET (was 3:40). Lab on refreshed data (live 1284/1024/339 dd 179/124/61): 1308/1033/348 dd 179/124/61; sign-flip -897/-636/-202.
 - 2026-12-24 f5book: heavy-volume QQQ size x1.2 (was x1.15). Lab (live 1308/1033/348 dd 179/124/61): 1311/1035/349 dd same; sign-flip -894/-639/-201. Small edge, passes the strict rule.
 - 2026-12-25 options: puts get x1.15 when yesterday closed in the bottom 20% of its range (stacks with the 15% same-way rule). Lab 712 days (live 27,638/12,507/15,180, L50 1,914, dd 4,252): 29,068/13,048/16,025, L50 1,984, dd 4,221. x1.1 and x1.2 also pass.
+- 2026-12-26 tsbook: stop x0.97 (0.485%) when QQQ first-5 IEX volume > 1.6x its 20-session average, all stages. Lab (live 4,921/8,738/8,081, pass 55/48/40): 4,960/8,758/8,196, pass 55/48/40. Trigger 1.7 and 1.5 tie or fail.

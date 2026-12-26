@@ -119,7 +119,7 @@ def tick(bot, log):
             if p["side"] * (px - lstop) <= 0: trail_hit = True
         if cb["balance"] + adv * c["k"] * p["micros"] <= cb["floor"]:
             _close(st, c, px, "max loss hit", log)
-        elif adv <= -p["entry"] * c["stop_pct"] / 100:
+        elif adv <= -p["entry"] * p.get("stop_pct", c["stop_pct"]) / 100:
             _close(st, c, px, "stop", log)
         elif trail_hit:
             _close(st, c, px, "trail stop", log)
@@ -139,15 +139,19 @@ def tick(bot, log):
                 n = max(n, c["calm_micros"])  # 12/12 lab: 3 micros after a calm prior day (range <= 1.0% of open)
             if today in c.get("fomc_days", []):  # 12/17 lab: Fed decision days 1 micro (+1 after a calm prior day)
                 n = c.get("fomc_micros", 1) + (1 if (pr is not None and pr <= c.get("calm_range", 0.01)) else 0)
-            if cb["kind"] == "funded" and c.get("vol_hi_add"):
+            rv = None
+            if c.get("vol_hi_add") or c.get("heavy_stop_mult"):
                 try:
                     import f5book
-                    rv = f5book._rel_vol5(bot, "QQQ", today)  # 12/19 lab: funded account +1 micro when IEX first-5 volume > 1.5x its 20-session average
+                    rv = f5book._rel_vol5(bot, "QQQ", today)  # IEX first-5 volume / its 20-session average
                 except Exception:
                     rv = None
-                if rv is not None and rv > c.get("vol_hi_ratio", 1.5):
-                    n += c["vol_hi_add"]
-            st["pos"] = {"side": side, "entry": e, "micros": n, "at": now.isoformat()[:16], "first5": f"{f5[0]} -> {f5[1]}"}
+            if cb["kind"] == "funded" and c.get("vol_hi_add") and rv is not None and rv > c.get("vol_hi_ratio", 1.5):
+                n += c["vol_hi_add"]  # 12/19 lab: funded account +1 micro on heavy first-5 volume
+            sp = c["stop_pct"]
+            if c.get("heavy_stop_mult") and rv is not None and rv > c.get("heavy_stop_ratio", 1.6):
+                sp = round(sp * c["heavy_stop_mult"], 4)  # 12/26 lab: stop x0.97 when first-5 volume > 1.6x average
+            st["pos"] = {"side": side, "entry": e, "micros": n, "stop_pct": sp, "at": now.isoformat()[:16], "first5": f"{f5[0]} -> {f5[1]}"}
             st["entered"] = True; cb["days"] += 1
             if cb["kind"] == "combine" and cb["days"] % 20 == 0:
                 st["fees"] = st.get("fees", 0) + c["fee"]
