@@ -150,7 +150,7 @@ def tick(bot, log):
                 n += c["vol_hi_add"]  # 12/19 lab: funded account +1 micro on heavy first-5 volume
             sp = c["stop_pct"]
             if c.get("heavy_stop_mult") and rv is not None and rv > c.get("heavy_stop_ratio", 1.6):
-                sp = round(sp * c["heavy_stop_mult"], 4)  # 12/26 lab: stop x0.97 when first-5 volume > 1.6x average
+                sp = round(sp * c["heavy_stop_mult"], 4)  # 12/26 lab: stop x0.96 when first-5 volume > 1.6x average
             st["pos"] = {"side": side, "entry": e, "micros": n, "stop_pct": sp, "at": now.isoformat()[:16], "first5": f"{f5[0]} -> {f5[1]}"}
             st["entered"] = True; cb["days"] += 1
             if cb["kind"] == "combine" and cb["days"] % 20 == 0:
