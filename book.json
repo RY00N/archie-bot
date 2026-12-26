@@ -9761,26 +9761,25 @@
    "secs": 0.0
   },
   "props_at": "2026-12-25 18:00 PT",
-  "props_today": 465,
-  "kalshi_props_today": 173,
-  "kalshi_priced_today": 18,
+  "props_today": 119,
+  "kalshi_props_today": 55,
+  "kalshi_priced_today": 4,
   "books_on_kalshi_props": {
-   "AN Consensus": 111,
-   "AN Open": 112,
-   "BetMGM": 93,
-   "BetRivers": 68,
-   "Caesars": 97,
-   "DraftKings": 111,
-   "FanDuel": 104,
-   "Fanatics": 90,
-   "Hard Rock Bet": 33,
-   "Parx": 85,
-   "Pinnacle": 72,
-   "Sleeper": 165,
-   "Underdog": 173,
-   "Unibet": 23,
-   "bet365": 111,
-   "theScore Bet (ex-ESPN BET)": 91
+   "AN Consensus": 55,
+   "AN Open": 55,
+   "BetMGM": 40,
+   "BetRivers": 41,
+   "Caesars": 45,
+   "DraftKings": 54,
+   "FanDuel": 50,
+   "Fanatics": 41,
+   "Parx": 41,
+   "Pinnacle": 28,
+   "Sleeper": 55,
+   "Underdog": 55,
+   "Unibet": 11,
+   "bet365": 54,
+   "theScore Bet (ex-ESPN BET)": 46
   },
   "data_files": [
    "mlb.sqlite",
@@ -9788,7 +9787,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 2
+  "kalshi_legs_today": 0
  },
  "shadow": [
   {
@@ -156861,8 +156860,8 @@
    "line": 1.5,
    "start": "2026-12-26T03:30:00Z",
    "p": 0.41,
-   "price": 0.33,
-   "edge": 0.065,
+   "price": 0.32,
+   "edge": 0.075,
    "news": "GSW has allowed starting guards 26% more steals than average (likely on him: Brandin Podziemski, Stephen Curry); Gui Santos can switch onto him (GSW allowed guards 21% fewer steals with him playing; he plays tonight); LJ Cryer can switch onto him (GSW allowed guards 17% fewer steals with him playing; he plays tonight).",
    "result": null
   },
@@ -156876,8 +156875,8 @@
    "line": 1.5,
    "start": "2026-12-26T03:30:00Z",
    "p": 0.59,
-   "price": 0.68,
-   "edge": -0.105,
+   "price": 0.69,
+   "edge": -0.115,
    "news": "GSW has allowed starting guards 26% more steals than average (likely on him: Brandin Podziemski, Stephen Curry); Gui Santos can switch onto him (GSW allowed guards 21% fewer steals with him playing; he plays tonight); LJ Cryer can switch onto him (GSW allowed guards 17% fewer steals with him playing; he plays tonight).",
    "result": null
   },
@@ -161691,8 +161690,8 @@
    "line": 5.5,
    "start": "2026-12-26T21:30:00Z",
    "p": 0.331,
-   "price": 0.4,
-   "edge": -0.086,
+   "price": 0.39,
+   "edge": -0.076,
    "news": "Injury report: Questionable: Coach Zac Taylor noted Monday that Higgins (hamstring) isn't expected to practice Wednesday, Jay Morrison of SI.com reports.",
    "result": null
   },
@@ -162936,8 +162935,8 @@
    "line": 44.5,
    "start": "2026-12-27T01:00:00Z",
    "p": 0.507,
-   "price": 0.53,
-   "edge": -0.04,
+   "price": 0.51,
+   "edge": -0.02,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
