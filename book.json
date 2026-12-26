@@ -9860,12 +9860,12 @@
    "secs": 0.0
   },
   "props_at": "2026-12-25 20:00 PT",
-  "props_today": 119,
-  "kalshi_props_today": 57,
+  "props_today": 126,
+  "kalshi_props_today": 61,
   "kalshi_priced_today": 0,
   "books_on_kalshi_props": {
-   "Sleeper": 57,
-   "Underdog": 57
+   "Sleeper": 61,
+   "Underdog": 61
   },
   "data_files": [
    "mlb.sqlite",
@@ -164926,8 +164926,8 @@
    "line": 1.5,
    "start": "2026-12-27T18:00:00Z",
    "p": 0.517,
-   "price": 0.59,
-   "edge": -0.09,
+   "price": 0.56,
+   "edge": -0.06,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
