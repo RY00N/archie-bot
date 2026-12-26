@@ -161443,8 +161443,8 @@
    "line": 1.5,
    "start": "2026-12-27T01:00:00Z",
    "p": 0.466,
-   "price": 0.48,
-   "edge": -0.031,
+   "price": 0.47,
+   "edge": -0.021,
    "news": "PHX has allowed starting forwards 10% fewer threes than average (likely on him: Miles Bridges, Oso Ighodaro); Ryan Dunn can switch onto him (PHX allowed forwards 21% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -161563,8 +161563,8 @@
    "line": 1.5,
    "start": "2026-12-26T18:00:00Z",
    "p": 0.565,
-   "price": 0.57,
-   "edge": -0.022,
+   "price": 0.58,
+   "edge": -0.032,
    "news": "WSH has allowed starting forwards 32% more threes than average (likely on him: AJ Dybantsa, Anthony Davis); Deandre Ayton can switch onto him (WSH allowed forwards 25% fewer threes with him playing; he plays tonight); Tre Johnson can switch onto him (WSH allowed forwards 17% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -162061,6 +162061,36 @@
    "price": 0.56,
    "edge": -0.001,
    "news": "PHX has allowed starting forwards 7% fewer pra than average (likely on him: Miles Bridges, Oso Ighodaro); those defenders hold shooters 2.7% below their normal FG%, among the league's stingiest.",
+   "result": null
+  },
+  {
+   "date": "2026-12-26",
+   "ticker": "KXNBAPRA-26DEC26PHXDAL-PHXMBRIDGES22-25",
+   "league": "nba",
+   "player": "Miles Bridges",
+   "stat": "pra",
+   "side": "over",
+   "line": 24.5,
+   "start": "2026-12-27T01:00:00Z",
+   "p": 0.455,
+   "price": 0.54,
+   "edge": -0.102,
+   "news": "News: Suns provide injury update on Miles Bridges - TalkBasket.net DAL has allowed starting forwards 12% more pra than average (likely on him: Cooper Flagg, Morez Johnson Jr.); Caleb Martin can switch onto him (DAL allowed forwards 13% fewer pra with him playing; he plays tonight); Santi Aldama can switch onto him (DAL allowed forwards 12% fewer pra with him playing; he plays tonight).",
+   "result": null
+  },
+  {
+   "date": "2026-12-26",
+   "ticker": "KXNBAPRA-26DEC26PHXDAL-PHXMBRIDGES22-25",
+   "league": "nba",
+   "player": "Miles Bridges",
+   "stat": "pra",
+   "side": "under",
+   "line": 24.5,
+   "start": "2026-12-27T01:00:00Z",
+   "p": 0.495,
+   "price": 0.53,
+   "edge": -0.052,
+   "news": "News: Suns provide injury update on Miles Bridges - TalkBasket.net DAL has allowed starting forwards 12% more pra than average (likely on him: Cooper Flagg, Morez Johnson Jr.); Caleb Martin can switch onto him (DAL allowed forwards 13% fewer pra with him playing; he plays tonight); Santi Aldama can switch onto him (DAL allowed forwards 12% fewer pra with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -162601,6 +162631,96 @@
    "price": 0.57,
    "edge": 0.036,
    "news": "PHX has allowed starting forwards 7% fewer rebounds than average (likely on him: Miles Bridges, Oso Ighodaro); Jamaree Bouyea can switch onto him (PHX allowed forwards 11% fewer rebounds with him playing; he plays tonight).",
+   "result": null
+  },
+  {
+   "date": "2026-12-26",
+   "ticker": "KXNBAREB-26DEC26PHXDAL-PHXDBOOKER15-4",
+   "league": "nba",
+   "player": "Devin Booker",
+   "stat": "rebounds",
+   "side": "over",
+   "line": 3.5,
+   "start": "2026-12-27T01:00:00Z",
+   "p": 0.45,
+   "price": 0.5,
+   "edge": -0.067,
+   "news": "DAL has allowed starting guards 8% fewer rebounds than average (likely on him: Max Christie); Zaccharie Risacher can switch onto him (DAL allowed guards 21% fewer rebounds with him playing; he plays tonight); Caleb Martin can switch onto him (DAL allowed guards 20% fewer rebounds with him playing; he plays tonight).",
+   "result": null
+  },
+  {
+   "date": "2026-12-26",
+   "ticker": "KXNBAREB-26DEC26PHXDAL-PHXDBOOKER15-4",
+   "league": "nba",
+   "player": "Devin Booker",
+   "stat": "rebounds",
+   "side": "under",
+   "line": 3.5,
+   "start": "2026-12-27T01:00:00Z",
+   "p": 0.55,
+   "price": 0.59,
+   "edge": -0.057,
+   "news": "DAL has allowed starting guards 8% fewer rebounds than average (likely on him: Max Christie); Zaccharie Risacher can switch onto him (DAL allowed guards 21% fewer rebounds with him playing; he plays tonight); Caleb Martin can switch onto him (DAL allowed guards 20% fewer rebounds with him playing; he plays tonight).",
+   "result": null
+  },
+  {
+   "date": "2026-12-26",
+   "ticker": "KXNBAREB-26DEC26PHXDAL-PHXKMALUACH10-8",
+   "league": "nba",
+   "player": "Khaman Maluach",
+   "stat": "rebounds",
+   "side": "over",
+   "line": 7.5,
+   "start": "2026-12-27T01:00:00Z",
+   "p": 0.412,
+   "price": 0.48,
+   "edge": -0.085,
+   "news": "DAL has allowed starting centers 1% more rebounds than average; Daniel Gafford can switch onto him (DAL allowed centers 29% fewer rebounds with him playing; he plays tonight); Zaccharie Risacher can switch onto him (DAL allowed centers 23% fewer rebounds with him playing; he plays tonight).",
+   "result": null
+  },
+  {
+   "date": "2026-12-26",
+   "ticker": "KXNBAREB-26DEC26PHXDAL-PHXKMALUACH10-8",
+   "league": "nba",
+   "player": "Khaman Maluach",
+   "stat": "rebounds",
+   "side": "under",
+   "line": 7.5,
+   "start": "2026-12-27T01:00:00Z",
+   "p": 0.588,
+   "price": 0.64,
+   "edge": -0.068,
+   "news": "DAL has allowed starting centers 1% more rebounds than average; Daniel Gafford can switch onto him (DAL allowed centers 29% fewer rebounds with him playing; he plays tonight); Zaccharie Risacher can switch onto him (DAL allowed centers 23% fewer rebounds with him playing; he plays tonight).",
+   "result": null
+  },
+  {
+   "date": "2026-12-26",
+   "ticker": "KXNBAREB-26DEC26PHXDAL-PHXMBRIDGES22-6",
+   "league": "nba",
+   "player": "Miles Bridges",
+   "stat": "rebounds",
+   "side": "over",
+   "line": 5.5,
+   "start": "2026-12-27T01:00:00Z",
+   "p": 0.476,
+   "price": 0.61,
+   "edge": -0.151,
+   "news": "News: Suns provide injury update on Miles Bridges - TalkBasket.net DAL has allowed starting forwards 6% more rebounds than average (likely on him: Cooper Flagg, Morez Johnson Jr.); Santi Aldama can switch onto him (DAL allowed forwards 17% fewer rebounds with him playing; he plays tonight).",
+   "result": null
+  },
+  {
+   "date": "2026-12-26",
+   "ticker": "KXNBAREB-26DEC26PHXDAL-PHXMBRIDGES22-6",
+   "league": "nba",
+   "player": "Miles Bridges",
+   "stat": "rebounds",
+   "side": "under",
+   "line": 5.5,
+   "start": "2026-12-27T01:00:00Z",
+   "p": 0.474,
+   "price": 0.5,
+   "edge": -0.044,
+   "news": "News: Suns provide injury update on Miles Bridges - TalkBasket.net DAL has allowed starting forwards 6% more rebounds than average (likely on him: Cooper Flagg, Morez Johnson Jr.); Santi Aldama can switch onto him (DAL allowed forwards 17% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -163273,8 +163393,8 @@
    "line": 1.5,
    "start": "2026-12-26T21:30:00Z",
    "p": 0.384,
-   "price": 0.36,
-   "edge": 0.008,
+   "price": 0.35,
+   "edge": 0.018,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -163288,8 +163408,8 @@
    "line": 1.5,
    "start": "2026-12-26T21:30:00Z",
    "p": 0.616,
-   "price": 0.65,
-   "edge": -0.05,
+   "price": 0.67,
+   "edge": -0.069,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -164922,10 +165042,10 @@
    "side": "over",
    "line": 34.5,
    "start": "2026-12-27T18:00:00Z",
-   "p": 0.44,
+   "p": 0.49,
    "price": 0.47,
-   "edge": -0.047,
-   "news": "News: Life Preserver in Baltimore: Ravens Finalize Trade for Jacoby Brissett Following Jackson\u2019s Devastating Injury - NGSC Sports -",
+   "edge": 0.003,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -164940,7 +165060,7 @@
    "p": 0.51,
    "price": 0.54,
    "edge": -0.047,
-   "news": "News: Life Preserver in Baltimore: Ravens Finalize Trade for Jacoby Brissett Following Jackson\u2019s Devastating Injury - NGSC Sports -",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -165252,10 +165372,10 @@
    "side": "over",
    "line": 19.5,
    "start": "2026-12-27T18:00:00Z",
-   "p": 0.454,
+   "p": 0.504,
    "price": 0.5,
-   "edge": -0.063,
-   "news": "News: Life Preserver in Baltimore: Ravens Finalize Trade for Jacoby Brissett Following Jackson\u2019s Devastating Injury - NGSC Sports -",
+   "edge": -0.013,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -165270,7 +165390,7 @@
    "p": 0.496,
    "price": 0.51,
    "edge": -0.031,
-   "news": "News: Life Preserver in Baltimore: Ravens Finalize Trade for Jacoby Brissett Following Jackson\u2019s Devastating Injury - NGSC Sports -",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -165582,10 +165702,10 @@
    "side": "over",
    "line": 0.5,
    "start": "2026-12-27T18:00:00Z",
-   "p": 0.462,
+   "p": 0.512,
    "price": 0.53,
-   "edge": -0.085,
-   "news": "News: Life Preserver in Baltimore: Ravens Finalize Trade for Jacoby Brissett Following Jackson\u2019s Devastating Injury - NGSC Sports -",
+   "edge": -0.035,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -165600,7 +165720,7 @@
    "p": 0.488,
    "price": 0.49,
    "edge": -0.019,
-   "news": "News: Life Preserver in Baltimore: Ravens Finalize Trade for Jacoby Brissett Following Jackson\u2019s Devastating Injury - NGSC Sports -",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -166002,10 +166122,10 @@
    "side": "over",
    "line": 1.5,
    "start": "2026-12-27T18:00:00Z",
-   "p": 0.405,
+   "p": 0.455,
    "price": 0.43,
-   "edge": -0.042,
-   "news": "News: Life Preserver in Baltimore: Ravens Finalize Trade for Jacoby Brissett Following Jackson\u2019s Devastating Injury - NGSC Sports -",
+   "edge": 0.008,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -166020,7 +166140,7 @@
    "p": 0.545,
    "price": 0.59,
    "edge": -0.062,
-   "news": "News: Life Preserver in Baltimore: Ravens Finalize Trade for Jacoby Brissett Following Jackson\u2019s Devastating Injury - NGSC Sports -",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -166723,8 +166843,8 @@
    "line": 1.5,
    "start": "2026-12-27T18:00:00Z",
    "p": 0.517,
-   "price": 0.55,
-   "edge": -0.05,
+   "price": 0.54,
+   "edge": -0.04,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -168238,8 +168358,8 @@
    "line": 3.5,
    "start": "2026-12-27T18:00:00Z",
    "p": 0.685,
-   "price": 0.65,
-   "edge": 0.019,
+   "price": 0.66,
+   "edge": 0.009,
    "news": "Injury report: Questionable: questionable",
    "result": null
   },
@@ -168493,8 +168613,8 @@
    "line": 0.5,
    "start": "2026-12-27T18:00:00Z",
    "p": 0.584,
-   "price": 0.59,
-   "edge": -0.023,
+   "price": 0.58,
+   "edge": -0.013,
    "news": "News: Tez Johnson struggles as role on the Buccaneers could fade - Bradenton Herald",
    "result": null
   },
@@ -169033,8 +169153,8 @@
    "line": 19.5,
    "start": "2026-12-27T21:25:00Z",
    "p": 0.521,
-   "price": 0.54,
-   "edge": -0.036,
+   "price": 0.53,
+   "edge": -0.026,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
