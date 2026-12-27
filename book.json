@@ -9993,25 +9993,25 @@
   },
   "props_at": "2026-12-27 10:00 PT",
   "props_today": 3490,
-  "kalshi_props_today": 1043,
-  "kalshi_priced_today": 84,
+  "kalshi_props_today": 1053,
+  "kalshi_priced_today": 85,
   "books_on_kalshi_props": {
-   "AN Consensus": 1039,
-   "AN Open": 1041,
-   "BetMGM": 780,
-   "BetRivers": 686,
-   "Caesars": 891,
-   "DraftKings": 940,
-   "FanDuel": 936,
-   "Fanatics": 765,
-   "Hard Rock Bet": 231,
-   "Parx": 803,
-   "Pinnacle": 717,
-   "Sleeper": 1023,
-   "Underdog": 1043,
-   "Unibet": 166,
-   "bet365": 1016,
-   "theScore Bet (ex-ESPN BET)": 864
+   "AN Consensus": 1049,
+   "AN Open": 1051,
+   "BetMGM": 790,
+   "BetRivers": 688,
+   "Caesars": 900,
+   "DraftKings": 950,
+   "FanDuel": 946,
+   "Fanatics": 775,
+   "Hard Rock Bet": 236,
+   "Parx": 807,
+   "Pinnacle": 726,
+   "Sleeper": 1033,
+   "Underdog": 1053,
+   "Unibet": 167,
+   "bet365": 1026,
+   "theScore Bet (ex-ESPN BET)": 874
   },
   "data_files": [
    "mlb.sqlite",
@@ -162657,8 +162657,8 @@
    "line": 2.5,
    "start": "2026-12-27T23:00:00Z",
    "p": 0.607,
-   "price": 0.6,
-   "edge": -0.01,
+   "price": 0.61,
+   "edge": -0.02,
    "news": "BKN has allowed starting forwards 8% fewer threes than average (likely on him: Noah Clowney, Michael Porter Jr.); Terance Mann can switch onto him (BKN allowed forwards 35% fewer threes with him playing; he plays tonight); Drake Powell can switch onto him (BKN allowed forwards 18% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -162942,8 +162942,8 @@
    "line": 1.5,
    "start": "2026-12-28T01:00:00Z",
    "p": 0.571,
-   "price": 0.54,
-   "edge": 0.014,
+   "price": 0.55,
+   "edge": 0.004,
    "news": "IND has allowed bench guards 8% more threes than average (likely on him: Kelly Oubre Jr., Quenton Jackson); Tyrese Haliburton can switch onto him (IND allowed guards 11% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -162957,8 +162957,8 @@
    "line": 1.5,
    "start": "2026-12-28T01:00:00Z",
    "p": 0.429,
-   "price": 0.47,
-   "edge": -0.058,
+   "price": 0.46,
+   "edge": -0.048,
    "news": "IND has allowed bench guards 8% more threes than average (likely on him: Kelly Oubre Jr., Quenton Jackson); Tyrese Haliburton can switch onto him (IND allowed guards 11% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -162972,8 +162972,8 @@
    "line": 0.5,
    "start": "2026-12-28T01:00:00Z",
    "p": 0.572,
-   "price": 0.56,
-   "edge": -0.005,
+   "price": 0.58,
+   "edge": -0.025,
    "news": "IND has allowed bench guards 8% more threes than average (likely on him: Kelly Oubre Jr., Quenton Jackson); Tyrese Haliburton can switch onto him (IND allowed guards 11% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -163572,8 +163572,8 @@
    "line": 2.5,
    "start": "2026-12-27T23:00:00Z",
    "p": 0.7,
-   "price": 0.58,
-   "edge": 0.103,
+   "price": 0.57,
+   "edge": 0.113,
    "news": "Paolo Banchero is out: Tristan da Silva hit the over in 13/18 games without him vs 5/22 with him; MIL's F Jaime Jaquez Jr. is out, an easier matchup; MIL has allowed starting forwards 16% more threes than average (likely on him: Pete Nance, Nate Ament); Kasparas Jakucionis can switch onto him (MIL allowed forwards 16% fewer threes with him playing; he plays tonight); AJ Green can switch onto him (MIL allowed forwards 13% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -163587,8 +163587,8 @@
    "line": 2.5,
    "start": "2026-12-27T23:00:00Z",
    "p": 0.3,
-   "price": 0.43,
-   "edge": -0.147,
+   "price": 0.44,
+   "edge": -0.157,
    "news": "Paolo Banchero is out: Tristan da Silva hit the under in 5/18 games without him vs 17/22 with him; MIL's F Jaime Jaquez Jr. is out, an easier matchup; MIL has allowed starting forwards 16% more threes than average (likely on him: Pete Nance, Nate Ament); Kasparas Jakucionis can switch onto him (MIL allowed forwards 16% fewer threes with him playing; he plays tonight); AJ Green can switch onto him (MIL allowed forwards 13% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -163677,8 +163677,8 @@
    "line": 4.5,
    "start": "2026-12-28T01:30:00Z",
    "p": 0.452,
-   "price": 0.58,
-   "edge": -0.145,
+   "price": 0.59,
+   "edge": -0.155,
    "news": "Injury report: Probable:  (official NBA report) Moses Moody is out: Stephen Curry hit the under in 13/26 games without him vs 10/14 with him; MIN's G LaMelo Ball is out, an easier matchup; MIN's G Jaylen Clark is out, an easier matchup; MIN has allowed starting guards 4% fewer threes than average (likely on him: Ayo Dosunmu, Terrence Shannon Jr.); Donte DiVincenzo can switch onto him (MIN allowed guards 17% fewer threes with him playing; he is out tonight); Terrence Shannon Jr. can switch onto him (MIN allowed guards 14% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -164444,7 +164444,7 @@
    "p": 0.448,
    "price": 0.55,
    "edge": -0.119,
-   "news": "News: Inside Deni Avdija's recent slump: What Portland needs from him next - The Jerusalem Post DET has allowed starting forwards 3% fewer threes than average (likely on him: Duncan Robinson, Paul Reed); Tolu Smith can switch onto him (DET allowed forwards 15% fewer threes with him playing; he plays tonight); Chaz Lanier can switch onto him (DET allowed forwards 14% fewer threes with him playing; he plays tonight).",
+   "news": "News: Deni Avdija's classy response to recent struggles prove he is Blazers' true star - Rip City Project DET has allowed starting forwards 3% fewer threes than average (likely on him: Duncan Robinson, Paul Reed); Tolu Smith can switch onto him (DET allowed forwards 15% fewer threes with him playing; he plays tonight); Chaz Lanier can switch onto him (DET allowed forwards 14% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -164459,7 +164459,7 @@
    "p": 0.502,
    "price": 0.46,
    "edge": 0.025,
-   "news": "News: Inside Deni Avdija's recent slump: What Portland needs from him next - The Jerusalem Post DET has allowed starting forwards 3% fewer threes than average (likely on him: Duncan Robinson, Paul Reed); Tolu Smith can switch onto him (DET allowed forwards 15% fewer threes with him playing; he plays tonight); Chaz Lanier can switch onto him (DET allowed forwards 14% fewer threes with him playing; he plays tonight).",
+   "news": "News: Deni Avdija's classy response to recent struggles prove he is Blazers' true star - Rip City Project DET has allowed starting forwards 3% fewer threes than average (likely on him: Duncan Robinson, Paul Reed); Tolu Smith can switch onto him (DET allowed forwards 15% fewer threes with him playing; he plays tonight); Chaz Lanier can switch onto him (DET allowed forwards 14% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -164577,8 +164577,8 @@
    "line": 2.5,
    "start": "2026-12-28T00:00:00Z",
    "p": 0.486,
-   "price": 0.52,
-   "edge": -0.051,
+   "price": 0.51,
+   "edge": -0.041,
    "news": "DET has allowed starting forwards 3% fewer threes than average (likely on him: Duncan Robinson, Paul Reed); Tolu Smith can switch onto him (DET allowed forwards 15% fewer threes with him playing; he plays tonight); Chaz Lanier can switch onto him (DET allowed forwards 14% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -165282,8 +165282,8 @@
    "line": 7.5,
    "start": "2026-12-28T01:00:00Z",
    "p": 0.646,
-   "price": 0.57,
-   "edge": 0.059,
+   "price": 0.54,
+   "edge": 0.089,
    "news": "Tyrese Haliburton is out: Andrew Nembhard hit the over in 22/36 games without him vs 1/4 with him; DEN has allowed starting guards 5% more assists than average (likely on him: Jamal Murray, Ryan Nembhard).",
    "result": null
   },
@@ -165297,8 +165297,8 @@
    "line": 7.5,
    "start": "2026-12-28T01:00:00Z",
    "p": 0.354,
-   "price": 0.46,
-   "edge": -0.123,
+   "price": 0.47,
+   "edge": -0.133,
    "news": "Tyrese Haliburton is out: Andrew Nembhard hit the under in 14/36 games without him vs 3/4 with him; DEN has allowed starting guards 5% more assists than average (likely on him: Jamal Murray, Ryan Nembhard).",
    "result": null
   },
@@ -165491,10 +165491,10 @@
    "side": "over",
    "line": 5.5,
    "start": "2026-12-28T01:30:00Z",
-   "p": 0.46,
+   "p": 0.51,
    "price": 0.55,
-   "edge": -0.107,
-   "news": "News: Steve Kerr Addresses Draymond Green\u2019s Slump After Third Straight Loss - Yahoo Sports MIN has allowed starting forwards 26% fewer assists than average (likely on him: Trey Lyles, Jaden McDaniels); Zyon Pullin can switch onto him (MIN allowed forwards 21% fewer assists with him playing; he plays tonight); Trey Lyles can switch onto him (MIN allowed forwards 15% fewer assists with him playing; he plays tonight).",
+   "edge": -0.057,
+   "news": "MIN has allowed starting forwards 26% fewer assists than average (likely on him: Trey Lyles, Jaden McDaniels); Zyon Pullin can switch onto him (MIN allowed forwards 21% fewer assists with him playing; he plays tonight); Trey Lyles can switch onto him (MIN allowed forwards 15% fewer assists with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -165509,7 +165509,7 @@
    "p": 0.49,
    "price": 0.46,
    "edge": 0.013,
-   "news": "News: Steve Kerr Addresses Draymond Green\u2019s Slump After Third Straight Loss - Yahoo Sports MIN has allowed starting forwards 26% fewer assists than average (likely on him: Trey Lyles, Jaden McDaniels); Zyon Pullin can switch onto him (MIN allowed forwards 21% fewer assists with him playing; he plays tonight); Trey Lyles can switch onto him (MIN allowed forwards 15% fewer assists with him playing; he plays tonight).",
+   "news": "MIN has allowed starting forwards 26% fewer assists than average (likely on him: Trey Lyles, Jaden McDaniels); Zyon Pullin can switch onto him (MIN allowed forwards 21% fewer assists with him playing; he plays tonight); Trey Lyles can switch onto him (MIN allowed forwards 15% fewer assists with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -165627,8 +165627,8 @@
    "line": 3.5,
    "start": "2026-12-27T20:30:00Z",
    "p": 0.552,
-   "price": 0.57,
-   "edge": -0.035,
+   "price": 0.58,
+   "edge": -0.045,
    "news": "OKC has allowed starting guards 3% more assists than average (likely on him: Jared McCain, Kenrich Williams); Micah Peavy can switch onto him (OKC allowed guards 12% fewer assists with him playing; he plays tonight); Ajay Mitchell can switch onto him (OKC allowed guards 11% fewer assists with him playing; he is out tonight).",
    "result": null
   },
@@ -165912,9 +165912,9 @@
    "line": 5.5,
    "start": "2026-12-28T00:00:00Z",
    "p": 0.518,
-   "price": 0.56,
-   "edge": -0.059,
-   "news": "News: Inside Deni Avdija's recent slump: What Portland needs from him next - The Jerusalem Post DET has allowed starting forwards 3% fewer assists than average (likely on him: Duncan Robinson, Paul Reed); Tolu Smith can switch onto him (DET allowed forwards 29% fewer assists with him playing; he plays tonight); Chaz Lanier can switch onto him (DET allowed forwards 19% fewer assists with him playing; he plays tonight).",
+   "price": 0.54,
+   "edge": -0.039,
+   "news": "News: Deni Avdija's classy response to recent struggles prove he is Blazers' true star - Rip City Project DET has allowed starting forwards 3% fewer assists than average (likely on him: Duncan Robinson, Paul Reed); Tolu Smith can switch onto him (DET allowed forwards 29% fewer assists with him playing; he plays tonight); Chaz Lanier can switch onto him (DET allowed forwards 19% fewer assists with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -165927,9 +165927,9 @@
    "line": 5.5,
    "start": "2026-12-28T00:00:00Z",
    "p": 0.432,
-   "price": 0.45,
-   "edge": -0.035,
-   "news": "News: Inside Deni Avdija's recent slump: What Portland needs from him next - The Jerusalem Post DET has allowed starting forwards 3% fewer assists than average (likely on him: Duncan Robinson, Paul Reed); Tolu Smith can switch onto him (DET allowed forwards 29% fewer assists with him playing; he plays tonight); Chaz Lanier can switch onto him (DET allowed forwards 19% fewer assists with him playing; he plays tonight).",
+   "price": 0.47,
+   "edge": -0.055,
+   "news": "News: Deni Avdija's classy response to recent struggles prove he is Blazers' true star - Rip City Project DET has allowed starting forwards 3% fewer assists than average (likely on him: Duncan Robinson, Paul Reed); Tolu Smith can switch onto him (DET allowed forwards 29% fewer assists with him playing; he plays tonight); Chaz Lanier can switch onto him (DET allowed forwards 19% fewer assists with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -165942,8 +165942,8 @@
    "line": 3.5,
    "start": "2026-12-28T00:00:00Z",
    "p": 0.67,
-   "price": 0.6,
-   "edge": 0.053,
+   "price": 0.59,
+   "edge": 0.063,
    "news": "Damian Lillard is out: Jrue Holiday hit the over in 5/10 games without him vs 11/14 with him; Vit Krejci is out: Jrue Holiday hit the over in 16/22 games without him vs 0/3 with him; DET's G Cade Cunningham is out, an easier matchup; DET's G Ebuka Okorie is out, an easier matchup; DET has allowed bench guards 14% fewer assists than average (likely on him: Daniss Jenkins, Kevin Huerter).",
    "result": null
   },
@@ -165957,8 +165957,8 @@
    "line": 3.5,
    "start": "2026-12-28T00:00:00Z",
    "p": 0.31,
-   "price": 0.41,
-   "edge": -0.117,
+   "price": 0.42,
+   "edge": -0.127,
    "news": "Damian Lillard is out: Jrue Holiday hit the under in 5/10 games without him vs 3/14 with him; Vit Krejci is out: Jrue Holiday hit the under in 6/22 games without him vs 3/3 with him; DET's G Cade Cunningham is out, an easier matchup; DET's G Ebuka Okorie is out, an easier matchup; DET has allowed bench guards 14% fewer assists than average (likely on him: Daniss Jenkins, Kevin Huerter).",
    "result": null
   },
@@ -166467,8 +166467,8 @@
    "line": 24.5,
    "start": "2026-12-27T23:00:00Z",
    "p": 0.52,
-   "price": 0.51,
-   "edge": -0.007,
+   "price": 0.52,
+   "edge": -0.017,
    "news": "Injury report: Day-To-Day: Murphy (knees) is probable for Wednesday's game against the Lakers. NYK has allowed starting forwards 9% more pra than average (likely on him: OG Anunoby); Mohamed Diawara can switch onto him (NYK allowed forwards 16% fewer pra with him playing; he is out tonight); Jordan Clarkson can switch onto him (NYK allowed forwards 12% fewer pra with him playing; he plays tonight); those defenders hold shooters 3.6% below their normal FG%, among the league's stingiest.",
    "result": null
   },
@@ -167142,8 +167142,8 @@
    "line": 29.5,
    "start": "2026-12-28T00:00:00Z",
    "p": 0.592,
-   "price": 0.54,
-   "edge": 0.035,
+   "price": 0.53,
+   "edge": 0.045,
    "news": "News: Is Ja Morant Playing Today? Blazers PG Injury Update Before Wizards Game - Sports Illustrated Damian Lillard is out: Ja Morant hit the over in 6/11 games without him vs 0/4 with him; DET's G Cade Cunningham is out, an easier matchup; DET's G Ebuka Okorie is out, an easier matchup; DET has allowed starting guards 4% fewer pra than average (likely on him: Daniss Jenkins, Kevin Huerter); minutes trending up (we project 31, his last 5 avg 32 vs 30 over 15).",
    "result": null
   },
@@ -168162,8 +168162,8 @@
    "line": 3.5,
    "start": "2026-12-28T00:00:00Z",
    "p": 0.468,
-   "price": 0.48,
-   "edge": -0.029,
+   "price": 0.5,
+   "edge": -0.049,
    "news": "ATL has allowed bench forwards 3% fewer rebounds than average (likely on him: Corey Kispert, Zuby Ejiofor); Corey Kispert can switch onto him (ATL allowed forwards 14% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -168177,8 +168177,8 @@
    "line": 3.5,
    "start": "2026-12-28T00:00:00Z",
    "p": 0.532,
-   "price": 0.54,
-   "edge": -0.025,
+   "price": 0.51,
+   "edge": 0.005,
    "news": "ATL has allowed bench forwards 3% fewer rebounds than average (likely on him: Corey Kispert, Zuby Ejiofor); Corey Kispert can switch onto him (ATL allowed forwards 14% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -168717,8 +168717,8 @@
    "line": 3.5,
    "start": "2026-12-28T02:00:00Z",
    "p": 0.474,
-   "price": 0.51,
-   "edge": -0.053,
+   "price": 0.5,
+   "edge": -0.044,
    "news": "LAL has allowed starting forwards 1% fewer rebounds than average (likely on him: Jake LaRavia, Ziaire Williams).",
    "result": null
   },
@@ -169197,8 +169197,8 @@
    "line": 3.5,
    "start": "2026-12-28T02:00:00Z",
    "p": 0.429,
-   "price": 0.45,
-   "edge": -0.038,
+   "price": 0.44,
+   "edge": -0.028,
    "news": "PHI has allowed starting centers 4% more rebounds than average (likely on him: Adem Bona); Joel Embiid can switch onto him (PHI allowed centers 11% fewer rebounds with him playing; he is out tonight); Jabari Walker can switch onto him (PHI allowed centers 11% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -169394,7 +169394,7 @@
    "p": 0.494,
    "price": 0.47,
    "edge": 0.007,
-   "news": "News: Inside Deni Avdija's recent slump: What Portland needs from him next - The Jerusalem Post DET has allowed starting forwards 15% more rebounds than average (likely on him: Duncan Robinson, Paul Reed); Jalen Duren can switch onto him (DET allowed forwards 19% fewer rebounds with him playing; he is out tonight); Ebuka Okorie can switch onto him (DET allowed forwards 12% fewer rebounds with him playing; he is out tonight).",
+   "news": "News: Deni Avdija's classy response to recent struggles prove he is Blazers' true star - Rip City Project DET has allowed starting forwards 15% more rebounds than average (likely on him: Duncan Robinson, Paul Reed); Jalen Duren can switch onto him (DET allowed forwards 19% fewer rebounds with him playing; he is out tonight); Ebuka Okorie can switch onto him (DET allowed forwards 12% fewer rebounds with him playing; he is out tonight).",
    "result": null
   },
   {
@@ -169409,7 +169409,7 @@
    "p": 0.456,
    "price": 0.54,
    "edge": -0.101,
-   "news": "News: Inside Deni Avdija's recent slump: What Portland needs from him next - The Jerusalem Post DET has allowed starting forwards 15% more rebounds than average (likely on him: Duncan Robinson, Paul Reed); Jalen Duren can switch onto him (DET allowed forwards 19% fewer rebounds with him playing; he is out tonight); Ebuka Okorie can switch onto him (DET allowed forwards 12% fewer rebounds with him playing; he is out tonight).",
+   "news": "News: Deni Avdija's classy response to recent struggles prove he is Blazers' true star - Rip City Project DET has allowed starting forwards 15% more rebounds than average (likely on him: Duncan Robinson, Paul Reed); Jalen Duren can switch onto him (DET allowed forwards 19% fewer rebounds with him playing; he is out tonight); Ebuka Okorie can switch onto him (DET allowed forwards 12% fewer rebounds with him playing; he is out tonight).",
    "result": null
   },
   {
@@ -169902,8 +169902,8 @@
    "line": 1.5,
    "start": "2026-12-28T01:00:00Z",
    "p": 0.185,
-   "price": 0.34,
-   "edge": -0.171,
+   "price": 0.36,
+   "edge": -0.191,
    "news": "Injury report: Day-To-Day: Braun (illness) is listed as questionable for Wednesday's game versus Philadelphia. IND has allowed starting guards 25% fewer steals than average (likely on him: Andrew Nembhard, Aaron Nesmith); Pascal Siakam can switch onto him (IND allowed guards 24% fewer steals with him playing; he plays tonight); Kelly Oubre Jr. can switch onto him (IND allowed guards 19% fewer steals with him playing; he plays tonight).",
    "result": null
   },
@@ -169932,8 +169932,8 @@
    "line": 1.5,
    "start": "2026-12-28T01:00:00Z",
    "p": 0.361,
-   "price": 0.35,
-   "edge": -0.005,
+   "price": 0.34,
+   "edge": 0.005,
    "news": "IND has allowed starting guards 25% fewer steals than average (likely on him: Andrew Nembhard, Aaron Nesmith); Pascal Siakam can switch onto him (IND allowed guards 24% fewer steals with him playing; he plays tonight); Kelly Oubre Jr. can switch onto him (IND allowed guards 19% fewer steals with him playing; he plays tonight).",
    "result": null
   },
@@ -170294,7 +170294,7 @@
    "p": 0.554,
    "price": 0.62,
    "edge": -0.082,
-   "news": "News: Inside Deni Avdija's recent slump: What Portland needs from him next - The Jerusalem Post DET has allowed starting forwards 5% more steals than average (likely on him: Duncan Robinson, Paul Reed); Elijah Harkless can switch onto him (DET allowed forwards 36% fewer steals with him playing; he plays tonight); Isaiah Joe can switch onto him (DET allowed forwards 21% fewer steals with him playing; he plays tonight).",
+   "news": "News: Deni Avdija's classy response to recent struggles prove he is Blazers' true star - Rip City Project DET has allowed starting forwards 5% more steals than average (likely on him: Duncan Robinson, Paul Reed); Elijah Harkless can switch onto him (DET allowed forwards 36% fewer steals with him playing; he plays tonight); Isaiah Joe can switch onto him (DET allowed forwards 21% fewer steals with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -170309,7 +170309,7 @@
    "p": 0.396,
    "price": 0.4,
    "edge": -0.021,
-   "news": "News: Inside Deni Avdija's recent slump: What Portland needs from him next - The Jerusalem Post DET has allowed starting forwards 5% more steals than average (likely on him: Duncan Robinson, Paul Reed); Elijah Harkless can switch onto him (DET allowed forwards 36% fewer steals with him playing; he plays tonight); Isaiah Joe can switch onto him (DET allowed forwards 21% fewer steals with him playing; he plays tonight).",
+   "news": "News: Deni Avdija's classy response to recent struggles prove he is Blazers' true star - Rip City Project DET has allowed starting forwards 5% more steals than average (likely on him: Duncan Robinson, Paul Reed); Elijah Harkless can switch onto him (DET allowed forwards 36% fewer steals with him playing; he plays tonight); Isaiah Joe can switch onto him (DET allowed forwards 21% fewer steals with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -170412,8 +170412,8 @@
    "line": 32.5,
    "start": "2026-12-27T18:00:00Z",
    "p": 0.39,
-   "price": 0.47,
-   "edge": -0.097,
+   "price": 0.48,
+   "edge": -0.107,
    "news": "Injury report: Questionable: Head coach Mike LaFleur said Monday that Beck (back) will start Sunday's game against the Eagles if the quarterback is healthy, Josh Weinfuss of ESPN.com reports.",
    "result": null
   },
@@ -170670,6 +170670,36 @@
    "price": 0.52,
    "edge": -0.021,
    "news": "Injury report: Questionable: Coach Jim Harbaugh said that Herbert (concussion) remains in concussion protocol as of Monday, Alex Insdorf of Bolt Beat reports.",
+   "result": null
+  },
+  {
+   "date": "2026-12-27",
+   "ticker": "KXNFLPASSATT-26DEC27NENYJ-NETDEVITO16-29",
+   "league": "nfl",
+   "player": "Tommy DeVito",
+   "stat": "pass_att",
+   "side": "over",
+   "line": 28.5,
+   "start": "2026-12-27T18:00:00Z",
+   "p": 0.356,
+   "price": 0.6,
+   "edge": -0.261,
+   "news": "Injury report: Questionable: Chest; Limited Participation in Practice (official NFL report)",
+   "result": null
+  },
+  {
+   "date": "2026-12-27",
+   "ticker": "KXNFLPASSATT-26DEC27NENYJ-NETDEVITO16-29",
+   "league": "nfl",
+   "player": "Tommy DeVito",
+   "stat": "pass_att",
+   "side": "under",
+   "line": 28.5,
+   "start": "2026-12-27T18:00:00Z",
+   "p": 0.564,
+   "price": 0.54,
+   "edge": 0.007,
+   "news": "Injury report: Questionable: Chest; Limited Participation in Practice (official NFL report)",
    "result": null
   },
   {
@@ -171090,6 +171120,36 @@
    "price": 0.58,
    "edge": -0.007,
    "news": "Injury report: Questionable: Coach Jim Harbaugh said that Herbert (concussion) remains in concussion protocol as of Monday, Alex Insdorf of Bolt Beat reports.",
+   "result": null
+  },
+  {
+   "date": "2026-12-27",
+   "ticker": "KXNFLPASSCOMP-26DEC27NENYJ-NETDEVITO16-19",
+   "league": "nfl",
+   "player": "Tommy DeVito",
+   "stat": "pass_comp",
+   "side": "over",
+   "line": 18.5,
+   "start": "2026-12-27T18:00:00Z",
+   "p": 0.333,
+   "price": 0.48,
+   "edge": -0.164,
+   "news": "Injury report: Questionable: Chest; Limited Participation in Practice (official NFL report)",
+   "result": null
+  },
+  {
+   "date": "2026-12-27",
+   "ticker": "KXNFLPASSCOMP-26DEC27NENYJ-NETDEVITO16-19",
+   "league": "nfl",
+   "player": "Tommy DeVito",
+   "stat": "pass_comp",
+   "side": "under",
+   "line": 18.5,
+   "start": "2026-12-27T18:00:00Z",
+   "p": 0.587,
+   "price": 0.54,
+   "edge": 0.03,
+   "news": "Injury report: Questionable: Chest; Limited Participation in Practice (official NFL report)",
    "result": null
   },
   {
@@ -171600,6 +171660,36 @@
    "price": 0.52,
    "edge": -0.103,
    "news": "Injury report: Questionable: Coach Jim Harbaugh said that Herbert (concussion) remains in concussion protocol as of Monday, Alex Insdorf of Bolt Beat reports.",
+   "result": null
+  },
+  {
+   "date": "2026-12-27",
+   "ticker": "KXNFLPASSINT-26DEC27NENYJ-NETDEVITO16-1",
+   "league": "nfl",
+   "player": "Tommy DeVito",
+   "stat": "pass_ints",
+   "side": "over",
+   "line": 0.5,
+   "start": "2026-12-27T18:00:00Z",
+   "p": 0.308,
+   "price": 0.57,
+   "edge": -0.279,
+   "news": "Injury report: Questionable: Chest; Limited Participation in Practice (official NFL report)",
+   "result": null
+  },
+  {
+   "date": "2026-12-27",
+   "ticker": "KXNFLPASSINT-26DEC27NENYJ-NETDEVITO16-1",
+   "league": "nfl",
+   "player": "Tommy DeVito",
+   "stat": "pass_ints",
+   "side": "under",
+   "line": 0.5,
+   "start": "2026-12-27T18:00:00Z",
+   "p": 0.612,
+   "price": 0.63,
+   "edge": -0.034,
+   "news": "Injury report: Questionable: Chest; Limited Participation in Practice (official NFL report)",
    "result": null
   },
   {
@@ -172422,8 +172512,8 @@
    "line": 199.5,
    "start": "2026-12-27T18:00:00Z",
    "p": 0.531,
-   "price": 0.49,
-   "edge": 0.024,
+   "price": 0.48,
+   "edge": 0.034,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -172557,8 +172647,8 @@
    "line": 1.5,
    "start": "2026-12-27T18:00:00Z",
    "p": 0.486,
-   "price": 0.6,
-   "edge": -0.131,
+   "price": 0.59,
+   "edge": -0.121,
    "news": "Bam Knight is out: Tyler Allgeier hit the under in 0/2 games without him vs 1/3 with him.",
    "result": null
   },
@@ -173111,10 +173201,10 @@
    "side": "over",
    "line": 2.5,
    "start": "2026-12-27T18:00:00Z",
-   "p": 0.478,
+   "p": 0.528,
    "price": 0.51,
-   "edge": -0.049,
-   "news": "News: Steelers Beat Reporters Point to Jaylen Warren's Run Game Slump Before Panthers Game - Yahoo Sports",
+   "edge": 0.001,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -173129,7 +173219,7 @@
    "p": 0.472,
    "price": 0.5,
    "edge": -0.046,
-   "news": "News: Steelers Beat Reporters Point to Jaylen Warren's Run Game Slump Before Panthers Game - Yahoo Sports",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -173142,8 +173232,8 @@
    "line": 1.5,
    "start": "2026-12-27T18:00:00Z",
    "p": 0.376,
-   "price": 0.37,
-   "edge": -0.01,
+   "price": 0.38,
+   "edge": -0.02,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -173157,8 +173247,8 @@
    "line": 1.5,
    "start": "2026-12-27T18:00:00Z",
    "p": 0.624,
-   "price": 0.64,
-   "edge": -0.032,
+   "price": 0.63,
+   "edge": -0.022,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -173231,10 +173321,10 @@
    "side": "over",
    "line": 1.5,
    "start": "2026-12-27T18:00:00Z",
-   "p": 0.368,
+   "p": 0.418,
    "price": 0.5,
-   "edge": -0.15,
-   "news": "News: Derrick Henry addresses Ravens' struggles amid 9-game winless streak - Yahoo Sports",
+   "edge": -0.1,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -173249,7 +173339,7 @@
    "p": 0.582,
    "price": 0.51,
    "edge": 0.055,
-   "news": "News: Derrick Henry addresses Ravens' struggles amid 9-game winless streak - Yahoo Sports",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -174072,8 +174162,8 @@
    "line": 4.5,
    "start": "2026-12-28T01:20:00Z",
    "p": 0.417,
-   "price": 0.42,
-   "edge": -0.02,
+   "price": 0.41,
+   "edge": -0.01,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -174210,6 +174300,36 @@
    "price": 0.49,
    "edge": 0.029,
    "news": "No injury or off-field red flags in the last 3 days.",
+   "result": null
+  },
+  {
+   "date": "2026-12-27",
+   "ticker": "KXNFLREC-26DEC27LACMIA-LACDNJOKU83-3",
+   "league": "nfl",
+   "player": "David Njoku",
+   "stat": "receptions",
+   "side": "over",
+   "line": 2.5,
+   "start": "2026-12-27T18:00:00Z",
+   "p": 0.475,
+   "price": 0.59,
+   "edge": -0.132,
+   "news": "Injury report: Questionable: Foot; Full Participation in Practice (official NFL report)",
+   "result": null
+  },
+  {
+   "date": "2026-12-27",
+   "ticker": "KXNFLREC-26DEC27LACMIA-LACDNJOKU83-3",
+   "league": "nfl",
+   "player": "David Njoku",
+   "stat": "receptions",
+   "side": "under",
+   "line": 2.5,
+   "start": "2026-12-27T18:00:00Z",
+   "p": 0.445,
+   "price": 0.44,
+   "edge": -0.012,
+   "news": "Injury report: Questionable: Foot; Full Participation in Practice (official NFL report)",
    "result": null
   },
   {
@@ -174551,10 +174671,10 @@
    "side": "over",
    "line": 2.5,
    "start": "2026-12-27T18:00:00Z",
-   "p": 0.403,
+   "p": 0.453,
    "price": 0.49,
-   "edge": -0.104,
-   "news": "News: DeMario Douglas (ankle/hip) limited Wednesday - NBC Sports",
+   "edge": -0.054,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -174569,7 +174689,7 @@
    "p": 0.547,
    "price": 0.52,
    "edge": 0.01,
-   "news": "News: DeMario Douglas (ankle/hip) limited Wednesday - NBC Sports",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -174660,6 +174780,36 @@
    "price": 0.56,
    "edge": -0.012,
    "news": "Injury report: Questionable: Hollins sustained an ankle injury during Sunday's 35-10 win at the Chargers.",
+   "result": null
+  },
+  {
+   "date": "2026-12-27",
+   "ticker": "KXNFLREC-26DEC27NENYJ-NERSTEVENSON38-4",
+   "league": "nfl",
+   "player": "Rhamondre Stevenson",
+   "stat": "receptions",
+   "side": "over",
+   "line": 3.5,
+   "start": "2026-12-27T18:00:00Z",
+   "p": 0.321,
+   "price": 0.44,
+   "edge": -0.136,
+   "news": "Injury report: Questionable: Knee; Limited Participation in Practice (official NFL report)",
+   "result": null
+  },
+  {
+   "date": "2026-12-27",
+   "ticker": "KXNFLREC-26DEC27NENYJ-NERSTEVENSON38-4",
+   "league": "nfl",
+   "player": "Rhamondre Stevenson",
+   "stat": "receptions",
+   "side": "under",
+   "line": 3.5,
+   "start": "2026-12-27T18:00:00Z",
+   "p": 0.599,
+   "price": 0.6,
+   "edge": -0.018,
+   "news": "Injury report: Questionable: Knee; Limited Participation in Practice (official NFL report)",
    "result": null
   },
   {
@@ -174792,8 +174942,8 @@
    "line": 2.5,
    "start": "2026-12-27T18:00:00Z",
    "p": 0.425,
-   "price": 0.45,
-   "edge": -0.042,
+   "price": 0.42,
+   "edge": -0.012,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -174807,8 +174957,8 @@
    "line": 2.5,
    "start": "2026-12-27T18:00:00Z",
    "p": 0.575,
-   "price": 0.56,
-   "edge": -0.002,
+   "price": 0.59,
+   "edge": -0.032,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -175151,10 +175301,10 @@
    "side": "over",
    "line": 4.5,
    "start": "2026-12-27T21:25:00Z",
-   "p": 0.415,
+   "p": 0.465,
    "price": 0.49,
-   "edge": -0.092,
-   "news": "News: Christian McCaffrey not on Week 16 injury report - AOL.com",
+   "edge": -0.042,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -175169,7 +175319,7 @@
    "p": 0.535,
    "price": 0.52,
    "edge": -0.002,
-   "news": "News: Christian McCaffrey not on Week 16 injury report - AOL.com",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -175482,8 +175632,8 @@
    "line": 4.5,
    "start": "2026-12-27T18:00:00Z",
    "p": 0.459,
-   "price": 0.48,
-   "edge": -0.038,
+   "price": 0.49,
+   "edge": -0.048,
    "news": "News: Kyle Pitts Sr. Avoids injury designation - Fantasy Footballers Podcast",
    "result": null
   },
@@ -175497,8 +175647,8 @@
    "line": 4.5,
    "start": "2026-12-27T18:00:00Z",
    "p": 0.491,
-   "price": 0.53,
-   "edge": -0.056,
+   "price": 0.52,
+   "edge": -0.046,
    "news": "News: Kyle Pitts Sr. Avoids injury designation - Fantasy Footballers Podcast",
    "result": null
   },
@@ -175811,10 +175961,10 @@
    "side": "over",
    "line": 0.5,
    "start": "2026-12-27T18:00:00Z",
-   "p": 0.558,
+   "p": 0.608,
    "price": 0.55,
-   "edge": -0.009,
-   "news": "News: Tez Johnson struggles as role on the Buccaneers could fade - Buccaneers Wire",
+   "edge": 0.041,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -175829,7 +175979,7 @@
    "p": 0.392,
    "price": 0.47,
    "edge": -0.095,
-   "news": "News: Tez Johnson struggles as role on the Buccaneers could fade - Buccaneers Wire",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -175932,8 +176082,8 @@
    "line": 2.5,
    "start": "2026-12-27T21:05:00Z",
    "p": 0.345,
-   "price": 0.43,
-   "edge": -0.102,
+   "price": 0.44,
+   "edge": -0.112,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -176502,8 +176652,8 @@
    "line": 29.5,
    "start": "2026-12-27T18:00:00Z",
    "p": 0.489,
-   "price": 0.47,
-   "edge": 0.002,
+   "price": 0.46,
+   "edge": 0.012,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -176621,10 +176771,10 @@
    "side": "over",
    "line": 9.5,
    "start": "2026-12-27T18:00:00Z",
-   "p": 0.403,
+   "p": 0.453,
    "price": 0.46,
-   "edge": -0.074,
-   "news": "News: Derrick Henry addresses Ravens' struggles amid 9-game winless streak - Yahoo Sports",
+   "edge": -0.024,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -176639,7 +176789,7 @@
    "p": 0.547,
    "price": 0.55,
    "edge": -0.02,
-   "news": "News: Derrick Henry addresses Ravens' struggles amid 9-game winless streak - Yahoo Sports",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -176667,8 +176817,8 @@
    "line": 9.5,
    "start": "2026-12-27T18:00:00Z",
    "p": 0.497,
-   "price": 0.49,
-   "edge": -0.01,
+   "price": 0.5,
+   "edge": -0.021,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -176892,8 +177042,8 @@
    "line": 29.5,
    "start": "2026-12-28T01:20:00Z",
    "p": 0.516,
-   "price": 0.52,
-   "edge": -0.021,
+   "price": 0.51,
+   "edge": -0.011,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -177191,10 +177341,10 @@
    "side": "over",
    "line": 24.5,
    "start": "2026-12-27T18:00:00Z",
-   "p": 0.458,
+   "p": 0.508,
    "price": 0.53,
-   "edge": -0.089,
-   "news": "News: DeMario Douglas (ankle/hip) limited Wednesday - NBC Sports",
+   "edge": -0.039,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -177209,7 +177359,37 @@
    "p": 0.492,
    "price": 0.48,
    "edge": -0.005,
-   "news": "News: DeMario Douglas (ankle/hip) limited Wednesday - NBC Sports",
+   "news": "No injury or off-field red flags in the last 3 days.",
+   "result": null
+  },
+  {
+   "date": "2026-12-27",
+   "ticker": "KXNFLRECYDS-26DEC27NENYJ-NERSTEVENSON38-20",
+   "league": "nfl",
+   "player": "Rhamondre Stevenson",
+   "stat": "rec_yds",
+   "side": "over",
+   "line": 19.5,
+   "start": "2026-12-27T18:00:00Z",
+   "p": 0.442,
+   "price": 0.52,
+   "edge": -0.095,
+   "news": "Injury report: Questionable: Knee; Limited Participation in Practice (official NFL report)",
+   "result": null
+  },
+  {
+   "date": "2026-12-27",
+   "ticker": "KXNFLRECYDS-26DEC27NENYJ-NERSTEVENSON38-20",
+   "league": "nfl",
+   "player": "Rhamondre Stevenson",
+   "stat": "rec_yds",
+   "side": "under",
+   "line": 19.5,
+   "start": "2026-12-27T18:00:00Z",
+   "p": 0.478,
+   "price": 0.52,
+   "edge": -0.059,
+   "news": "Injury report: Questionable: Knee; Limited Participation in Practice (official NFL report)",
    "result": null
   },
   {
@@ -178211,10 +178391,10 @@
    "side": "over",
    "line": 15.5,
    "start": "2026-12-27T18:00:00Z",
-   "p": 0.509,
+   "p": 0.559,
    "price": 0.48,
-   "edge": 0.012,
-   "news": "News: Derrick Henry addresses Ravens' struggles amid 9-game winless streak - Yahoo Sports",
+   "edge": 0.062,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -178229,7 +178409,7 @@
    "p": 0.441,
    "price": 0.54,
    "edge": -0.116,
-   "news": "News: Derrick Henry addresses Ravens' struggles amid 9-game winless streak - Yahoo Sports",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -178242,8 +178422,8 @@
    "line": 5.5,
    "start": "2026-12-27T18:00:00Z",
    "p": 0.431,
-   "price": 0.51,
-   "edge": -0.096,
+   "price": 0.5,
+   "edge": -0.087,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -178440,6 +178620,36 @@
    "price": 0.47,
    "edge": -0.017,
    "news": "No injury or off-field red flags in the last 3 days.",
+   "result": null
+  },
+  {
+   "date": "2026-12-27",
+   "ticker": "KXNFLRSHATT-26DEC27NENYJ-NERSTEVENSON38-17",
+   "league": "nfl",
+   "player": "Rhamondre Stevenson",
+   "stat": "rush_att",
+   "side": "over",
+   "line": 16.5,
+   "start": "2026-12-27T18:00:00Z",
+   "p": 0.365,
+   "price": 0.58,
+   "edge": -0.232,
+   "news": "Injury report: Questionable: Knee; Limited Participation in Practice (official NFL report)",
+   "result": null
+  },
+  {
+   "date": "2026-12-27",
+   "ticker": "KXNFLRSHATT-26DEC27NENYJ-NERSTEVENSON38-17",
+   "league": "nfl",
+   "player": "Rhamondre Stevenson",
+   "stat": "rush_att",
+   "side": "under",
+   "line": 16.5,
+   "start": "2026-12-27T18:00:00Z",
+   "p": 0.555,
+   "price": 0.53,
+   "edge": 0.008,
+   "news": "Injury report: Questionable: Knee; Limited Participation in Practice (official NFL report)",
    "result": null
   },
   {
@@ -178767,8 +178977,8 @@
    "line": 29.5,
    "start": "2026-12-27T18:00:00Z",
    "p": 0.502,
-   "price": 0.54,
-   "edge": -0.055,
+   "price": 0.53,
+   "edge": -0.045,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -178901,10 +179111,10 @@
    "side": "over",
    "line": 59.5,
    "start": "2026-12-27T18:00:00Z",
-   "p": 0.53,
+   "p": 0.58,
    "price": 0.52,
-   "edge": -0.007,
-   "news": "News: Derrick Henry addresses Ravens' struggles amid 9-game winless streak - Yahoo Sports",
+   "edge": 0.043,
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -178919,7 +179129,7 @@
    "p": 0.42,
    "price": 0.49,
    "edge": -0.087,
-   "news": "News: Derrick Henry addresses Ravens' struggles amid 9-game winless streak - Yahoo Sports",
+   "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
   {
@@ -179922,8 +180132,8 @@
    "line": 2.5,
    "start": "2026-12-29T01:15:00Z",
    "p": 0.437,
-   "price": 0.55,
-   "edge": -0.13,
+   "price": 0.54,
+   "edge": -0.12,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -179952,8 +180162,8 @@
    "line": 5.5,
    "start": "2026-12-29T01:15:00Z",
    "p": 0.499,
-   "price": 0.51,
-   "edge": -0.028,
+   "price": 0.52,
+   "edge": -0.038,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
