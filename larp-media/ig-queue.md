@@ -702,7 +702,7 @@ Note: v2 files are H.264 10-bit HLG in archie-bot larp-media/ (same raw URL patt
 | hourly | r589-picked-the-spot.mp4 | the spot #dinner #sushi #finedining #nightlife #latenight | POSTED 12/26 12:38pm PST trial https://www.instagram.com/reel/DhbOlF_y7HY/ |
 | hourly | r590-go-orange.mp4 | go orange #ferrari #supercar #carsofinstagram #nightlife #latenight | POSTED 12/26 1:38pm PST trial https://www.instagram.com/reel/DhbVcZGuoNf/ |
 | hourly | r591-take-mclaren.mp4 | the mclaren #mclaren #amg #carsofinstagram #nightlife #latenight | POSTED 12/26 2:38pm PST trial https://www.instagram.com/reel/DhbcVMtBZee/ |
-| hourly | r592-take-it-slow.mp4 | take it slow #corvette #nightdrive #carsofinstagram #nightlife #latenight | queued (steady clips) |
+| hourly | r592-take-it-slow.mp4 | take it slow #corvette #nightdrive #carsofinstagram #nightlife #latenight | POSTED 12/27 8:38am PST trial https://www.instagram.com/reel/DhdX7q-iAyy/ |
 | hourly | r593-take-the-roof.mp4 | take the roof #bmwm4 #rooftop #carsofinstagram #nightlife #latenight | queued (steady clips) |
 | hourly | r594-buzzer.mp4 | buzzer beater #lakers #nba #gamenight #nightlife #latenight | queued (steady clips) |
 | hourly | r595-eat-better.mp4 | eat better #dinner #sushi #finedining #nightlife #latenight | queued (steady clips) |
