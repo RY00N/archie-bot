@@ -705,7 +705,7 @@ Note: v2 files are H.264 10-bit HLG in archie-bot larp-media/ (same raw URL patt
 | hourly | r592-take-it-slow.mp4 | take it slow #corvette #nightdrive #carsofinstagram #nightlife #latenight | POSTED 12/27 8:38am PST trial https://www.instagram.com/reel/DhdX7q-iAyy/ |
 | hourly | r593-take-the-roof.mp4 | take the roof #bmwm4 #rooftop #carsofinstagram #nightlife #latenight | POSTED 12/27 9:38am PST trial https://www.instagram.com/reel/DhdeypWo67f/ |
 | hourly | r594-buzzer.mp4 | buzzer beater #lakers #nba #gamenight #nightlife #latenight | POSTED 12/27 10:38am PST trial https://www.instagram.com/reel/Dhdlr53pziS/ |
-| hourly | r595-eat-better.mp4 | eat better #dinner #sushi #finedining #nightlife #latenight | queued (steady clips) |
+| hourly | r595-eat-better.mp4 | eat better #dinner #sushi #finedining #nightlife #latenight | POSTED 12/27 11:38am PST trial https://www.instagram.com/reel/DhdskP2z6oq/ |
 | hourly | r596-both-stay.mp4 | they both stay #ferrari #bmwm4 #carsofinstagram #nightlife #latenight | queued (steady clips) |
 | hourly | r597-fly-home.mp4 | not yet #vegas #hotel #newyear #nightlife #latenight | queued (steady clips) |
 | hourly | r598-keep-moving.mp4 | keep it moving #bmwm4 #nightdrive #carsofinstagram #nightlife #latenight | queued (steady clips) |
