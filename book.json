@@ -9991,26 +9991,26 @@
    "at": "2026-10-28T03:37:43+00:00",
    "secs": 0.0
   },
-  "props_at": "2026-12-27 18:00 PT",
+  "props_at": "2026-12-27 19:00 PT",
   "props_today": 248,
   "kalshi_props_today": 107,
-  "kalshi_priced_today": 3,
+  "kalshi_priced_today": 4,
   "books_on_kalshi_props": {
    "AN Consensus": 107,
    "AN Open": 107,
-   "BetMGM": 51,
-   "BetRivers": 83,
+   "BetMGM": 62,
+   "BetRivers": 89,
    "Caesars": 89,
    "DraftKings": 96,
-   "FanDuel": 88,
-   "Fanatics": 78,
-   "Parx": 87,
-   "Pinnacle": 32,
+   "FanDuel": 91,
+   "Fanatics": 85,
+   "Parx": 89,
+   "Pinnacle": 37,
    "Sleeper": 106,
    "Underdog": 107,
    "Unibet": 33,
    "bet365": 107,
-   "theScore Bet (ex-ESPN BET)": 91
+   "theScore Bet (ex-ESPN BET)": 92
   },
   "data_files": [
    "mlb.sqlite",
@@ -10018,7 +10018,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 2
+  "kalshi_legs_today": 0
  },
  "shadow": [
   {
@@ -182906,8 +182906,8 @@
    "line": 0.5,
    "start": "2026-12-29T01:15:00Z",
    "p": 0.389,
-   "price": 0.42,
-   "edge": -0.048,
+   "price": 0.41,
+   "edge": -0.038,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
