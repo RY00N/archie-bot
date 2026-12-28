@@ -713,7 +713,7 @@ Note: v2 files are H.264 10-bit HLG in archie-bot larp-media/ (same raw URL patt
 | hourly | r600-dagger.mp4 | dagger #lakers #nba #gamenight #nightlife #latenight | POSTED 12/28 10:38am PST trial https://www.instagram.com/reel/DhgKdh2yR_O/ |
 | hourly | r601-sake.mp4 | sake on me #dinner #sushi #finedining #nightlife #latenight | POSTED 12/28 11:38am PST trial https://www.instagram.com/reel/DhgRUufyWTZ/ |
 | hourly | r602-line-them-up.mp4 | line them up #ferrari #bmwm4 #carsofinstagram #nightlife #latenight | POSTED 12/28 12:38pm PST trial https://www.instagram.com/reel/DhgYOFzAlgZ/ |
-| hourly | r603-start-amg.mp4 | amg first #amg #ferrari #carsofinstagram #nightlife #latenight | queued (steady clips) |
+| hourly | r603-start-amg.mp4 | amg first #amg #ferrari #carsofinstagram #nightlife #latenight | POSTED 12/28 1:38pm PST trial https://www.instagram.com/reel/DhgfE-NKAu2/ |
 | hourly | r604-keep-running.mp4 | keep it running #hotel #ferrari #carsofinstagram #nightlife #latenight | queued (steady clips) |
 | hourly | r605-till-close.mp4 | till close #bmwm4 #rooftop #carsofinstagram #nightlife #latenight | queued (steady clips) |
 | hourly | r606-and-one.mp4 | and one #lakers #nba #gamenight #nightlife #latenight | queued (steady clips) |
