@@ -9992,13 +9992,10 @@
    "secs": 0.0
   },
   "props_at": "2026-12-27 19:00 PT",
-  "props_today": 248,
-  "kalshi_props_today": 107,
+  "props_today": 0,
+  "kalshi_props_today": 0,
   "kalshi_priced_today": 0,
-  "books_on_kalshi_props": {
-   "Sleeper": 106,
-   "Underdog": 107
-  },
+  "books_on_kalshi_props": {},
   "data_files": [
    "mlb.sqlite",
    "nba.sqlite",
@@ -182803,8 +182800,8 @@
    "line": 31.5,
    "start": "2026-12-29T01:15:00Z",
    "p": 0.423,
-   "price": 0.51,
-   "edge": -0.104,
+   "price": 0.5,
+   "edge": -0.095,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -183253,8 +183250,8 @@
    "line": 9.5,
    "start": "2026-12-29T01:15:00Z",
    "p": 0.507,
-   "price": 0.5,
-   "edge": -0.01,
+   "price": 0.49,
+   "edge": -0.0,
    "news": "Injury report: Questionable: Skattebo said he tweaked his right calf during Sunday's 34-30 win at Indianapolis, Ryan Dunleavy of the New York Post reports. Tyrone Tracy Jr. is out: Cam Skattebo hit the over in 2/2 games without him vs 9/11 with him.",
    "result": null
   },
