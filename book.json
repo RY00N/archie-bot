@@ -10256,25 +10256,25 @@
    "secs": 0.0
   },
   "props_at": "2026-12-29 16:00 PT",
-  "props_today": 1106,
-  "kalshi_props_today": 544,
+  "props_today": 1112,
+  "kalshi_props_today": 547,
   "kalshi_priced_today": 21,
   "books_on_kalshi_props": {
-   "AN Consensus": 544,
-   "AN Open": 544,
+   "AN Consensus": 547,
+   "AN Open": 547,
    "BetMGM": 385,
-   "BetRivers": 417,
-   "Caesars": 440,
-   "DraftKings": 459,
-   "FanDuel": 436,
-   "Fanatics": 396,
-   "Parx": 416,
+   "BetRivers": 420,
+   "Caesars": 443,
+   "DraftKings": 462,
+   "FanDuel": 439,
+   "Fanatics": 399,
+   "Parx": 419,
    "Pinnacle": 292,
-   "Sleeper": 530,
-   "Underdog": 544,
+   "Sleeper": 533,
+   "Underdog": 547,
    "Unibet": 69,
    "bet365": 536,
-   "theScore Bet (ex-ESPN BET)": 445
+   "theScore Bet (ex-ESPN BET)": 448
   },
   "data_files": [
    "mlb.sqlite",
@@ -10282,7 +10282,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 15
+  "kalshi_legs_today": 16
  },
  "shadow": [
   {
@@ -154610,8 +154610,8 @@
    "line": 1.5,
    "start": "2026-12-30T00:00:00Z",
    "p": 0.648,
-   "price": 0.69,
-   "edge": -0.057,
+   "price": 0.7,
+   "edge": -0.067,
    "news": "ATL has allowed starting forwards 14% more threes than average (likely on him: Onyeka Okongwu); RayJ Dennis can switch onto him (ATL allowed forwards 10% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -154955,8 +154955,8 @@
    "line": 1.5,
    "start": "2026-12-30T03:30:00Z",
    "p": 0.282,
-   "price": 0.37,
-   "edge": -0.104,
+   "price": 0.38,
+   "edge": -0.114,
    "news": "Injury report: Day-To-Day: Thybulle (back) is listed as questionable for Wednesday's game versus New Orleans. HOU has allowed starting guards 3% fewer threes than average (likely on him: Amen Thompson, Marcus Smart); Fred VanVleet can switch onto him (HOU allowed guards 8% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -155060,8 +155060,8 @@
    "line": 1.5,
    "start": "2026-12-30T00:00:00Z",
    "p": 0.537,
-   "price": 0.52,
-   "edge": -0.0,
+   "price": 0.5,
+   "edge": 0.02,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
@@ -155255,8 +155255,8 @@
    "line": 1.5,
    "start": "2026-12-30T01:00:00Z",
    "p": 0.517,
-   "price": 0.52,
-   "edge": -0.02,
+   "price": 0.53,
+   "edge": -0.03,
    "news": "MIA has allowed starting forwards 11% more threes than average (likely on him: Giannis Antetokounmpo, Myron Gardner); Pelle Larsson can switch onto him (MIA allowed forwards 25% fewer threes with him playing; he plays tonight); Ryan Conwell can switch onto him (MIA allowed forwards 10% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -155884,9 +155884,9 @@
    "side": "over",
    "line": 1.5,
    "start": "2026-12-30T01:00:00Z",
-   "p": 0.454,
+   "p": 0.455,
    "price": 0.35,
-   "edge": 0.088,
+   "edge": 0.089,
    "news": "News: Ousmane Dieng (finger) off Tuesday\u2019s injury report - NBC Sports Jaime Jaquez Jr. is out: Ousmane Dieng hit the over in 4/8 games without him vs 1/8 with him; OKC has allowed bench forwards 29% more threes than average (likely on him: Brooks Barnhizer); Cason Wallace can switch onto him (OKC allowed forwards 31% fewer threes with him playing; he is out tonight); Chet Holmgren can switch onto him (OKC allowed forwards 30% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -155899,9 +155899,9 @@
    "side": "under",
    "line": 1.5,
    "start": "2026-12-30T01:00:00Z",
-   "p": 0.496,
+   "p": 0.495,
    "price": 0.66,
-   "edge": -0.18,
+   "edge": -0.181,
    "news": "News: Ousmane Dieng (finger) off Tuesday\u2019s injury report - NBC Sports Jaime Jaquez Jr. is out: Ousmane Dieng hit the under in 4/8 games without him vs 7/8 with him; OKC has allowed bench forwards 29% more threes than average (likely on him: Brooks Barnhizer); Cason Wallace can switch onto him (OKC allowed forwards 31% fewer threes with him playing; he is out tonight); Chet Holmgren can switch onto him (OKC allowed forwards 30% fewer threes with him playing; he is out tonight).",
    "result": null
   },
@@ -156275,8 +156275,8 @@
    "line": 3.5,
    "start": "2026-12-30T00:00:00Z",
    "p": 0.511,
-   "price": 0.47,
-   "edge": 0.024,
+   "price": 0.46,
+   "edge": 0.034,
    "news": "CHA has allowed starting guards 4% more threes than average (likely on him: Grayson Allen, Sion James); Dennis Schroder can switch onto him (CHA allowed guards 19% fewer threes with him playing; he is out tonight); Grayson Allen can switch onto him (CHA allowed guards 18% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -156290,8 +156290,8 @@
    "line": 3.5,
    "start": "2026-12-30T00:00:00Z",
    "p": 0.489,
-   "price": 0.54,
-   "edge": -0.068,
+   "price": 0.55,
+   "edge": -0.078,
    "news": "CHA has allowed starting guards 4% more threes than average (likely on him: Grayson Allen, Sion James); Dennis Schroder can switch onto him (CHA allowed guards 19% fewer threes with him playing; he is out tonight); Grayson Allen can switch onto him (CHA allowed guards 18% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -157115,8 +157115,8 @@
    "line": 5.5,
    "start": "2026-12-30T00:00:00Z",
    "p": 0.539,
-   "price": 0.53,
-   "edge": -0.008,
+   "price": 0.54,
+   "edge": -0.018,
    "news": "CHI's G Norman Powell is out, an easier matchup; CHI has allowed starting guards 1% more assists than average (likely on him: Tre Jones, Josh Giddey); Zach Collins can switch onto him (CHI allowed guards 17% fewer assists with him playing; he plays tonight); Buddy Hield can switch onto him (CHI allowed guards 15% fewer assists with him playing; he plays tonight).",
    "result": null
   },
@@ -157130,8 +157130,8 @@
    "line": 5.5,
    "start": "2026-12-30T00:00:00Z",
    "p": 0.451,
-   "price": 0.48,
-   "edge": -0.046,
+   "price": 0.47,
+   "edge": -0.036,
    "news": "CHI's G Norman Powell is out, an easier matchup; CHI has allowed starting guards 1% more assists than average (likely on him: Tre Jones, Josh Giddey); Zach Collins can switch onto him (CHI allowed guards 17% fewer assists with him playing; he plays tonight); Buddy Hield can switch onto him (CHI allowed guards 15% fewer assists with him playing; he plays tonight).",
    "result": null
   },
@@ -157295,8 +157295,8 @@
    "line": 7.5,
    "start": "2026-12-30T00:00:00Z",
    "p": 0.586,
-   "price": 0.55,
-   "edge": 0.019,
+   "price": 0.56,
+   "edge": 0.009,
    "news": "News: Andrew Nembhard struggles in blowout defeat - NBC Sports Tyrese Haliburton is out: Andrew Nembhard hit the over in 21/36 games without him vs 1/4 with him.",
    "result": null
   },
@@ -157535,8 +157535,8 @@
    "line": 1.5,
    "start": "2026-12-30T01:00:00Z",
    "p": 0.569,
-   "price": 0.62,
-   "edge": -0.067,
+   "price": 0.61,
+   "edge": -0.058,
    "news": "MIA has allowed bench forwards 3% more assists than average (likely on him: Giannis Antetokounmpo, Andrew Wiggins); Myron Gardner can switch onto him (MIA allowed forwards 17% fewer assists with him playing; he plays tonight); Ryan Conwell can switch onto him (MIA allowed forwards 16% fewer assists with him playing; he plays tonight).",
    "result": null
   },
@@ -157550,8 +157550,8 @@
    "line": 1.5,
    "start": "2026-12-30T01:00:00Z",
    "p": 0.431,
-   "price": 0.39,
-   "edge": 0.024,
+   "price": 0.41,
+   "edge": 0.004,
    "news": "MIA has allowed bench forwards 3% more assists than average (likely on him: Giannis Antetokounmpo, Andrew Wiggins); Myron Gardner can switch onto him (MIA allowed forwards 17% fewer assists with him playing; he plays tonight); Ryan Conwell can switch onto him (MIA allowed forwards 16% fewer assists with him playing; he plays tonight).",
    "result": null
   },
@@ -158270,8 +158270,8 @@
    "line": 3.5,
    "start": "2026-12-30T01:00:00Z",
    "p": 0.489,
-   "price": 0.56,
-   "edge": -0.088,
+   "price": 0.57,
+   "edge": -0.098,
    "news": "Injury report: Questionable: Injury/Illness - Left Ankle Sprain (official NBA report) MEM's F Cameron Boozer is out, an easier matchup; MEM's F Jerami Grant is out, an easier matchup; MEM has allowed starting forwards 11% more blocks than average (likely on him: Cedric Coward, Kris Murray); Jahmai Mashack can switch onto him (MEM allowed forwards 17% fewer blocks with him playing; he plays tonight); Quinten Post can switch onto him (MEM allowed forwards 9% fewer blocks with him playing; he is out tonight).",
    "result": null
   },
@@ -158404,10 +158404,10 @@
    "side": "over",
    "line": 19.5,
    "start": "2026-12-30T00:00:00Z",
-   "p": 0.464,
+   "p": 0.414,
    "price": 0.49,
-   "edge": -0.043,
-   "news": "ATL's C Jock Landale is out, an easier matchup; ATL has allowed bench centers 6% more pra than average; minutes trending up (we project 24, his last 5 avg 26 vs 23 over 15).",
+   "edge": -0.093,
+   "news": "News: Bulls news: Nic Claxton gets intriguing injury status for Hawks game - ClutchPoints ATL's C Jock Landale is out, an easier matchup; ATL has allowed bench centers 6% more pra than average; minutes trending up (we project 24, his last 5 avg 26 vs 23 over 15).",
    "result": null
   },
   {
@@ -158422,7 +158422,7 @@
    "p": 0.526,
    "price": 0.53,
    "edge": -0.021,
-   "news": "ATL's C Jock Landale is out, an easier matchup; ATL has allowed bench centers 6% more pra than average; minutes trending up (we project 24, his last 5 avg 26 vs 23 over 15).",
+   "news": "News: Bulls news: Nic Claxton gets intriguing injury status for Hawks game - ClutchPoints ATL's C Jock Landale is out, an easier matchup; ATL has allowed bench centers 6% more pra than average; minutes trending up (we project 24, his last 5 avg 26 vs 23 over 15).",
    "result": null
   },
   {
@@ -158615,8 +158615,8 @@
    "line": 24.5,
    "start": "2026-12-30T00:00:00Z",
    "p": 0.361,
-   "price": 0.48,
-   "edge": -0.136,
+   "price": 0.49,
+   "edge": -0.146,
    "news": "News: Andrew Nembhard struggles in blowout defeat - NBC Sports Tyrese Haliburton is out: Andrew Nembhard hit the over in 17/36 games without him vs 1/4 with him; Ben Sheppard is out: Andrew Nembhard hit the over in 11/30 games without him vs 7/10 with him.",
    "result": null
   },
@@ -158630,8 +158630,8 @@
    "line": 24.5,
    "start": "2026-12-30T00:00:00Z",
    "p": 0.589,
-   "price": 0.54,
-   "edge": 0.032,
+   "price": 0.53,
+   "edge": 0.042,
    "news": "News: Andrew Nembhard struggles in blowout defeat - NBC Sports Tyrese Haliburton is out: Andrew Nembhard hit the under in 19/36 games without him vs 3/4 with him; Ben Sheppard is out: Andrew Nembhard hit the under in 19/30 games without him vs 3/10 with him.",
    "result": null
   },
@@ -158735,8 +158735,8 @@
    "line": 14.5,
    "start": "2026-12-30T01:00:00Z",
    "p": 0.449,
-   "price": 0.51,
-   "edge": -0.078,
+   "price": 0.5,
+   "edge": -0.068,
    "news": "OKC has allowed bench guards 10% fewer pra than average (likely on him: Jared McCain, Kenrich Williams); Josh Dix can switch onto him (OKC allowed guards 9% fewer pra with him playing; he plays tonight).",
    "result": null
   },
@@ -158750,8 +158750,8 @@
    "line": 14.5,
    "start": "2026-12-30T01:00:00Z",
    "p": 0.551,
-   "price": 0.5,
-   "edge": 0.034,
+   "price": 0.51,
+   "edge": 0.024,
    "news": "OKC has allowed bench guards 10% fewer pra than average (likely on him: Jared McCain, Kenrich Williams); Josh Dix can switch onto him (OKC allowed guards 9% fewer pra with him playing; he plays tonight).",
    "result": null
   },
@@ -159380,8 +159380,8 @@
    "line": 14.5,
    "start": "2026-12-30T00:00:00Z",
    "p": 0.601,
-   "price": 0.55,
-   "edge": 0.034,
+   "price": 0.54,
+   "edge": 0.044,
    "news": "ATL has allowed starting forwards 2% more points than average (likely on him: Onyeka Okongwu); RayJ Dennis can switch onto him (ATL allowed forwards 24% fewer points with him playing; he plays tonight); those defenders hold shooters 2.2% below their normal FG%, among the league's stingiest; minutes trending down (we project 27, his last 5 avg 26 vs 28 over 15).",
    "result": null
   },
@@ -159394,10 +159394,10 @@
    "side": "over",
    "line": 9.5,
    "start": "2026-12-30T00:00:00Z",
-   "p": 0.507,
+   "p": 0.457,
    "price": 0.53,
-   "edge": -0.04,
-   "news": "ATL's C Jock Landale is out, an easier matchup; ATL has allowed bench centers 8% fewer points than average; Zuby Ejiofor can switch onto him (ATL allowed centers 17% fewer points with him playing; he plays tonight); minutes trending up (we project 24, his last 5 avg 26 vs 23 over 15).",
+   "edge": -0.09,
+   "news": "News: Bulls news: Nic Claxton gets intriguing injury status for Hawks game - ClutchPoints ATL's C Jock Landale is out, an easier matchup; ATL has allowed bench centers 8% fewer points than average; Zuby Ejiofor can switch onto him (ATL allowed centers 17% fewer points with him playing; he plays tonight); minutes trending up (we project 24, his last 5 avg 26 vs 23 over 15).",
    "result": null
   },
   {
@@ -159412,7 +159412,7 @@
    "p": 0.483,
    "price": 0.48,
    "edge": -0.014,
-   "news": "ATL's C Jock Landale is out, an easier matchup; ATL has allowed bench centers 8% fewer points than average; Zuby Ejiofor can switch onto him (ATL allowed centers 17% fewer points with him playing; he plays tonight); minutes trending up (we project 24, his last 5 avg 26 vs 23 over 15).",
+   "news": "News: Bulls news: Nic Claxton gets intriguing injury status for Hawks game - ClutchPoints ATL's C Jock Landale is out, an easier matchup; ATL has allowed bench centers 8% fewer points than average; Zuby Ejiofor can switch onto him (ATL allowed centers 17% fewer points with him playing; he plays tonight); minutes trending up (we project 24, his last 5 avg 26 vs 23 over 15).",
    "result": null
   },
   {
@@ -159695,8 +159695,8 @@
    "line": 29.5,
    "start": "2026-12-30T01:00:00Z",
    "p": 0.463,
-   "price": 0.52,
-   "edge": -0.074,
+   "price": 0.53,
+   "edge": -0.084,
    "news": "MIA has allowed starting forwards 2% more points than average (likely on him: Giannis Antetokounmpo, Myron Gardner); Klay Thompson can switch onto him (MIA allowed forwards 12% fewer points with him playing; he plays tonight); Bobby Portis can switch onto him (MIA allowed forwards 12% fewer points with him playing; he plays tonight); those defenders hold shooters 3.4% below their normal FG%, among the league's stingiest.",
    "result": null
   },
@@ -160415,8 +160415,8 @@
    "line": 19.5,
    "start": "2026-12-30T01:00:00Z",
    "p": 0.55,
-   "price": 0.52,
-   "edge": 0.013,
+   "price": 0.51,
+   "edge": 0.023,
    "news": "MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed starting guards 4% more points than average (likely on him: Cam Spencer, Jahmai Mashack); Cameron Boozer can switch onto him (MEM allowed guards 11% fewer points with him playing; he is out tonight); Cedric Coward can switch onto him (MEM allowed guards 9% fewer points with him playing; he plays tonight); minutes trending up (we project 32, his last 5 avg 33 vs 30 over 15).",
    "result": null
   },
@@ -160445,8 +160445,8 @@
    "line": 29.5,
    "start": "2026-12-30T01:00:00Z",
    "p": 0.395,
-   "price": 0.49,
-   "edge": -0.112,
+   "price": 0.5,
+   "edge": -0.122,
    "news": "Injury report: Questionable: Injury/Illness - Left Ankle Sprain (official NBA report) Tobias Harris is out: Victor Wembanyama hit the over in 0/2 games without him vs 2/4 with him; MEM's F Cameron Boozer is out, an easier matchup; MEM's F Jerami Grant is out, an easier matchup; MEM has allowed starting forwards 5% fewer points than average (likely on him: Cedric Coward, Kris Murray); Quinten Post can switch onto him (MEM allowed forwards 13% fewer points with him playing; he is out tonight); Kris Murray can switch onto him (MEM allowed forwards 10% fewer points with him playing; he plays tonight).",
    "result": null
   },
@@ -160894,10 +160894,10 @@
    "side": "over",
    "line": 7.5,
    "start": "2026-12-30T00:00:00Z",
-   "p": 0.425,
+   "p": 0.375,
    "price": 0.44,
-   "edge": -0.032,
-   "news": "ATL's C Jock Landale is out, an easier matchup; ATL has allowed bench centers 20% more rebounds than average.",
+   "edge": -0.082,
+   "news": "News: Bulls news: Nic Claxton gets intriguing injury status for Hawks game - ClutchPoints ATL's C Jock Landale is out, an easier matchup; ATL has allowed bench centers 20% more rebounds than average.",
    "result": null
   },
   {
@@ -160912,7 +160912,7 @@
    "p": 0.565,
    "price": 0.57,
    "edge": -0.022,
-   "news": "ATL's C Jock Landale is out, an easier matchup; ATL has allowed bench centers 20% more rebounds than average.",
+   "news": "News: Bulls news: Nic Claxton gets intriguing injury status for Hawks game - ClutchPoints ATL's C Jock Landale is out, an easier matchup; ATL has allowed bench centers 20% more rebounds than average.",
    "result": null
   },
   {
@@ -160955,8 +160955,8 @@
    "line": 5.5,
    "start": "2026-12-30T03:30:00Z",
    "p": 0.537,
-   "price": 0.52,
-   "edge": -0.0,
+   "price": 0.53,
+   "edge": -0.01,
    "news": "LAL has allowed starting forwards 3% fewer rebounds than average (likely on him: Jake LaRavia, Ziaire Williams).",
    "result": null
   },
@@ -161105,8 +161105,8 @@
    "line": 3.5,
    "start": "2026-12-30T00:00:00Z",
    "p": 0.538,
-   "price": 0.53,
-   "edge": -0.009,
+   "price": 0.52,
+   "edge": 0.001,
    "news": "News: Aaron Nesmith (ankle) off injury report vs. LAC - NBC Sports Johnny Furphy is out: Aaron Nesmith hit the over in 14/36 games without him vs 2/4 with him; Ben Sheppard is out: Aaron Nesmith hit the over in 13/26 games without him vs 3/14 with him.",
    "result": null
   },
@@ -161494,9 +161494,9 @@
    "side": "over",
    "line": 3.5,
    "start": "2026-12-30T01:00:00Z",
-   "p": 0.499,
-   "price": 0.41,
-   "edge": 0.072,
+   "p": 0.544,
+   "price": 0.49,
+   "edge": 0.037,
    "news": "News: Ousmane Dieng (finger) off Tuesday\u2019s injury report - NBC Sports Jaime Jaquez Jr. is out: Ousmane Dieng hit the over in 5/8 games without him vs 3/8 with him; OKC has allowed bench forwards 17% more rebounds than average (likely on him: Brooks Barnhizer).",
    "result": null
   },
@@ -161509,9 +161509,9 @@
    "side": "under",
    "line": 3.5,
    "start": "2026-12-30T01:00:00Z",
-   "p": 0.451,
-   "price": 0.6,
-   "edge": -0.166,
+   "p": 0.406,
+   "price": 0.52,
+   "edge": -0.131,
    "news": "News: Ousmane Dieng (finger) off Tuesday\u2019s injury report - NBC Sports Jaime Jaquez Jr. is out: Ousmane Dieng hit the under in 3/8 games without him vs 5/8 with him; OKC has allowed bench forwards 17% more rebounds than average (likely on him: Brooks Barnhizer).",
    "result": null
   },
@@ -162125,8 +162125,8 @@
    "line": 3.5,
    "start": "2026-12-30T03:00:00Z",
    "p": 0.422,
-   "price": 0.45,
-   "edge": -0.045,
+   "price": 0.44,
+   "edge": -0.035,
    "news": "News: Maxey Silences Slump With 39 Points In Clippers Win - Yahoo Sports SAC's G Zach LaVine is out, an easier matchup; SAC has allowed starting guards 6% fewer rebounds than average (likely on him: Darius Acuff Jr., Malik Monk); Malik Monk can switch onto him (SAC allowed guards 12% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -162140,8 +162140,8 @@
    "line": 3.5,
    "start": "2026-12-30T03:00:00Z",
    "p": 0.518,
-   "price": 0.56,
-   "edge": -0.059,
+   "price": 0.57,
+   "edge": -0.069,
    "news": "News: Maxey Silences Slump With 39 Points In Clippers Win - Yahoo Sports SAC's G Zach LaVine is out, an easier matchup; SAC has allowed starting guards 6% fewer rebounds than average (likely on him: Darius Acuff Jr., Malik Monk); Malik Monk can switch onto him (SAC allowed guards 12% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -162380,8 +162380,8 @@
    "line": 5.5,
    "start": "2026-12-30T01:00:00Z",
    "p": 0.595,
-   "price": 0.63,
-   "edge": -0.051,
+   "price": 0.64,
+   "edge": -0.061,
    "news": "MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed starting guards 14% fewer rebounds than average (likely on him: Cam Spencer, Jahmai Mashack); Jaylen Wells can switch onto him (MEM allowed guards 21% fewer rebounds with him playing; he plays tonight); Cam Spencer can switch onto him (MEM allowed guards 20% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
@@ -162935,8 +162935,8 @@
    "line": 1.5,
    "start": "2026-12-30T01:00:00Z",
    "p": 0.427,
-   "price": 0.38,
-   "edge": 0.031,
+   "price": 0.39,
+   "edge": 0.02,
    "news": "MEM's G Scotty Pippen Jr. is out, an easier matchup; MEM has allowed starting guards 9% more steals than average (likely on him: Cam Spencer, Jahmai Mashack); Ty Jerome can switch onto him (MEM allowed guards 29% fewer steals with him playing; he is out tonight); Jaylen Wells can switch onto him (MEM allowed guards 21% fewer steals with him playing; he plays tonight).",
    "result": null
   },
