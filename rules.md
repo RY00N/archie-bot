@@ -184,3 +184,4 @@ Moves to an Interactive Brokers paper account once Ryan opens one.
 - 2026-12-30 f5book: heavy-volume QQQ size x1.22 (was x1.2; rules.json f5book.vol_hi_mult). Lab (live 1338/1047/314 dd 179/112/63): 1340/1049/315 dd same. Small edge; x1.25 still adds $1 of last-10-week drawdown.
 - 2026-12-30 f5book: heavy-volume QQQ size x1.25 (was x1.22). Lab with 12/30 data (live 1340/1088/256 dd 179/112/63): 1342/1091/257 dd same.
 - 2026-12-30 f5book: heavy-volume QQQ size x1.35 (was x1.25). Lab (live 1342/1091/257 dd 179/112/63): 1348/1100/263 dd same; x1.28 also beat.
+- 2026-12-30 tsbook: heavy-day stop x0.952 (was x0.955). Lab with 12/30 data (live 4997/8796/2773 pass 55/48/41): 5002/8799/2774, pass same.
