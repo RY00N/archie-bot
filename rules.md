@@ -186,3 +186,4 @@ Moves to an Interactive Brokers paper account once Ryan opens one.
 - 2026-12-30 f5book: heavy-volume QQQ size x1.35 (was x1.25). Lab (live 1342/1091/257 dd 179/112/63): 1348/1100/263 dd same; x1.28 also beat.
 - 2026-12-30 tsbook: heavy-day stop x0.952 (was x0.955). Lab with 12/30 data (live 4997/8796/2773 pass 55/48/41): 5002/8799/2774, pass same.
 - 2026-12-31 f5book: heavy-volume QQQ size x1.4 (was x1.35). Lab (live 1348/1100/263 dd 179/112/63): 1349/1104/265 dd same. x1.45 adds last-10-week drawdown, so 1.4 is the cap for now.
+- 2026-12-31 f5book + tsbook: first-5 read falls back to the first/last IEX bar inside 9:30-9:34 (from 9:36) when the exact 9:30 or 9:34 bar is missing. IEX skipped QQQ's 9:34 bar on 12/31 and the QQQ legs sat out.

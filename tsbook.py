@@ -53,11 +53,17 @@ def _px(bot):
 def _first5(bot, today):
     d = bot.api("GET", bot.DATA_API, "/v2/stocks/bars", {"symbols": "QQQ", "timeframe": "1Min", "feed": "iex", "limit": 1000,
                                                          "start": f"{today}T13:25:00Z"})
-    o = c5 = None
+    # 12/31: IEX skipped QQQ's 9:34 bar on a thin holiday tape and the QQQ leg sat out. From 9:36 on, fall back to
+    # the first/last IEX bar inside 9:30-9:34 when the exact 9:30 or 9:34 bar is missing.
+    late = datetime.now(ET).hour * 60 + datetime.now(ET).minute >= 576
+    o = c5 = None; ins = []
     for b in (d.get("bars") or {}).get("QQQ", []):
         x = datetime.fromisoformat(b["t"].replace("Z", "+00:00")).astimezone(ET); m = x.hour * 60 + x.minute
         if m == 570: o = b["o"]
         if m == 574: c5 = b["c"]
+        if 570 <= m <= 574: ins.append(b)
+    if late and ins:
+        o = o or ins[0]["o"]; c5 = c5 or ins[-1]["c"]
     return (o, c5) if o and c5 else None
 
 
