@@ -10387,7 +10387,7 @@
    "at": "2026-10-28T03:37:43+00:00",
    "secs": 0.0
   },
-  "props_at": "2026-12-30 18:00 PT",
+  "props_at": "2026-12-30 19:00 PT",
   "props_today": 378,
   "kalshi_props_today": 199,
   "kalshi_priced_today": 7,
@@ -10402,7 +10402,7 @@
    "Fanatics": 110,
    "Parx": 156,
    "Pinnacle": 106,
-   "Sleeper": 184,
+   "Sleeper": 190,
    "Underdog": 199,
    "Unibet": 34,
    "bet365": 199,
@@ -10414,7 +10414,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 4
+  "kalshi_legs_today": 1
  },
  "shadow": [
   {
@@ -163997,8 +163997,8 @@
    "line": 5.5,
    "start": "2026-12-31T03:00:00Z",
    "p": 0.464,
-   "price": 0.42,
-   "edge": 0.027,
+   "price": 0.43,
+   "edge": 0.017,
    "news": "HOU has allowed starting forwards 3% more assists than average (likely on him: Jabari Smith Jr.); Fred VanVleet can switch onto him (HOU allowed forwards 27% fewer assists with him playing; he is out tonight); Marcus Smart can switch onto him (HOU allowed forwards 22% fewer assists with him playing; he plays tonight).",
    "result": null
   },
@@ -164897,8 +164897,8 @@
    "line": 39.5,
    "start": "2026-12-31T03:00:00Z",
    "p": 0.366,
-   "price": 0.51,
-   "edge": -0.161,
+   "price": 0.52,
+   "edge": -0.171,
    "news": "Injury report: Questionable: Injury/Illness - Right Hand Sprain (official NBA report) GSW has allowed starting centers 3% fewer pra than average (likely on him: Charles Bassey, Al Horford); Graham Ike can switch onto him (GSW allowed centers 13% fewer pra with him playing; he plays tonight); Charles Bassey can switch onto him (GSW allowed centers 12% fewer pra with him playing; he plays tonight); those defenders hold shooters 4.6% below their normal FG%, among the league's stingiest; Alperen Sengun is on a scoring run (28, 36, 27 vs his 22 average), so expect more double teams, though in our data stars on runs like this kept scoring at their usual rate.",
    "result": null
   },
@@ -166712,8 +166712,8 @@
    "line": 9.5,
    "start": "2026-12-31T03:00:00Z",
    "p": 0.533,
-   "price": 0.56,
-   "edge": -0.044,
+   "price": 0.57,
+   "edge": -0.054,
    "news": "Injury report: Questionable: Injury/Illness - Right Hand Sprain (official NBA report) GSW has allowed starting centers 1% more rebounds than average (likely on him: Charles Bassey, Al Horford); Charles Bassey can switch onto him (GSW allowed centers 14% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
