@@ -739,3 +739,9 @@ Note: v2 files are H.264 10-bit HLG in archie-bot larp-media/ (same raw URL patt
 | hourly | r626-roll-together.mp4 | roll out together #ferrari #bmwm4 #carsofinstagram #nightlife #latenight | queued (steady clips) |
 | hourly | r627-whole-crew.mp4 | whole crew #vegas #hotel #luxury #nightlife #latenight | queued (steady clips) |
 | hourly | r628-pull-mclaren.mp4 | pull the mclaren #mclaren #nightdrive #carsofinstagram #nightlife #latenight | queued (steady clips) |
+| hourly | r629-stay-parked.mp4 | stay parked #bmwm4 #rooftop #carsofinstagram #nightlife #latenight | queued (steady clips) |
+| hourly | r630-poster.mp4 | poster dunk #lakers #nba #gamenight #nightlife #latenight | queued (steady clips) |
+| hourly | r631-salmon.mp4 | order the salmon #dinner #sushi #datenight #nightlife #latenight | queued (steady clips) |
+| hourly | r632-convertible.mp4 | go convertible #ferrari #supercar #carsofinstagram #nightlife #latenight | queued (steady clips) |
+| hourly | r633-gas-amg.mp4 | gas up the amg #amg #bmwm4 #carsofinstagram #nightlife #latenight | queued (steady clips) |
+| hourly | r634-pull-up.mp4 | pull up #hotel #nightdrive #luxury #nightlife #latenight | queued (steady clips) |
