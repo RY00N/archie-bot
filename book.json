@@ -10486,26 +10486,13 @@
    "at": "2026-10-28T03:37:43+00:00",
    "secs": 0.0
   },
-  "props_at": "2026-12-31 18:00 PT",
+  "props_at": "2026-12-31 19:00 PT",
   "props_today": 109,
   "kalshi_props_today": 57,
   "kalshi_priced_today": 0,
   "books_on_kalshi_props": {
-   "AN Consensus": 57,
-   "AN Open": 57,
-   "BetMGM": 44,
-   "BetRivers": 45,
-   "Caesars": 47,
-   "DraftKings": 50,
-   "FanDuel": 44,
-   "Fanatics": 43,
-   "Parx": 45,
-   "Pinnacle": 31,
    "Sleeper": 55,
-   "Underdog": 57,
-   "Unibet": 13,
-   "bet365": 52,
-   "theScore Bet (ex-ESPN BET)": 49
+   "Underdog": 57
   },
   "data_files": [
    "mlb.sqlite",
