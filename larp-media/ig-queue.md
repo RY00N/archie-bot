@@ -734,7 +734,7 @@ Note: v2 files are H.264 10-bit HLG in archie-bot larp-media/ (same raw URL patt
 | hourly | r621-wash-both.mp4 | wash them both #amg #mclaren #carsofinstagram #nightlife #latenight | POSTED 12/31 11:38am PST trial https://www.instagram.com/reel/Dhn_uBxCYFM/ |
 | hourly | r622-skip-freeway.mp4 | skip the freeway #bmwm4 #nightdrive #carsofinstagram #nightlife #latenight | POSTED 12/31 12:38pm PST trial https://www.instagram.com/reel/DhoGjYXPhDs/ |
 | hourly | r623-corvette-tonight.mp4 | corvette tonight #corvette #bmwm4 #carsofinstagram #nightlife #latenight | POSTED 1/1 8:38am PST trial https://www.instagram.com/reel/DhqP6hKhQfH/ |
-| hourly | r624-fadeaway.mp4 | fadeaway #lakers #nba #gamenight #nightlife #latenight | queued (steady clips) |
+| hourly | r624-fadeaway.mp4 | fadeaway #lakers #nba #gamenight #nightlife #latenight | POSTED 1/1 9:38am PST trial https://www.instagram.com/reel/DhqWwK6BAaz/ |
 | hourly | r625-yellowtail.mp4 | get the yellowtail #dinner #sushi #datenight #nightlife #latenight | queued (steady clips) |
 | hourly | r626-roll-together.mp4 | roll out together #ferrari #bmwm4 #carsofinstagram #nightlife #latenight | queued (steady clips) |
 | hourly | r627-whole-crew.mp4 | whole crew #vegas #hotel #luxury #nightlife #latenight | queued (steady clips) |
