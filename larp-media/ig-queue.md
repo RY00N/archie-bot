@@ -738,7 +738,7 @@ Note: v2 files are H.264 10-bit HLG in archie-bot larp-media/ (same raw URL patt
 | hourly | r625-yellowtail.mp4 | get the yellowtail #dinner #sushi #datenight #nightlife #latenight | POSTED 1/1 10:38am PST trial https://www.instagram.com/reel/Dhqdpphi6_F/ |
 | hourly | r626-roll-together.mp4 | roll out together #ferrari #bmwm4 #carsofinstagram #nightlife #latenight | POSTED 1/1 11:38am PST trial https://www.instagram.com/reel/DhqkisGNUH-/ |
 | hourly | r627-whole-crew.mp4 | whole crew #vegas #hotel #luxury #nightlife #latenight | POSTED 1/2 8:38am PST trial https://www.instagram.com/reel/Dhs0sV9hs93/ |
-| hourly | r628-pull-mclaren.mp4 | pull the mclaren #mclaren #nightdrive #carsofinstagram #nightlife #latenight | queued (steady clips) |
+| hourly | r628-pull-mclaren.mp4 | pull the mclaren #mclaren #nightdrive #carsofinstagram #nightlife #latenight | POSTED 1/2 9:38am PST trial https://www.instagram.com/reel/Dhs7l3Et9MD/ |
 | hourly | r629-stay-parked.mp4 | stay parked #bmwm4 #rooftop #carsofinstagram #nightlife #latenight | queued (steady clips) |
 | hourly | r630-poster.mp4 | poster dunk #lakers #nba #gamenight #nightlife #latenight | queued (steady clips) |
 | hourly | r631-salmon.mp4 | order the salmon #dinner #sushi #datenight #nightlife #latenight | queued (steady clips) |
