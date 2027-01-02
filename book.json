@@ -10717,26 +10717,26 @@
    "at": "2026-10-28T03:37:43+00:00",
    "secs": 0.0
   },
-  "props_at": "2027-01-01 17:00 PT",
-  "props_today": 394,
-  "kalshi_props_today": 194,
+  "props_at": "2027-01-01 18:00 PT",
+  "props_today": 396,
+  "kalshi_props_today": 197,
   "kalshi_priced_today": 8,
   "books_on_kalshi_props": {
-   "AN Consensus": 194,
-   "AN Open": 194,
-   "BetMGM": 140,
-   "BetRivers": 160,
-   "Caesars": 167,
-   "DraftKings": 183,
-   "FanDuel": 159,
-   "Fanatics": 143,
-   "Parx": 160,
+   "AN Consensus": 196,
+   "AN Open": 196,
+   "BetMGM": 141,
+   "BetRivers": 161,
+   "Caesars": 169,
+   "DraftKings": 185,
+   "FanDuel": 161,
+   "Fanatics": 145,
+   "Parx": 161,
    "Pinnacle": 90,
-   "Sleeper": 187,
-   "Underdog": 194,
+   "Sleeper": 190,
+   "Underdog": 197,
    "Unibet": 40,
    "bet365": 190,
-   "theScore Bet (ex-ESPN BET)": 163
+   "theScore Bet (ex-ESPN BET)": 165
   },
   "data_files": [
    "mlb.sqlite",
@@ -10744,7 +10744,7 @@
    "nfl.sqlite",
    "soccer.sqlite"
   ],
-  "kalshi_legs_today": 8
+  "kalshi_legs_today": 6
  },
  "shadow": [
   {
@@ -159377,8 +159377,8 @@
    "line": 1.5,
    "start": "2027-01-02T02:30:00Z",
    "p": 0.486,
-   "price": 0.34,
-   "edge": 0.13,
+   "price": 0.35,
+   "edge": 0.12,
    "news": "UTA's G Josh Green is out, an easier matchup; UTA has allowed starting guards 11% more threes than average.",
    "result": null
   },
@@ -159392,8 +159392,8 @@
    "line": 1.5,
    "start": "2027-01-02T02:30:00Z",
    "p": 0.504,
-   "price": 0.68,
-   "edge": -0.191,
+   "price": 0.66,
+   "edge": -0.172,
    "news": "UTA's G Josh Green is out, an easier matchup; UTA has allowed starting guards 11% more threes than average.",
    "result": null
   },
@@ -159497,8 +159497,8 @@
    "line": 3.5,
    "start": "2027-01-02T02:30:00Z",
    "p": 0.383,
-   "price": 0.39,
-   "edge": -0.024,
+   "price": 0.4,
+   "edge": -0.034,
    "news": "UTA's G Josh Green is out, an easier matchup; UTA has allowed bench guards 15% fewer threes than average.",
    "result": null
   },
@@ -159527,8 +159527,8 @@
    "line": 2.5,
    "start": "2027-01-02T02:30:00Z",
    "p": 0.491,
-   "price": 0.47,
-   "edge": 0.004,
+   "price": 0.48,
+   "edge": -0.006,
    "news": "UTA's F Lauri Markkanen is out, an easier matchup.",
    "result": null
   },
@@ -159587,8 +159587,8 @@
    "line": 1.5,
    "start": "2027-01-02T02:30:00Z",
    "p": 0.404,
-   "price": 0.43,
-   "edge": -0.043,
+   "price": 0.42,
+   "edge": -0.033,
    "news": "BOS has allowed bench guards 2% more threes than average (likely on him: Payton Pritchard, Baylor Scheierman); Hugo Gonzalez can switch onto him (BOS allowed guards 21% fewer threes with him playing; he plays tonight); Paul George can switch onto him (BOS allowed guards 18% fewer threes with him playing; he plays tonight).",
    "result": null
   },
@@ -159602,9 +159602,39 @@
    "line": 1.5,
    "start": "2027-01-02T02:30:00Z",
    "p": 0.596,
-   "price": 0.58,
-   "edge": -0.001,
+   "price": 0.59,
+   "edge": -0.011,
    "news": "BOS has allowed bench guards 2% more threes than average (likely on him: Payton Pritchard, Baylor Scheierman); Hugo Gonzalez can switch onto him (BOS allowed guards 21% fewer threes with him playing; he plays tonight); Paul George can switch onto him (BOS allowed guards 18% fewer threes with him playing; he plays tonight).",
+   "result": null
+  },
+  {
+   "date": "2027-01-01",
+   "ticker": "KXNBA3PT-27JAN01BOSUTA-UTAJOKOGIE21-2",
+   "league": "nba",
+   "player": "Josh Okogie",
+   "stat": "threes",
+   "side": "over",
+   "line": 1.5,
+   "start": "2027-01-02T02:30:00Z",
+   "p": 0.207,
+   "price": 0.35,
+   "edge": -0.159,
+   "news": "News: Josh Okogie (back) off injury report vs. New York - NBC Sports BOS has allowed bench guards 2% more threes than average (likely on him: Payton Pritchard, Baylor Scheierman); Hugo Gonzalez can switch onto him (BOS allowed guards 21% fewer threes with him playing; he plays tonight); Paul George can switch onto him (BOS allowed guards 18% fewer threes with him playing; he plays tonight).",
+   "result": null
+  },
+  {
+   "date": "2027-01-01",
+   "ticker": "KXNBA3PT-27JAN01BOSUTA-UTAJOKOGIE21-2",
+   "league": "nba",
+   "player": "Josh Okogie",
+   "stat": "threes",
+   "side": "under",
+   "line": 1.5,
+   "start": "2027-01-02T02:30:00Z",
+   "p": 0.743,
+   "price": 0.66,
+   "edge": 0.067,
+   "news": "News: Josh Okogie (back) off injury report vs. New York - NBC Sports BOS has allowed bench guards 2% more threes than average (likely on him: Payton Pritchard, Baylor Scheierman); Hugo Gonzalez can switch onto him (BOS allowed guards 21% fewer threes with him playing; he plays tonight); Paul George can switch onto him (BOS allowed guards 18% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -160066,10 +160096,10 @@
    "side": "over",
    "line": 0.5,
    "start": "2027-01-02T01:30:00Z",
-   "p": 0.697,
-   "price": 0.66,
-   "edge": 0.021,
-   "news": "DAL's F Caleb Martin is out, an easier matchup; DAL has allowed bench forwards 7% more threes than average (likely on him: Zaccharie Risacher, Naji Marshall); Max Christie can switch onto him (DAL allowed forwards 9% fewer threes with him playing; he plays tonight).",
+   "p": 0.647,
+   "price": 0.67,
+   "edge": -0.038,
+   "news": "News: Tari Eason Injury: Iffy for Friday - RotoWire DAL's F Caleb Martin is out, an easier matchup; DAL has allowed bench forwards 7% more threes than average (likely on him: Zaccharie Risacher, Naji Marshall); Max Christie can switch onto him (DAL allowed forwards 9% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -160084,7 +160114,7 @@
    "p": 0.293,
    "price": 0.35,
    "edge": -0.073,
-   "news": "DAL's F Caleb Martin is out, an easier matchup; DAL has allowed bench forwards 7% more threes than average (likely on him: Zaccharie Risacher, Naji Marshall); Max Christie can switch onto him (DAL allowed forwards 9% fewer threes with him playing; he plays tonight).",
+   "news": "News: Tari Eason Injury: Iffy for Friday - RotoWire DAL's F Caleb Martin is out, an easier matchup; DAL has allowed bench forwards 7% more threes than average (likely on him: Zaccharie Risacher, Naji Marshall); Max Christie can switch onto him (DAL allowed forwards 9% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -160096,10 +160126,10 @@
    "side": "over",
    "line": 1.5,
    "start": "2027-01-02T01:30:00Z",
-   "p": 0.419,
+   "p": 0.369,
    "price": 0.32,
-   "edge": 0.084,
-   "news": "DAL's F Caleb Martin is out, an easier matchup; DAL has allowed bench forwards 7% more threes than average (likely on him: Zaccharie Risacher, Naji Marshall); Max Christie can switch onto him (DAL allowed forwards 9% fewer threes with him playing; he plays tonight).",
+   "edge": 0.034,
+   "news": "News: Tari Eason Injury: Iffy for Friday - RotoWire DAL's F Caleb Martin is out, an easier matchup; DAL has allowed bench forwards 7% more threes than average (likely on him: Zaccharie Risacher, Naji Marshall); Max Christie can switch onto him (DAL allowed forwards 9% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -160114,7 +160144,7 @@
    "p": 0.571,
    "price": 0.69,
    "edge": -0.134,
-   "news": "DAL's F Caleb Martin is out, an easier matchup; DAL has allowed bench forwards 7% more threes than average (likely on him: Zaccharie Risacher, Naji Marshall); Max Christie can switch onto him (DAL allowed forwards 9% fewer threes with him playing; he plays tonight).",
+   "news": "News: Tari Eason Injury: Iffy for Friday - RotoWire DAL's F Caleb Martin is out, an easier matchup; DAL has allowed bench forwards 7% more threes than average (likely on him: Zaccharie Risacher, Naji Marshall); Max Christie can switch onto him (DAL allowed forwards 9% fewer threes with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -163846,10 +163876,10 @@
    "side": "over",
    "line": 9.5,
    "start": "2027-01-02T01:30:00Z",
-   "p": 0.585,
+   "p": 0.535,
    "price": 0.49,
-   "edge": 0.078,
-   "news": "DAL's F Caleb Martin is out, an easier matchup; DAL has allowed bench forwards 9% fewer points than average (likely on him: Zaccharie Risacher, Naji Marshall); Caleb Martin can switch onto him (DAL allowed forwards 17% fewer points with him playing; he is out tonight); Walter Clayton Jr. can switch onto him (DAL allowed forwards 14% fewer points with him playing; he plays tonight).",
+   "edge": 0.028,
+   "news": "News: Tari Eason Injury: Iffy for Friday - RotoWire DAL's F Caleb Martin is out, an easier matchup; DAL has allowed bench forwards 9% fewer points than average (likely on him: Zaccharie Risacher, Naji Marshall); Caleb Martin can switch onto him (DAL allowed forwards 17% fewer points with him playing; he is out tonight); Walter Clayton Jr. can switch onto him (DAL allowed forwards 14% fewer points with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -163864,7 +163894,7 @@
    "p": 0.405,
    "price": 0.52,
    "edge": -0.132,
-   "news": "DAL's F Caleb Martin is out, an easier matchup; DAL has allowed bench forwards 9% fewer points than average (likely on him: Zaccharie Risacher, Naji Marshall); Caleb Martin can switch onto him (DAL allowed forwards 17% fewer points with him playing; he is out tonight); Walter Clayton Jr. can switch onto him (DAL allowed forwards 14% fewer points with him playing; he plays tonight).",
+   "news": "News: Tari Eason Injury: Iffy for Friday - RotoWire DAL's F Caleb Martin is out, an easier matchup; DAL has allowed bench forwards 9% fewer points than average (likely on him: Zaccharie Risacher, Naji Marshall); Caleb Martin can switch onto him (DAL allowed forwards 17% fewer points with him playing; he is out tonight); Walter Clayton Jr. can switch onto him (DAL allowed forwards 14% fewer points with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -164477,8 +164507,8 @@
    "line": 3.5,
    "start": "2027-01-02T02:30:00Z",
    "p": 0.417,
-   "price": 0.46,
-   "edge": -0.06,
+   "price": 0.47,
+   "edge": -0.07,
    "news": "UTA's G Josh Green is out, an easier matchup.",
    "result": null
   },
@@ -164555,6 +164585,36 @@
    "price": 0.44,
    "edge": -0.047,
    "news": "BOS has allowed bench forwards 0% more rebounds than average (likely on him: Sam Hauser, Chris Cenac Jr.); Mitchell Robinson can switch onto him (BOS allowed forwards 11% fewer rebounds with him playing; he is out tonight); Jordan Walsh can switch onto him (BOS allowed forwards 10% fewer rebounds with him playing; he plays tonight).",
+   "result": null
+  },
+  {
+   "date": "2027-01-01",
+   "ticker": "KXNBAREB-27JAN01BOSUTA-UTAJOKOGIE21-4",
+   "league": "nba",
+   "player": "Josh Okogie",
+   "stat": "rebounds",
+   "side": "over",
+   "line": 3.5,
+   "start": "2027-01-02T02:30:00Z",
+   "p": 0.317,
+   "price": 0.44,
+   "edge": -0.14,
+   "news": "News: Josh Okogie (back) off injury report vs. New York - NBC Sports BOS has allowed bench guards 8% fewer rebounds than average (likely on him: Payton Pritchard, Baylor Scheierman); Ron Harper Jr. can switch onto him (BOS allowed guards 16% fewer rebounds with him playing; he plays tonight); Mike Conley can switch onto him (BOS allowed guards 13% fewer rebounds with him playing; he plays tonight).",
+   "result": null
+  },
+  {
+   "date": "2027-01-01",
+   "ticker": "KXNBAREB-27JAN01BOSUTA-UTAJOKOGIE21-4",
+   "league": "nba",
+   "player": "Josh Okogie",
+   "stat": "rebounds",
+   "side": "under",
+   "line": 3.5,
+   "start": "2027-01-02T02:30:00Z",
+   "p": 0.633,
+   "price": 0.57,
+   "edge": 0.046,
+   "news": "News: Josh Okogie (back) off injury report vs. New York - NBC Sports BOS has allowed bench guards 8% fewer rebounds than average (likely on him: Payton Pritchard, Baylor Scheierman); Ron Harper Jr. can switch onto him (BOS allowed guards 16% fewer rebounds with him playing; he plays tonight); Mike Conley can switch onto him (BOS allowed guards 13% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -164836,10 +164896,10 @@
    "side": "over",
    "line": 5.5,
    "start": "2027-01-02T01:30:00Z",
-   "p": 0.48,
+   "p": 0.43,
    "price": 0.44,
-   "edge": 0.023,
-   "news": "DAL's F Caleb Martin is out, an easier matchup; DAL has allowed bench forwards 4% fewer rebounds than average (likely on him: Zaccharie Risacher, Naji Marshall); Santi Aldama can switch onto him (DAL allowed forwards 18% fewer rebounds with him playing; he plays tonight).",
+   "edge": -0.027,
+   "news": "News: Tari Eason Injury: Iffy for Friday - RotoWire DAL's F Caleb Martin is out, an easier matchup; DAL has allowed bench forwards 4% fewer rebounds than average (likely on him: Zaccharie Risacher, Naji Marshall); Santi Aldama can switch onto him (DAL allowed forwards 18% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -164854,7 +164914,7 @@
    "p": 0.51,
    "price": 0.58,
    "edge": -0.087,
-   "news": "DAL's F Caleb Martin is out, an easier matchup; DAL has allowed bench forwards 4% fewer rebounds than average (likely on him: Zaccharie Risacher, Naji Marshall); Santi Aldama can switch onto him (DAL allowed forwards 18% fewer rebounds with him playing; he plays tonight).",
+   "news": "News: Tari Eason Injury: Iffy for Friday - RotoWire DAL's F Caleb Martin is out, an easier matchup; DAL has allowed bench forwards 4% fewer rebounds than average (likely on him: Zaccharie Risacher, Naji Marshall); Santi Aldama can switch onto him (DAL allowed forwards 18% fewer rebounds with him playing; he plays tonight).",
    "result": null
   },
   {
@@ -165737,8 +165797,8 @@
    "line": 1.5,
    "start": "2027-01-02T01:30:00Z",
    "p": 0.295,
-   "price": 0.39,
-   "edge": -0.112,
+   "price": 0.4,
+   "edge": -0.122,
    "news": "Injury report: Day-To-Day: VanVleet (rest) is out for Tuesday's game against Toronto. DAL has allowed starting guards 25% fewer steals than average (likely on him: Max Christie); Santi Aldama can switch onto him (DAL allowed guards 19% fewer steals with him playing; he plays tonight); Caleb Martin can switch onto him (DAL allowed guards 10% fewer steals with him playing; he is out tonight).",
    "result": null
   },
@@ -167552,8 +167612,8 @@
    "line": 9.5,
    "start": "2027-01-02T21:30:00Z",
    "p": 0.507,
-   "price": 0.54,
-   "edge": -0.05,
+   "price": 0.53,
+   "edge": -0.04,
    "news": "Injury report: Questionable: Coach Liam Coen said Wednesday that Tuten (ankle/foot) \"won't do a ton over the course of the week,\" adding that the Jaguars will have a better idea of the running back's chances of playing Sunday against the Bears by Friday, Sara Walsh of NFL Network reports.",
    "result": null
   },
@@ -167747,8 +167807,8 @@
    "line": 19.5,
    "start": "2027-01-03T01:00:00Z",
    "p": 0.48,
-   "price": 0.52,
-   "edge": -0.057,
+   "price": 0.51,
+   "edge": -0.047,
    "news": "No injury or off-field red flags in the last 3 days.",
    "result": null
   },
